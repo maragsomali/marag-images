@@ -1,6 +1,19 @@
 {
  "issue": "Caddadka 20aad",
  "issue_url": "https://maragmagazine.so/cadadyo/caddadka-20aad",
- "articles_done": ["https://maragmagazine.so/quwadda-soo-koraysa-tan-talada-haysa-qaybta-2aad"],
- "last_posted_date": "2026-12-05"
+ "articles_done": [
+  "https://maragmagazine.so/quwadda-soo-koraysa-tan-talada-haysa-qaybta-2aad"
+ ],
+ "last_posted_date": "2026-12-05",
+ "tiktok": {
+  "issue_url": "https://maragmagazine.so/cadadyo/cadadka-1-aad",
+  "issues_index": "https://maragmagazine.so/cadadyo",
+  "articles_done": [
+   "https://maragmagazine.so/dhibaatada-shaqo-laaanta-ee-dhallinyarada-puntland-ma-maamul-xumo-mise-moogaan-siyaasadeed",
+   "https://maragmagazine.so/soo-laba-kacleynta-al-shabaab-maxay-ku-keeni-kartaa-mustaqbalka-soomaaliya",
+   "https://maragmagazine.so/sheeko-qaran-sooyaalka-halgamadii-gobannimo-doonka-soomaaliyeed-qaybta-1-aad",
+   "https://maragmagazine.so/rajada-dowlad-dhiska-soomaaliya-oo-hubanti-laaan-ah-maxaa-samatabixin-kara"
+  ],
+  "next_file_index": 5
+ }
 }

@@ -1,0 +1,144 @@
+{
+ "issue": "Cadadka 19-aad · Oct 2026",
+ "scenes": [
+  {
+   "start": 0,
+   "end": 14.6,
+   "type": "hero",
+   "icon": "megaphone",
+   "kicker": "Siyaasad · Caasha Geele Diiriye",
+   "title": "Marka shacabku aamuso, yaa xakamaynaya awoodda?",
+   "note": "Qoraaga: haweenaydii ugu horreysay ee Puntland ka noqota xildhibaan iyo wasiir"
+  },
+  {
+   "start": 14.6,
+   "end": 30.36,
+   "type": "compare",
+   "kicker": "Hordhac",
+   "title": "Kalsooni iyo kormeer",
+   "left": {
+    "label": "Shacabka",
+    "icon": "people",
+    "color": "blue",
+    "points": [
+     "Dowladda siiya waqti",
+     "La shaqeeya",
+     "Kormeer joogto ah"
+    ]
+   },
+   "right": {
+    "label": "Dowladda",
+    "icon": "building",
+    "color": "green",
+    "points": [
+     "Waxqabad",
+     "Hufnaan",
+     "Aqbala dhaliisha"
+    ]
+   }
+  },
+  {
+   "start": 30.36,
+   "end": 43.26,
+   "type": "icons",
+   "kicker": "Doorka shacabka",
+   "title": "Shan door",
+   "items": [
+    [
+     "money",
+     "Canshuur bixin"
+    ],
+    [
+     "scales",
+     "Ixtiraamka sharciga"
+    ],
+    [
+     "lock",
+     "Ilaalinta nabadda"
+    ],
+    [
+     "lightbulb",
+     "Talo-bixin"
+    ],
+    [
+     "eye",
+     "La socodka fulinta"
+    ]
+   ]
+  },
+  {
+   "start": 43.26,
+   "end": 59.52,
+   "type": "hero",
+   "icon": "lock",
+   "kicker": "Xuquuq iyo waajib",
+   "title": "Awooddu waa amaano",
+   "sub": "Ma aha hanti shakhsi: shacabku waa ay bixiyaan, sharciguna waa xaddidaa",
+   "note": "Haddii dowladdu sharciga ka baxdo, shacabku xaq bay u leeyihiin inay su'aalaan"
+  },
+  {
+   "start": 59.52,
+   "end": 79.62,
+   "type": "cards",
+   "kicker": "Siddeed sababood",
+   "title": "Maxaa keena ku-tagrifalka awoodda?",
+   "items": [
+    [
+     "cross",
+     "Isla xisaabtan la'aan"
+    ],
+    [
+     "warning",
+     "Go'aanno sharci-darro ah oo la aqbalo"
+    ],
+    [
+     "megaphone",
+     "Saxaafad aamusan"
+    ],
+    [
+     "person",
+     "Qofka iyo xilka oo la isku qaldo"
+    ],
+    [
+     "flag",
+     "Taageero qabiil iyo nin-jeclaysi"
+    ]
+   ]
+  },
+  {
+   "start": 79.62,
+   "end": 94.2,
+   "type": "steps",
+   "kicker": "Xalka",
+   "title": "Dowlad-wanaag",
+   "items": [
+    [
+     "book",
+     "Wacyiga muwaadinnimada"
+    ],
+    [
+     "check",
+     "Hoggaan daacad ah"
+    ],
+    [
+     "building",
+     "Hay'ado aan ku xirnayn hal qof"
+    ],
+    [
+     "scales",
+     "Cidina kama sarreyso sharciga"
+    ]
+   ]
+  },
+  {
+   "start": 94.2,
+   "end": 100.8,
+   "type": "hero",
+   "icon": "ballot",
+   "kicker": "Gunaanad",
+   "title": "Shacab firfircoon = dowlad la xisaabtami karo",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true
+  }
+ ]
+}

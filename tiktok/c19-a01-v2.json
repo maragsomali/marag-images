@@ -1,0 +1,185 @@
+{
+ "issue": "Cadadka 19-aad · Oct 2026",
+ "scenes": [
+  {
+   "start": 0,
+   "end": 12.5,
+   "type": "hero",
+   "icon": "scales",
+   "kicker": "Sharci · Maxamuud Bashiir Jaamac",
+   "title": "Soomaaliya oo u baahan dib-u-habayn sharci",
+   "sub": "Xeerarka iyo nidaamka sharciga: halkee ka taagan yihiin?",
+   "note": "Qoraaga: sharci-yaqaan da'yar, Jaamacadda Ummadda Soomaaliyeed"
+  },
+  {
+   "start": 12.5,
+   "end": 29.16,
+   "type": "icons",
+   "kicker": "Hordhac",
+   "title": "Sharcigu waa tiirka dowladnimada",
+   "items": [
+    [
+     "scales",
+     "Caddaalad"
+    ],
+    [
+     "lock",
+     "Amni"
+    ],
+    [
+     "chart",
+     "Isla xisaabtan"
+    ],
+    [
+     "document",
+     "Xeerar casri ah"
+    ]
+   ]
+  },
+  {
+   "start": 29.16,
+   "end": 55.06,
+   "type": "steps",
+   "kicker": "Sidee loo tayayn karaa?",
+   "title": "Lix tallaabo",
+   "items": [
+    [
+     "clock",
+     "Dib-u-eegis joogto ah"
+    ],
+    [
+     "gavel",
+     "Garsoor madax-bannaan (Golaha Sare ee Garsoorka)"
+    ],
+    [
+     "book",
+     "Tababar sharci iyo garsoor"
+    ],
+    [
+     "computer",
+     "Tiknoolajiyad maamulka dacwadaha"
+    ],
+    [
+     "people",
+     "Ka qaybgalka bulshada"
+    ],
+    [
+     "globe",
+     "Waafajinta heshiisyada caalamiga"
+    ]
+   ]
+  },
+  {
+   "start": 55.06,
+   "end": 65.32,
+   "type": "compare",
+   "kicker": "Astaamaha",
+   "title": "Xeer tayo leh",
+   "left": {
+    "label": "Sarreynta sharciga",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Ilaaliya xuquuqda muwaadinka",
+     "Cad oo la fahmi karo",
+     "Qof kasta wuu ku simanyahay"
+    ]
+   },
+   "right": {
+    "label": "Sarreynta shakhsiga",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "Awood hal qof",
+     "Xeer aan cadayn",
+     "Eex iyo musuqmaasuq"
+    ]
+   }
+  },
+  {
+   "start": 65.32,
+   "end": 77.3,
+   "type": "icons",
+   "kicker": "Caqabadaha",
+   "title": "Maxaa hor istaagay?",
+   "items": [
+    [
+     "warning",
+     "Sharci aan la fulin"
+    ],
+    [
+     "money",
+     "Musuqmaasuq"
+    ],
+    [
+     "building",
+     "Faragelin siyaasadeed"
+    ],
+    [
+     "gavel",
+     "Maxkamado agab la'aan ah"
+    ]
+   ]
+  },
+  {
+   "start": 77.3,
+   "end": 88.4,
+   "type": "timeline",
+   "kicker": "Xeerar duugoobay",
+   "title": "Sharciyo da' weyn",
+   "items": [
+    [
+     "1962",
+     "Xeerka Ciqaabta iyo Xeerka Nidaamka Garsoorka"
+    ],
+    [
+     "1963",
+     "Xeerka Habka Ciqaabta"
+    ],
+    [
+     "1973",
+     "Xeerka Madaniga"
+    ],
+    [
+     "1974",
+     "Habka Madaniga"
+    ]
+   ]
+  },
+  {
+   "start": 88.4,
+   "end": 98.8,
+   "type": "cards",
+   "kicker": "Talooyinka",
+   "title": "Waddada horumarka",
+   "items": [
+    [
+     "document",
+     "Dib u habayn sharciyada duugoobay"
+    ],
+    [
+     "money",
+     "Miisaaniyad garsoor oo la kordhiyo"
+    ],
+    [
+     "computer",
+     "Nidaam dijitaal ah"
+    ],
+    [
+     "warning",
+     "La dagaallanka musuqmaasuqa"
+    ]
+   ]
+  },
+  {
+   "start": 98.8,
+   "end": 111.4,
+   "type": "hero",
+   "icon": "scales",
+   "kicker": "Gunaanad",
+   "title": "Dowladnimo ku dhisan caddaalad",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true
+  }
+ ]
+}

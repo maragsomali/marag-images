@@ -6,19 +6,28 @@
  ],
  "last_posted_date": "2026-12-05",
  "tiktok": {
-  "issue_url": null,
+  "issue_url": "https://maragmagazine.so/cadadyo/cadadka-19-cadadka-19aad",
   "issues_index": "https://maragmagazine.so/cadadyo",
   "articles_done": [
    "https://maragmagazine.so/dhibaatada-shaqo-laaanta-ee-dhallinyarada-puntland-ma-maamul-xumo-mise-moogaan-siyaasadeed",
    "https://maragmagazine.so/soo-laba-kacleynta-al-shabaab-maxay-ku-keeni-kartaa-mustaqbalka-soomaaliya",
    "https://maragmagazine.so/sheeko-qaran-sooyaalka-halgamadii-gobannimo-doonka-soomaaliyeed-qaybta-1-aad",
-   "https://maragmagazine.so/rajada-dowlad-dhiska-soomaaliya-oo-hubanti-laaan-ah-maxaa-samatabixin-kara"
+   "https://maragmagazine.so/rajada-dowlad-dhiska-soomaaliya-oo-hubanti-laaan-ah-maxaa-samatabixin-kara",
+   "https://maragmagazine.so/soomaaliya-oo-u-baahan-dib-u-habayn-lagu-sameeyo-xeerarka-iyo-nidaamka-sharciga",
+   "https://maragmagazine.so/marka-shacabku-aamuso-yaa-xakamaynaya-awoodda-dowladda",
+   "https://maragmagazine.so/dhan-mise-dhimman-siyaasadda-waxbarashada-puntland-qaybta-saddexaad"
   ],
   "next_file_index": 5,
   "rule": "Main track starts at issue 19 and goes DOWN (19, 18, 17 ... 1). PRIORITY: when a new issue is published (usually around the 28th), switch videos to that new issue until all its articles are done (about 4 days at 3/day), then return to the main track where it stopped. Never repeat an article already in articles_done; skip such articles (issue 1 articles 1-4 are already done).",
   "main_issue_number": 19,
   "priority_issue_url": null,
-  "direction": "down"
+  "direction": "down",
+  "prepared_for": "2026-12-06",
+  "prepared_videos": [
+   "tiktok/c19-a01.mp4",
+   "tiktok/c19-a02.mp4",
+   "tiktok/c19-a03.mp4"
+  ]
  },
  "latest_issue_number": 20,
  "issues_index": "https://maragmagazine.so/cadadyo",

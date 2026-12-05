@@ -1,0 +1,82 @@
+{
+ "issue": "Cadadka 19-aad · Oct 2026",
+ "scenes": [
+  {
+   "start": 0,
+   "end": 18.6,
+   "kicker": "Waxbarasho · Bashiir Suulay",
+   "title": "Laba carruur, laba dunyo",
+   "items": [
+    "Tallinn, Estonia: ilmo amarro siinaya robot",
+    "Gaalkacyo, Puntland: kombiyuutar sabuuradda lagu sawiray"
+   ]
+  },
+  {
+   "start": 18.6,
+   "end": 31.87,
+   "kicker": "Dhan mise dhimman?",
+   "title": "Siyaasadda Waxbarashada Puntland 2024",
+   "sub": "Ma la jaanqaadaysaa dunida tiknoolajiyadda?",
+   "items": [
+    "Qaybta 3aad ee taxanaha"
+   ]
+  },
+  {
+   "start": 31.87,
+   "end": 58.97,
+   "kicker": "Dunida",
+   "title": "Halka dunidu marayso",
+   "items": [
+    "Finland (2016): coding laga bilaabo fasalka 1aad",
+    "Estonia (2012): ProgeTiiger, robots laga bilaabo xannaanada",
+    "Estonia waxay soo saartay Skype, Wise iyo Bolt",
+    "Kuuriyada Koonfureed (2023): buugaag AI ku shaqeeya"
+   ]
+  },
+  {
+   "start": 58.97,
+   "end": 71.83,
+   "kicker": "Siyaasadda Puntland",
+   "title": "Ereyada maqan",
+   "items": [
+    "Coding, AI iyo akhris-qoris dijitaal: midna kuma jiro",
+    "STEM: hal mar oo keliya, kuna saabsan jaamacadda",
+    "Waxbarasho dijitaal ah: cutub gaar ah ma leh"
+   ]
+  },
+  {
+   "start": 71.83,
+   "end": 94.1,
+   "kicker": "Fasallada gudahooda",
+   "title": "Xaqiiqada",
+   "big": "<5",
+   "big_label": "dugsi oo keliya ayaa leh laab kombiyuutar oo dhab ah",
+   "items": [
+    "ICT: fasalka 7aad ilaa dugsiga sare, aragti keliya",
+    "Arday ka qalin-jabiya iyagoon taaban kombiyuutar"
+   ]
+  },
+  {
+   "start": 94.1,
+   "end": 113.4,
+   "kicker": "Xalalka",
+   "title": "Saddex talo",
+   "numbered": true,
+   "items": [
+    "Cutub gaar ah oo waxbarasho dijitaal ah, leh miisaaniyad",
+    "ICT oo laga bilaabo dugsiga hoose",
+    "Laab kombiyuutar dugsi kasta"
+   ]
+  },
+  {
+   "start": 113.4,
+   "end": 120.5,
+   "kicker": "Gunaanad",
+   "title": "Carruurta maanta waa shaqaalaha berri",
+   "items": [
+    "Akhri maqaalka oo dhan: maragmagazine.so"
+   ],
+   "outro": true
+  }
+ ]
+}

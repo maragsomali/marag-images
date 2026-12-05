@@ -1,0 +1,99 @@
+{
+ "issue": "Cadadka 19-aad · Oct 2026",
+ "scenes": [
+  {
+   "start": 0,
+   "end": 12.5,
+   "kicker": "Sharci · Maxamuud Bashiir Jaamac",
+   "title": "Soomaaliya oo u baahan dib-u-habayn sharci",
+   "sub": "Xeerarka iyo nidaamka sharciga: halkee ka taagan yihiin?",
+   "items": [
+    "Qoraaga: sharci-yaqaan da'yar, Jaamacadda Ummadda Soomaaliyeed"
+   ]
+  },
+  {
+   "start": 12.5,
+   "end": 29.16,
+   "kicker": "Hordhac",
+   "title": "Sharcigu waa tiirka dowladnimada",
+   "items": [
+    "Wuxuu ku dhisan yahay caddaalad, amni iyo isla xisaabtan",
+    "Horumar kasta wuxuu u baahan yahay xeerar casri ah",
+    "Xeerar si caddaalad ah loo dejiyo loona fuliyo"
+   ]
+  },
+  {
+   "start": 29.16,
+   "end": 55.06,
+   "kicker": "Sidee loo tayayn karaa?",
+   "title": "Lix tallaabo",
+   "numbered": true,
+   "items": [
+    "Dib-u-eegis joogto ah",
+    "Garsoor madax-bannaan (Golaha Sare ee Garsoorka)",
+    "Tababar sharci iyo mid garsoor",
+    "Tiknoolajiyad maamulka dacwadaha",
+    "Ka qaybgalka bulshada",
+    "Waafajinta heshiisyada caalamiga ah"
+   ]
+  },
+  {
+   "start": 55.06,
+   "end": 65.32,
+   "kicker": "Astaamaha",
+   "title": "Xeer tayo leh",
+   "items": [
+    "Wuxuu ilaaliyaa xuquuqda muwaadinka",
+    "Waa cad yahay, waana la fahmi karaa",
+    "Sarreynta sharciga, ma aha sarreynta shakhsiga"
+   ]
+  },
+  {
+   "start": 65.32,
+   "end": 77.3,
+   "kicker": "Caqabadaha",
+   "title": "Maxaa hor istaagay?",
+   "items": [
+    "Sharciyo aan la dhaqan gelin",
+    "Musuqmaasuq iyo faragelin siyaasadeed",
+    "Maxkamado aan lahayn dhaqaale iyo qalab",
+    "Isku dhaca xeer-dhaqameedka, sharciga caalamiga iyo shareecada"
+   ]
+  },
+  {
+   "start": 77.3,
+   "end": 88.4,
+   "kicker": "Xeerar duugoobay",
+   "title": "Sharciyo da' weyn",
+   "big": "1962",
+   "big_label": "Sannadkii uu soo baxay Xeerka Ciqaabta",
+   "items": [
+    "Xeerka Madaniga: 1973"
+   ]
+  },
+  {
+   "start": 88.4,
+   "end": 98.8,
+   "kicker": "Talooyinka",
+   "title": "Waddada horumarka",
+   "numbered": true,
+   "items": [
+    "Dib u habayn sharciyada duugoobay",
+    "Miisaaniyad garsoor oo la kordhiyo",
+    "Nidaam dijitaal ah",
+    "La dagaallanka musuqmaasuqa"
+   ]
+  },
+  {
+   "start": 98.8,
+   "end": 111.4,
+   "kicker": "Gunaanad",
+   "title": "Dowladnimo ku dhisan caddaalad",
+   "sub": "Sharci casri ah = caddaalad, amni iyo kalsooni",
+   "items": [
+    "Akhri maqaalka oo dhan: maragmagazine.so"
+   ],
+   "outro": true
+  }
+ ]
+}

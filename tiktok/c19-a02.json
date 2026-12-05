@@ -1,0 +1,86 @@
+{
+ "issue": "Cadadka 19-aad · Oct 2026",
+ "scenes": [
+  {
+   "start": 0,
+   "end": 14.6,
+   "kicker": "Siyaasad · Caasha Geele Diiriye",
+   "title": "Marka shacabku aamuso, yaa xakamaynaya awoodda?",
+   "items": [
+    "Qoraaga: haweenaydii ugu horreysay ee Puntland ka noqota xildhibaan iyo wasiir"
+   ]
+  },
+  {
+   "start": 14.6,
+   "end": 30.36,
+   "kicker": "Hordhac",
+   "title": "Kalsooni iyo wada-shaqayn",
+   "items": [
+    "Dowladnimo wanaagsan: kalsooni u dhexaysa shacabka iyo dowladda",
+    "Dowladda la doortay waqti ha la siiyo",
+    "Laakiin kormeerka lagama tanaasulo"
+   ]
+  },
+  {
+   "start": 30.36,
+   "end": 43.26,
+   "kicker": "Doorka shacabka",
+   "title": "Shan door",
+   "numbered": true,
+   "items": [
+    "Bixinta canshuuraha",
+    "Ixtiraamka sharciga",
+    "Ilaalinta nabadda",
+    "Talo-bixinta siyaasadaha",
+    "Taageero iyo la socod fulinta"
+   ]
+  },
+  {
+   "start": 43.26,
+   "end": 59.52,
+   "kicker": "Xuquuq iyo waajib",
+   "title": "Awooddu waa amaano",
+   "items": [
+    "Haddii dowladdu sharciga ka baxdo, shacabku xaq bay u leeyihiin inay su'aalaan",
+    "Isla xisaabtan iyo sixitaan",
+    "Awoodda dowladdu ma aha hanti shakhsi"
+   ]
+  },
+  {
+   "start": 59.52,
+   "end": 79.62,
+   "kicker": "Siddeed sababood",
+   "title": "Maxaa keena ku-tagrifalka awoodda?",
+   "items": [
+    "Isla xisaabtan la'aan",
+    "Go'aanno sharci-darro ah oo si aamusnaan ah loo aqbalo",
+    "Saxaafad aamusan",
+    "Qofka iyo xilka oo la isku qaldo",
+    "Taageero qabiil, gobol ama nin-jeclaysi"
+   ]
+  },
+  {
+   "start": 79.62,
+   "end": 94.2,
+   "kicker": "Xalka",
+   "title": "Dowlad-wanaag",
+   "numbered": true,
+   "items": [
+    "Wacyiga muwaadinnimada",
+    "Hoggaan daacad ah",
+    "Hay'ado aan ku xirnayn hal qof",
+    "Cidina kama sarreyso sharciga"
+   ]
+  },
+  {
+   "start": 94.2,
+   "end": 100.8,
+   "kicker": "Gunaanad",
+   "title": "Shacab firfircoon = dowlad la xisaabtami karo",
+   "items": [
+    "Akhri maqaalka oo dhan: maragmagazine.so"
+   ],
+   "outro": true
+  }
+ ]
+}

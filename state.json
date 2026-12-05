@@ -14,6 +14,17 @@
    "https://maragmagazine.so/sheeko-qaran-sooyaalka-halgamadii-gobannimo-doonka-soomaaliyeed-qaybta-1-aad",
    "https://maragmagazine.so/rajada-dowlad-dhiska-soomaaliya-oo-hubanti-laaan-ah-maxaa-samatabixin-kara"
   ],
-  "next_file_index": 5
+  "next_file_index": 5,
+  "rule": "Main track goes UP from issue 1. PRIORITY: when a new issue is published (usually on the 28th of each month), switch videos to that new issue until all its articles are done (about 4 days at 3/day), then return to the main track where it stopped. Never repeat an article already in articles_done.",
+  "main_issue_number": 1,
+  "priority_issue_url": null
+ },
+ "latest_issue_number": 20,
+ "issues_index": "https://maragmagazine.so/cadadyo",
+ "infographics": {
+  "rule": "Start at issue 20. When the current issue is finished: if a newer issue (> latest_issue_number) exists, take it; otherwise go DOWN to the next lower issue not yet finished (19, 18, ...).",
+  "current_issue_number": 20,
+  "issue_url": "https://maragmagazine.so/cadadyo/caddadka-20aad",
+  "issues_finished": []
  }
 }

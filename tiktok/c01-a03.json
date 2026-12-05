@@ -1,0 +1,106 @@
+{
+ "issue": "Cadadka 1-aad · Abriil 2025",
+ "scenes": [
+  {
+   "kicker": "Taariikh · Cabdirashiid Maxamed Cabdi",
+   "title": "Sheeko Qaran: halgamadii gobannimo-doonka",
+   "sub": "Qaybta 1aad",
+   "items": [
+    "Sooyaalka halganka Soomaaliyeed"
+   ],
+   "start": 0.0,
+   "end": 20.0
+  },
+  {
+   "kicker": "Geeska Afrika",
+   "title": "Hal ummad, afar dal",
+   "numbered": true,
+   "items": [
+    "Soomaaliya",
+    "Itoobiya",
+    "Kenya",
+    "Jabuuti"
+   ],
+   "start": 20.0,
+   "end": 40.0
+  },
+  {
+   "kicker": "Halganka",
+   "title": "Halgan taxane ah",
+   "items": [
+    "Sida ummadaha kale ee Afrika iyo Aasiya, Soomaalidu waxay la dagaallantay gumaysi",
+    "Abwaan Aadan Af-qalooc: gabay ku saabsan qiimaha xornimada",
+    "Halgan aan hal waqti ku koobnayn"
+   ],
+   "start": 40.0,
+   "end": 60.0
+  },
+  {
+   "kicker": "Barbardhig",
+   "title": "Ummado kale oo la kala qaybiyay",
+   "items": [
+    "Maasai (~8 milyan): Kenya iyo Tanzania",
+    "Tuareg: Liibiya, Aljeeriya, Maali, Nayjar, Burkina Faso",
+    "Kurdi (~40 milyan): Ciraaq, Suuriya, Turkiga, Iiraan",
+    "Malay (~18 milyan): Malaysia, Brunei, Indonesia"
+   ],
+   "start": 60.0,
+   "end": 80.0
+  },
+  {
+   "kicker": "Qarniyadii dhexe",
+   "title": "Boqortooyooyinka Adal iyo Ifat",
+   "items": [
+    "Adal: Saaxil iyo Harar",
+    "Ifat: Saylac ilaa Harar",
+    "Waxay iska caabiyeen duullaankii Boqortooyadii Abyssinia"
+   ],
+   "start": 80.0,
+   "end": 100.0
+  },
+  {
+   "kicker": "Imaam Axmed Guray",
+   "title": "Halgankii Imaamka",
+   "big": "1543",
+   "big_label": "Sannadkii Imaam Axmed Guray geeriyooday",
+   "items": [
+    "Kadib, dhulka Soomaalida wuxuu la kulmay duullaanno laba dhinac: Yurub iyo Abyssinia"
+   ],
+   "start": 100.0,
+   "end": 120.0
+  },
+  {
+   "kicker": "Shirkii Berlin",
+   "title": "Qaybinta Afrika",
+   "big": "1885",
+   "big_label": "Shirkii Berlin ee Afrika lagu qaybsaday",
+   "items": [
+    "Dhulka Soomaalida ayaa ka mid ahaa dhulkii la qaybsaday"
+   ],
+   "start": 120.0,
+   "end": 140.0
+  },
+  {
+   "kicker": "Qaybsiga",
+   "title": "Dhulkii Soomaalida oo la kala jaray",
+   "items": [
+    "Ingiriiska: Waqooyiga, Soomaali Galbeed iyo NFD",
+    "Faransiiska: xeebta Jabuuti",
+    "Talyaaniga: Koonfurta Soomaaliya"
+   ],
+   "start": 140.0,
+   "end": 160.0
+  },
+  {
+   "kicker": "Gunaanad",
+   "title": "Bilowgii dhibaatooyinka siyaasadeed",
+   "sub": "Qoraaga: bare jaamacadeed, GTEC Garoowe",
+   "items": [
+    "Akhri maqaalka oo dhan: maragmagazine.so"
+   ],
+   "start": 160.0,
+   "end": 180.0,
+   "outro": true
+  }
+ ]
+}

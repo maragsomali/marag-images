@@ -1,0 +1,109 @@
+{
+ "issue": "Cadadka 1-aad · Abriil 2025",
+ "scenes": [
+  {
+   "kicker": "Siyaasad · Axmed Siciid Muuse (Axmed Barre)",
+   "title": "Rajada dowlad-dhiska oo hubanti la'aan ah",
+   "sub": "Maxaa samatabixin kara?",
+   "items": [
+    "Falanqayn: sababaha, xaaladda iyo xalalka"
+   ],
+   "start": 0.0,
+   "end": 20.0
+  },
+  {
+   "kicker": "Hordhac",
+   "title": "Federaal ku dhisan 4.5",
+   "items": [
+    "Burburkii 1991 kadib, dalka waxaa laga dhisay nidaam federaal ah",
+    "Wuxuu ku salaysan yahay qaybsiga qabiilka ee 4.5",
+    "Federaalka iyo tiirarkiisa weli caqabad ayay ku yihiin dowlad-dhiska"
+   ],
+   "start": 20.0,
+   "end": 40.0
+  },
+  {
+   "kicker": "Sababaha burburka",
+   "title": "Maxaa dowladda dumiyay?",
+   "numbered": true,
+   "items": [
+    "Caddaalad-darro",
+    "Keli-talis",
+    "Jabhado qabiil ku abaabulan",
+    "Faragelin shisheeye"
+   ],
+   "start": 40.0,
+   "end": 60.0
+  },
+  {
+   "kicker": "Sannadkii 2000",
+   "title": "Cilladihii oo soo noqday",
+   "items": [
+    "Dulmi iyo keli-talis",
+    "Kooxo qabiil ku abaabulan",
+    "Dhinacyo shisheeye oo fuliya"
+   ],
+   "start": 60.0,
+   "end": 80.0
+  },
+  {
+   "kicker": "Xaaladda maanta",
+   "title": "Caqabadaha amni iyo siyaasadeed",
+   "items": [
+    "Dastuurka iyo khayraadka oo aan la isku fahmin",
+    "ISIS (Calmiskaad) iyo Al-Shabaab (koonfurta)",
+    "Taageero caalami oo yaraatay",
+    "Isbeddel caalami kadib dib u doorashada Trump"
+   ],
+   "start": 80.0,
+   "end": 100.0
+  },
+  {
+   "kicker": "Xaaladda maanta",
+   "title": "Khataraha gudaha iyo gobolka",
+   "items": [
+    "Damaca Itoobiya ee marin-biyood",
+    "Nidaam doorasho oo aan la isku raacsanayn",
+    "Heshiisyo qarsoodi ah oo dowlado lala galay",
+    "Dagaallo qabiil: koonfur, bartame iyo waqooyi"
+   ],
+   "start": 100.0,
+   "end": 120.0
+  },
+  {
+   "kicker": "Dhaqaale iyo awood",
+   "title": "Dhaqaale hoos u dhacay, awood isku urursan",
+   "items": [
+    "Dhaqaalaha oo gaaray heerkii ugu hooseeyay",
+    "Saamaynta Ukraine, Falastiin iyo Covid-19",
+    "Awood ku urursan laanta fulinta: musuqmaasuq iyo eex"
+   ],
+   "start": 120.0,
+   "end": 140.0
+  },
+  {
+   "kicker": "Talooyinka",
+   "title": "Waddada samatabixinta",
+   "numbered": true,
+   "items": [
+    "Dib-u-heshiisiin dhab ah",
+    "Dib u eegis nidaamka 4.5",
+    "Madax ka tanaasusha awood-maroorsiga",
+    "Heshiisyada oo dadweynaha loo soo bandhigo"
+   ],
+   "start": 140.0,
+   "end": 160.0
+  },
+  {
+   "kicker": "Gunaanad",
+   "title": "Dowlad xoog leh oo la wada ogol yahay",
+   "sub": "Qoraaga: xildhibaan hore oo Puntland, Duqii Garoowe 2018",
+   "items": [
+    "Akhri maqaalka oo dhan: maragmagazine.so"
+   ],
+   "start": 160.0,
+   "end": 180.0,
+   "outro": true
+  }
+ ]
+}

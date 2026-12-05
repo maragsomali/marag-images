@@ -1,0 +1,110 @@
+{
+ "issue": "Cadadka 1-aad · Abriil 2025",
+ "scenes": [
+  {
+   "kicker": "Siyaasad · Mustafe Cismaan Faarax",
+   "title": "Soo laba kacleynta Al-Shabaab",
+   "sub": "Maxay ku keeni kartaa mustaqbalka Soomaaliya?",
+   "items": [
+    "Falanqayn: sababaha, khataraha iyo xalalka"
+   ],
+   "start": 0.0,
+   "end": 20.0
+  },
+  {
+   "kicker": "Hordhac",
+   "title": "Ballanqaadkii 2022",
+   "items": [
+    "May 2022: Madaxweyne Xasan Shiikh wuxuu ballan qaaday in Al-Shabaab dalka laga saaro",
+    "Maleeshiyaadka deegaanka (Macawisley) ayaa hoggaamiyay gulufka",
+    "2022–2023: guulo muhiim ah ayaa la gaaray",
+    "2024: dib u gurasho, deegaanno la xoreeyay oo dib loo qabsaday"
+   ],
+   "start": 20.0,
+   "end": 40.0
+  },
+  {
+   "kicker": "Febraayo 2025",
+   "title": "Weerarkii ballaarnaa",
+   "big": "3,000",
+   "big_label": "dagaalyahan ayay Al-Shabaab ka keentay Jubbada Dhexe iyo Gedo",
+   "items": [
+    "Shabeellaha Hoose iyo Dhexe, Hiiraan, Baay iyo Bakool",
+    "Ujeeddo: in dib loo qabsado magaalooyinkii la lumiyay"
+   ],
+   "start": 40.0,
+   "end": 60.0
+  },
+  {
+   "kicker": "18 Maarso 2025",
+   "title": "Weerarkii kolonyada Madaxweynaha",
+   "items": [
+    "Miinooyin ayaa lagu beegsaday kolonyada Madaxweynaha ee Xamar Jajab",
+    "Wuxuu u socday furimaha dagaalka ee Hirshabeelle",
+    "Kooxdu weli waxay awood u leedahay inay beegsato masuuliyiinta ugu sarreeya"
+   ],
+   "start": 60.0,
+   "end": 80.0
+  },
+  {
+   "kicker": "Sababaha",
+   "title": "Maxaa dib u xoojiyay?",
+   "items": [
+    "Dagaal aan si joogto ah u socon",
+    "Beelo ka niyad-jabay ballanqaadyo aan la fulin",
+    "Khilaafka federaalka iyo dowlad-goboleedyada (Puntland, Jubbaland)",
+    "Maaliyad yari iyo taageero caalami oo dib u dhacday",
+    "Al-Shabaab oo bixisa garsoor, amni iyo cafis"
+   ],
+   "start": 80.0,
+   "end": 100.0
+  },
+  {
+   "kicker": "Casharka Afgaanistaan",
+   "title": "Ma dhici kartaa sidii Kaabul?",
+   "big": "30%+",
+   "big_label": "dhulka dalka ayaa la qiyaasaa inay Al-Shabaab gacanta ku hayso",
+   "items": [
+    "Agoosto 2021: Taalibaan oo la wareegay Kaabul",
+    "Ajende maxalli ah: ka faa'iidaysi musuqmaasuq iyo caddaalad-darro"
+   ],
+   "start": 100.0,
+   "end": 120.0
+  },
+  {
+   "kicker": "ATMIS",
+   "title": "Khatarta bixitaanka ciidamada",
+   "items": [
+    "ATMIS (hore AMISOM) ayaa qorsheeyay inay baxdo 2024/2025",
+    "Soomaaliya weli ma haysato ciidan isku filan",
+    "Khilaafaadka qabaa'ilka ayaa fursad u abuuraya kooxda"
+   ],
+   "start": 120.0,
+   "end": 140.0
+  },
+  {
+   "kicker": "Talooyinka",
+   "title": "Waxa loo baahan yahay",
+   "numbered": true,
+   "items": [
+    "Istiraatiijiyad dagaal oo mideysan",
+    "Ciidan qaran oo casri ah",
+    "La dagaallanka fikirka xagjirka",
+    "Heshiis siyaasadeed federaal iyo goboleed"
+   ],
+   "start": 140.0,
+   "end": 160.0
+  },
+  {
+   "kicker": "Gunaanad",
+   "title": "Halis u baahan jawaab mideysan",
+   "sub": "Qoraaga: cilmi-baare amni, Balqiis Insights",
+   "items": [
+    "Akhri maqaalka oo dhan: maragmagazine.so"
+   ],
+   "start": 160.0,
+   "end": 180.0,
+   "outro": true
+  }
+ ]
+}

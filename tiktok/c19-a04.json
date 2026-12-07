@@ -1,0 +1,199 @@
+{
+ "issue": "Cadadka 19-aad · Oct 2026",
+ "scenes": [
+  {
+   "start": 0,
+   "end": 20,
+   "type": "hero",
+   "icon": "flag",
+   "kicker": "Siyaasad · Maxamed Yuusuf Cali",
+   "title": "Puntland 1998: dadku ma khasaareen mise way ka faa'iideen?",
+   "note": "Qaybta 2aad · Qoraagu wuxuu ahaa madaxii ugu horreeyay ee Xafiiska Difaaca Xuquuqda Aadanaha Puntland"
+  },
+  {
+   "start": 20,
+   "end": 40,
+   "type": "compare",
+   "kicker": "Ballanqaadyadii",
+   "title": "Axdiga iyo dastuurka",
+   "left": {
+    "label": "Axdiga 1998",
+    "icon": "document",
+    "color": "blue",
+    "points": [
+     "Nabad, cadaalad iyo sharaf",
+     "Awood si ballaaran loo qaybiyo",
+     "Madaxbannaanidu waa shacabka"
+    ]
+   },
+   "right": {
+    "label": "Dastuurka 2012",
+    "icon": "book",
+    "color": "green",
+    "points": [
+     "Masuulku waa adeege",
+     "Awoodda dawladda dan gaar looma qaato",
+     "7 mabda' oo shareecadu ka mid tahay"
+    ]
+   }
+  },
+  {
+   "start": 40,
+   "end": 60,
+   "type": "cards",
+   "kicker": "Tusaalaha Islaamka",
+   "title": "Cumar bin Cabdicasiis: shan tiir",
+   "items": [
+    [
+     "book",
+     "Quraanka, Sunnada iyo shuuro"
+    ],
+    [
+     "money",
+     "Hantida la boobay oo Baytulmaalka lagu celiyo"
+    ],
+    [
+     "scales",
+     "Garsoor madax-bannaan"
+    ],
+    [
+     "eye",
+     "La-xisaabtan iyo mushahar go'an"
+    ],
+    [
+     "people",
+     "Wadahadal iyo ilaalinta xuquuqda"
+    ]
+   ]
+  },
+  {
+   "start": 60,
+   "end": 80,
+   "type": "steps",
+   "kicker": "Ibnu Khalduun",
+   "title": "Shanta marxaladood ee dawladda",
+   "items": [
+    [
+     "flag",
+     "Guul iyo qabsasho"
+    ],
+    [
+     "person",
+     "Kali-talis"
+    ],
+    [
+     "building",
+     "Raaxo iyo dhisme"
+    ],
+    [
+     "money",
+     "Ku qanac hantida la dhaxlay"
+    ],
+    [
+     "warning",
+     "Hoos u dhac: canshuur iyo isqasaar"
+    ]
+   ]
+  },
+  {
+   "start": 80,
+   "end": 100,
+   "type": "icons",
+   "kicker": "Reer galbeedka",
+   "title": "Tiirarka dimuqraadiyadda",
+   "items": [
+    [
+     "ballot",
+     "Doorasho xor ah"
+    ],
+    [
+     "scales",
+     "Kala-qaybinta awoodaha"
+    ],
+    [
+     "lock",
+     "Sharci iyo xorriyaad"
+    ],
+    [
+     "globe",
+     "Westphalia 1648"
+    ]
+   ]
+  },
+  {
+   "start": 100,
+   "end": 120,
+   "type": "compare",
+   "kicker": "Falanqayn",
+   "title": "Hoggaamiye iyo shacab",
+   "left": {
+    "label": "Dimuqraadiyad",
+    "icon": "people",
+    "color": "green",
+    "points": [
+     "Hoggaamiyuhu waa adeege",
+     "Xilku waa ku-meel-gaar",
+     "La-xisaabtan joogto ah"
+    ]
+   },
+   "right": {
+    "label": "Puntland",
+    "icon": "person",
+    "color": "red",
+    "points": [
+     "Shacabku waa raciyad",
+     "Qabiil ayaa saldhig ah",
+     "Shareecada lama dhaqan gelin"
+    ]
+   }
+  },
+  {
+   "start": 120,
+   "end": 140,
+   "type": "cards",
+   "kicker": "Dhibaatooyinka",
+   "title": "Halka ay wax ka xumaadeen",
+   "items": [
+    [
+     "megaphone",
+     "Ballanqaadyo aan la oofin"
+    ],
+    [
+     "person",
+     "Amaan iyo faanfaan hoggaamiye"
+    ],
+    [
+     "cross",
+     "Masuul aan la xisaabtamin"
+    ],
+    [
+     "people",
+     "Qaraabo-kiil iyo qabiil"
+    ],
+    [
+     "building",
+     "Jaranjaro loo maro kuraasta federaalka"
+    ]
+   ]
+  },
+  {
+   "start": 140,
+   "end": 160,
+   "type": "hero",
+   "icon": "warning",
+   "kicker": "Natiijada",
+   "title": "Nidaamkii 1998 wuu ku guuldarraystay hadafkiisii",
+   "sub": "Ku celcelinta cabudhinta iyo qabyaaladda waxay keenaysaa aayahii taliskii hore"
+  },
+  {
+   "start": 160,
+   "end": 180,
+   "type": "hero",
+   "icon": "ballot",
+   "kicker": "Gunaanad",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "title": "Puntland xaggee u socotaa?"
+  }
+ ]
+}

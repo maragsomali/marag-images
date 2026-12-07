@@ -1,0 +1,183 @@
+{
+ "issue": "Cadadka 19-aad · Oct 2026",
+ "scenes": [
+  {
+   "start": 0,
+   "end": 20,
+   "type": "hero",
+   "icon": "lightbulb",
+   "kicker": "Bulsho · Mohamed Hussein Subeyr",
+   "title": "Indheergaradka Soomaaliyeed: dhab mise dhalanteed?",
+   "note": "Aqoontu ma u adeegtaa bulshada mise qabiilka iyo siyaasadda?"
+  },
+  {
+   "start": 20,
+   "end": 40,
+   "type": "cards",
+   "kicker": "Qeexid",
+   "title": "Yaa ah indheergarad?",
+   "items": [
+    [
+     "book",
+     "Aqoon uu ku fahmo deegaankiisa"
+    ],
+    [
+     "megaphone",
+     "Runta u sheega awoodda"
+    ],
+    [
+     "eye",
+     "Bulshada ka toosiya hurdada"
+    ]
+   ]
+  },
+  {
+   "start": 40,
+   "end": 60,
+   "type": "compare",
+   "kicker": "Gramsci (1971)",
+   "title": "Laba nooc oo indheergarad",
+   "left": {
+    "label": "Dhaqameed",
+    "icon": "chalkboard",
+    "color": "blue",
+    "points": [
+     "Macallimiin",
+     "Wadaaddo",
+     "Door bulsho oo soo jireen ah"
+    ]
+   },
+   "right": {
+    "label": "Kooxeed",
+    "icon": "people",
+    "color": "green",
+    "points": [
+     "Ku xiran koox",
+     "U dooda danaheeda",
+     "Qaabeeya fikirkeeda"
+    ]
+   }
+  },
+  {
+   "start": 60,
+   "end": 80,
+   "type": "dots",
+   "kicker": "Caqabadda 1aad",
+   "title": "Aqoon ka go'day waaqica",
+   "total": 100,
+   "highlight": 39,
+   "big": "39%",
+   "big_label": "carruurta da'da dugsiga hoose ayaa iskuul ku jiray 2022 (Bangiga Adduunka)"
+  },
+  {
+   "start": 80,
+   "end": 100,
+   "type": "cards",
+   "kicker": "Caqabadda 2aad",
+   "title": "Qabyaaladda iyo fikirka xorta ah",
+   "items": [
+    [
+     "people",
+     "Qabiilku waa qaab bulsho oo jira"
+    ],
+    [
+     "warning",
+     "Khatar marka uu noqdo halbeegga runta"
+    ],
+    [
+     "lock",
+     "Bulhan: indheergarad maxbuus ah"
+    ],
+    [
+     "eye",
+     "Said: dhaleecee dhinacaaga"
+    ]
+   ]
+  },
+  {
+   "start": 100,
+   "end": 120,
+   "type": "icons",
+   "kicker": "Caqabadda 3aad",
+   "title": "Aqoon loo adeegsado siyaasad",
+   "items": [
+    [
+     "money",
+     "Shahaado = shaqo keliya"
+    ],
+    [
+     "building",
+     "U dhowaanshaha taliyayaasha"
+    ],
+    [
+     "document",
+     "Cilmi-baaris deeq-bixiye u janjeerta"
+    ],
+    [
+     "computer",
+     "\"Ayax\" baraha bulshada"
+    ]
+   ]
+  },
+  {
+   "start": 120,
+   "end": 140,
+   "type": "timeline",
+   "kicker": "Fikirka caalamka",
+   "title": "Codadka uu qoraagu tixraacay",
+   "items": [
+    [
+     "1927",
+     "Benda: khiyaanada indheergaradka"
+    ],
+    [
+     "1971",
+     "Gramsci: dhaqameed iyo kooxeed"
+    ],
+    [
+     "1994",
+     "Said: runta u sheeg awoodda"
+    ],
+    [
+     "2019",
+     "Kuru: culimada iyo taliyayaasha"
+    ]
+   ]
+  },
+  {
+   "start": 140,
+   "end": 160,
+   "type": "steps",
+   "kicker": "Xalka",
+   "title": "Indheergaradka loo baahan yahay",
+   "items": [
+    [
+     "lightbulb",
+     "Wacyi dhisa"
+    ],
+    [
+     "scales",
+     "Hal halbeeg ku qiyaasa"
+    ],
+    [
+     "chart",
+     "Cilmi-baaris iyo xal"
+    ],
+    [
+     "book",
+     "Af Soomaali aqoon ku gudbiya"
+    ]
+   ]
+  },
+  {
+   "start": 160,
+   "end": 180,
+   "type": "hero",
+   "icon": "megaphone",
+   "kicker": "Gunaanad",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "title": "TikTok, Facebook iyo YouTube: madal wacyi"
+  }
+ ]
+}

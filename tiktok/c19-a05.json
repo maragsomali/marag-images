@@ -1,0 +1,193 @@
+{
+ "issue": "Cadadka 19-aad · Oct 2026",
+ "scenes": [
+  {
+   "start": 0,
+   "end": 20,
+   "type": "hero",
+   "icon": "flag",
+   "kicker": "Siyaasad · Abdullahi Hamud",
+   "title": "Jamhuuriyadda Saddexaad ma la badbaadin karaa?",
+   "note": "Qoraagu wuxuu ahaa Wasiiru Dowlaha Xafiiska Ra'iisul Wasaaraha (2017–2020)"
+  },
+  {
+   "start": 20,
+   "end": 40,
+   "type": "timeline",
+   "kicker": "Taariikhda",
+   "title": "Saddex jamhuuriyadood",
+   "items": [
+    [
+     "1960",
+     "Jamhuuriyaddii 1aad: doorasho, kadib kala-qaybsanaan"
+    ],
+    [
+     "1969",
+     "Jamhuuriyaddii 2aad: awood hal nin 21 sano"
+    ],
+    [
+     "1991",
+     "Burburkii dawladda dhexe"
+    ],
+    [
+     "2012",
+     "Jamhuuriyadda 3aad: dastuur KMG ah iyo federaal"
+    ]
+   ]
+  },
+  {
+   "start": 40,
+   "end": 60,
+   "type": "hero",
+   "icon": "lightbulb",
+   "kicker": "Casharka taariikhda",
+   "title": "Hay'ado ka cimri dheer shakhsiyaadka",
+   "sub": "Awood la wadaago iyo khilaaf si nabad ah lagu xalliyo"
+  },
+  {
+   "start": 60,
+   "end": 80,
+   "type": "icons",
+   "kicker": "Federaalka",
+   "title": "Afar arrin oo weli furan",
+   "items": [
+    [
+     "scales",
+     "Qaybsiga awoodaha"
+    ],
+    [
+     "money",
+     "Dakhliga iyo khayraadka"
+    ],
+    [
+     "lock",
+     "Amniga iyo garsoorka"
+    ],
+    [
+     "ballot",
+     "Doorashada iyo dastuurka"
+    ]
+   ]
+  },
+  {
+   "start": 80,
+   "end": 100,
+   "type": "cards",
+   "kicker": "Calaamadaha khatarta",
+   "title": "Khataraha Jamhuuriyadda 3aad",
+   "items": [
+    [
+     "ballot",
+     "Khilaaf ku saabsan sharciga doorashada"
+    ],
+    [
+     "building",
+     "Kalsoonida federaalka oo daciifta"
+    ],
+    [
+     "people",
+     "Shacabka oo kalsoonida lumiya"
+    ],
+    [
+     "warning",
+     "Amni daciif ah"
+    ]
+   ]
+  },
+  {
+   "start": 100,
+   "end": 120,
+   "type": "compare",
+   "kicker": "Doorashada",
+   "title": "Badbaadin mise bilow cusub?",
+   "left": {
+    "label": "Badbaadi 3aad",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Heshiis siyaasadeed oo dhammaystiran",
+     "Dib-u-habayn dastuur",
+     "Doorasho la isku halleyn karo"
+    ]
+   },
+   "right": {
+    "label": "Jamhuuriyad 4aad",
+    "icon": "document",
+    "color": "blue",
+    "points": [
+     "Haddii dib-u-habayntu fashilanto",
+     "Heshiis aasaasi ah oo cusub",
+     "Ma aha magac beddel"
+    ]
+   }
+  },
+  {
+   "start": 120,
+   "end": 140,
+   "type": "steps",
+   "kicker": "Lix mabda'",
+   "title": "Saldhigga Jamhuuriyad 4aad",
+   "items": [
+    [
+     "document",
+     "Heshiis dastuuri oo dhammaystiran"
+    ],
+    [
+     "scales",
+     "Federaal cad iyo maxkamado madax-bannaan"
+    ],
+    [
+     "ballot",
+     "Doorasho xor ah"
+    ],
+    [
+     "building",
+     "Hay'ado madax-bannaan"
+    ],
+    [
+     "people",
+     "Muwaadinnimo: haween, dhallinyaro, laga-tirada-badan"
+    ],
+    [
+     "money",
+     "Heshiis amni iyo dhaqaale"
+    ]
+   ]
+  },
+  {
+   "start": 140,
+   "end": 160,
+   "type": "icons",
+   "kicker": "Hirgelinta",
+   "title": "Afar marxaladood",
+   "items": [
+    [
+     "check",
+     "Dejin xiisadda iyo heshiis doorasho"
+    ],
+    [
+     "people",
+     "Shir dastuuri qaran"
+    ],
+    [
+     "megaphone",
+     "La-tashi shacab iyo ansixin"
+    ],
+    [
+     "clock",
+     "Fulin jadwal leh iyo kormeer"
+    ]
+   ]
+  },
+  {
+   "start": 160,
+   "end": 180,
+   "type": "hero",
+   "icon": "building",
+   "kicker": "Gunaanad",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "title": "Jamhuuriyad ka cimri dheer hoggaamiyeyaasha"
+  }
+ ]
+}

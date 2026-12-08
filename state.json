@@ -4,9 +4,10 @@
  "articles_done": [
   "https://maragmagazine.so/quwadda-soo-koraysa-tan-talada-haysa-qaybta-2aad",
   "https://maragmagazine.so/kalsoonida-bangiyada-soomaaliya-xatooyada-gudaha-iyo-daldaloollooyinka-maamulka-maaliyadee",
-  "https://maragmagazine.so/qodobbo%20fure%20u%20ah%20fahamka%20taariikhda%20soomaaliya"
+  "https://maragmagazine.so/qodobbo%20fure%20u%20ah%20fahamka%20taariikhda%20soomaaliya",
+  "https://maragmagazine.so/soomaaliyeey-kee-bay-noogu-badisaa-midnimo-mise-kala-qaybsanaan"
  ],
- "last_posted_date": "2026-12-07",
+ "last_posted_date": "2026-12-08",
  "tiktok": {
   "issue_url": "https://maragmagazine.so/cadadyo/cadadka-19-cadadka-19aad",
   "issues_index": "https://maragmagazine.so/cadadyo",
@@ -20,18 +21,21 @@
    "https://maragmagazine.so/dhan-mise-dhimman-siyaasadda-waxbarashada-puntland-qaybta-saddexaad",
    "https://maragmagazine.so/hannaanka-dawladnimo-iyo-maamul-ee-puntland-qaadatay-1998-dadka-ma-khasaareen-mise-waa-ku-",
    "https://maragmagazine.so/soomaaliya-jamhuuriyadda-saddexaad-ma-la-badbaadin-karaa-mise-waxay-u-baahan-tahay-jamhuur",
-   "https://maragmagazine.so/kaalinta-indheergaradka-soomaaliyeed-dhab-mise-dhalanteed"
+   "https://maragmagazine.so/kaalinta-indheergaradka-soomaaliyeed-dhab-mise-dhalanteed",
+   "https://maragmagazine.so/puntland-ma-gooni-isu-taag-mise-dib-u-dhiska-dawladnimadeena",
+   "https://maragmagazine.so/tayada-mise-tirada-qiimeyn-ku-saabsan-maalgashiga-tacliinta-sare-ee-soomaaliya-iyo-shaqaal",
+   "https://maragmagazine.so/garsoorka-iyo-cadaaladda-soomaaliya-kalsooni-darrada-maxkamadaha-iyo-doorka-garsoorka-dhaq"
   ],
-  "next_file_index": 7,
+  "next_file_index": 10,
   "rule": "Main track starts at issue 19 and goes DOWN (19, 18, 17 ... 1). PRIORITY: when a new issue is published (usually around the 28th), switch videos to that new issue until all its articles are done (about 4 days at 3/day), then return to the main track where it stopped. Never repeat an article already in articles_done; skip such articles (issue 1 articles 1-4 are already done).",
   "main_issue_number": 19,
   "priority_issue_url": null,
   "direction": "down",
-  "prepared_for": "2026-12-06",
+  "prepared_for": "2026-12-08",
   "prepared_videos": [
-   "tiktok/c19-a01.mp4",
-   "tiktok/c19-a02.mp4",
-   "tiktok/c19-a03.mp4"
+   "tiktok/c19-a07.mp4",
+   "tiktok/c19-a08.mp4",
+   "tiktok/c19-a09.mp4"
   ]
  },
  "latest_issue_number": 20,

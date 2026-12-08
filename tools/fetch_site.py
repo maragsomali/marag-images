@@ -53,7 +53,7 @@ with sync_playwright() as p:
             u = urlparse(href)
             if not u.netloc.endswith("maragmagazine.so"): continue
             path = u.path.rstrip("/") or "/"
-            if path in NAV or path.startswith(("/cadadyo", "/qoraa", "/qorayaal", "/qaybta")): continue
+            if path in NAV or path.startswith(("/cadadyo", "/qoraa", "/qorayaal", "/qaybta", "/akhri")): continue
             url = BASE + u.path
             if url not in arts: arts.append(url)
         iss["articles"] = arts

@@ -1,0 +1,186 @@
+{
+ "issue": "Cadadka 19-aad · Oct 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "gavel",
+   "kicker": "Sharci · Fartuun Saalax Axmed",
+   "title": "Maxkamadaha Soomaaliya: maxaa kalsoonida lumiyay?",
+   "note": "Garsoorku waa tiir dawladnimada iyo xuquuqda muwaadinka",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "icons",
+   "kicker": "Nidaamyo is barbar socda",
+   "title": "Saddex garsoor",
+   "items": [
+    [
+     "gavel",
+     "Maxkamadaha rasmiga ah"
+    ],
+    [
+     "people",
+     "Garsoorka dhaqanka"
+    ],
+    [
+     "book",
+     "Garsoorka Shareecada"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "cards",
+   "kicker": "Kalsooni-darrada",
+   "title": "Maxaa dhaawacay maxkamadaha?",
+   "items": [
+    [
+     "clock",
+     "Dib-u-dhac dacwadaha"
+    ],
+    [
+     "money",
+     "Kharash badan"
+    ],
+    [
+     "warning",
+     "Musuqmaasuq laga shakiyo"
+    ],
+    [
+     "building",
+     "Faragelin siyaasadeed"
+    ],
+    [
+     "people",
+     "Saamaynta qabiilka"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "hero",
+   "icon": "scales",
+   "kicker": "Caddaaladda",
+   "title": "Maxkamaddu waa inay qof walba u siman tahay",
+   "sub": "Lacag, qabiil iyo maqaam toona yaanay go'aanka beddelin",
+   "note": "Haddii kale, muwaadinku meel kale ayuu xal ka raadiyaa",
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "compare",
+   "kicker": "Garsoorka dhaqanka",
+   "title": "Odayaasha: faa'iido iyo xad",
+   "left": {
+    "label": "Faa'iido",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "U dhow dadka",
+     "Habraac fudud",
+     "Ilaaliya xiriirka"
+    ]
+   },
+   "right": {
+    "label": "Xad",
+    "icon": "warning",
+    "color": "red",
+    "points": [
+     "Sinnaan la'aan",
+     "Tabar-yarka ayaa khasaara",
+     "Cadaadis bulsho"
+    ]
+   },
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "cards",
+   "kicker": "Maxkamadaha Shareecada",
+   "title": "Kalsooni diimeed",
+   "items": [
+    [
+     "book",
+     "Aqoonta diinta iyo qiyamka bulshada"
+    ],
+    [
+     "scales",
+     "Magaca Shareecadu kaliya caddaalad ma aha"
+    ],
+    [
+     "check",
+     "Dhowr xuquuqda iyo dhexdhexaadnimada"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "steps",
+   "kicker": "Dib-u-dhis",
+   "title": "Sidee kalsoonida loo soo celin karaa?",
+   "items": [
+    [
+     "lock",
+     "Garsoor madax-bannaan"
+    ],
+    [
+     "eye",
+     "La dagaallan musuqmaasuqa"
+    ],
+    [
+     "clock",
+     "Dacwado degdeg ah, kharash yar"
+    ],
+    [
+     "school",
+     "Tababar garsoorayaasha"
+    ],
+    [
+     "people",
+     "Iskaashi saddexda nidaam"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "icons",
+   "kicker": "Waxa bulshadu doonayso",
+   "title": "Caddaalad la heli karo",
+   "items": [
+    [
+     "check",
+     "La heli karo"
+    ],
+    [
+     "lightbulb",
+     "La fahmi karo"
+    ],
+    [
+     "scales",
+     "Siman"
+    ],
+    [
+     "flag",
+     "Waafaqsan qiyamka"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "gavel",
+   "kicker": "Gunaanad",
+   "title": "Kalsoonida laguma kasbado baaqyo, waxaa lagu kasbadaa caddaalad muuqata",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

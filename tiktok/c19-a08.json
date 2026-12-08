@@ -1,0 +1,169 @@
+{
+ "issue": "Cadadka 19-aad · Oct 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "school",
+   "kicker": "Bulsho · Mohamed Abdiwahid Mohamed",
+   "title": "Tacliinta sare: tayada mise tirada?",
+   "note": "Jaamacado badan, laakiin shaqo intee la helaa?",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "timeline",
+   "kicker": "Koritaan degdeg ah",
+   "title": "Jaamacadaha Soomaaliya",
+   "items": [
+    [
+     "Hore",
+     "Hal jaamacad dawladeed, ~4,000 arday"
+    ],
+    [
+     "2013",
+     "~50 hay'adood, 50,000+ arday (HIPS)"
+    ],
+    [
+     "2020",
+     "76 diiwaangashan, 126 liis aan rasmi ahayn"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "cards",
+   "kicker": "Kormeer la'aan",
+   "title": "Tiro aan la isku raacsanayn",
+   "big": "126",
+   "big_label": "Jaamacadood oo gaar loo leeyahay (liiska SIDRA)",
+   "items": [
+    [
+     "globe",
+     "Ka badan Kenya, Tanzania iyo Itoobiya"
+    ],
+    [
+     "eye",
+     "NCHE: diiwaangelin iyo kormeer"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "dots",
+   "kicker": "Suuqa shaqada",
+   "title": "Dhallinyarada 15–34",
+   "total": 100,
+   "highlight": 60,
+   "big": "60%+",
+   "big_label": "Kuma jiraan shaqo, waxbarasho ama tababar (IEA, 2025)",
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "cards",
+   "kicker": "Tirooyinka shaqada",
+   "title": "Dhallinyaro badan, shaqo yar",
+   "items": [
+    [
+     "people",
+     "80%+ dadka waa ka yar 35 sano (UNDP)"
+    ],
+    [
+     "chart",
+     "34% shaqo-la'aan da'da 15–24 (2025)"
+    ],
+    [
+     "building",
+     "Suuqa wuxuu ku tiirsan yahay qaybta aan rasmiga ahayn"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "icons",
+   "kicker": "Tayada macallimiinta",
+   "title": "2,501 macallin (HIPS 2013)",
+   "items": [
+    [
+     "school",
+     "11% PhD"
+    ],
+    [
+     "book",
+     "50% Master's"
+    ],
+    [
+     "document",
+     "39% Bachelor"
+    ],
+    [
+     "warning",
+     "86%: awood yar"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "cards",
+   "kicker": "Kaabayaasha",
+   "title": "44 hay'adood oo la baaray",
+   "items": [
+    [
+     "book",
+     "28 keliya ayaa maktabad lahaa"
+    ],
+    [
+     "computer",
+     "32 shaybaar kombiyuutar"
+    ],
+    [
+     "lightbulb",
+     "15 daabacaad, midna cilmi-baaris dhab ah"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "compare",
+   "kicker": "Su'aasha muhiimka ah",
+   "title": "Shahaado mise xirfad?",
+   "left": {
+    "label": "Shahaado",
+    "icon": "document",
+    "color": "blue",
+    "points": [
+     "Barnaamij la dhammeeyay",
+     "Tiro qalin-jabiye",
+     "Niyad-jab haddii shaqo la waayo"
+    ]
+   },
+   "right": {
+    "label": "Xirfad",
+    "icon": "computer",
+    "color": "green",
+    "points": [
+     "Xallin dhibaato",
+     "Falanqayn xog",
+     "Maareyn mashruuc"
+    ]
+   },
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "chart",
+   "kicker": "Gunaanad",
+   "title": "Maalgashiga ha laga wareejiyo tirada, loona gudbo tayada",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

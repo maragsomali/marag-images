@@ -1,0 +1,184 @@
+{
+ "issue": "Cadadka 19-aad · Oct 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "flag",
+   "kicker": "Siyaasad · Zakaria Axmed Maxamed (Rabiica)",
+   "title": "Puntland: gooni-isu-taag mise dib-u-dhiska dawladnimada?",
+   "note": "Qoraaga: sharciyaqaan, SIDRA Institute",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "timeline",
+   "kicker": "Aasaaska",
+   "title": "Puntland iyo federaalka",
+   "items": [
+    [
+     "1998",
+     "Puntland ayaa la aasaasay"
+    ],
+    [
+     "2012",
+     "Dastuurka Puntland oo la dhammaystiray"
+    ],
+    [
+     "2026",
+     "28 sano kadib: maxaa la gaaray?"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "cards",
+   "kicker": "Dastuurka",
+   "title": "Ujeeddadii loo dhisay",
+   "items": [
+    [
+     "building",
+     "Maamul goboleed iyo dawladnimo shaqaysa"
+    ],
+    [
+     "people",
+     "Ka qayb qaadashada dib-u-dhiska Soomaaliya"
+    ],
+    [
+     "document",
+     "Dastuur federaal ah oo lagu heshiiyo"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "compare",
+   "kicker": "Qiimeyn daacad ah",
+   "title": "28 sano: guul iyo gaabis",
+   "left": {
+    "label": "La gaaray",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Hay'ado iyo golayaal",
+     "Amni ka wanaagsan koonfurta",
+     "Maamul soo jiray"
+    ]
+   },
+   "right": {
+    "label": "Weli dhiman",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "Hay'ado daciif ah",
+     "Adeegyo yar",
+     "Maamul-daadejin la'aan"
+    ]
+   },
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "hero",
+   "icon": "document",
+   "kicker": "Qodobka 4aad, farqadda 3aad",
+   "title": "Xaqa dib-u-eegista masiirka",
+   "sub": "Haddii federaal lagu heshiiyo la waayo, Puntland waxay dib u eegi kartaa masiirkeeda",
+   "note": "Tan iyo 2012 masuuliyiintu si isa soo taraysa ayay u adeegsadaan",
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "icons",
+   "kicker": "Fikirka gooni-isu-taagga",
+   "title": "Maxaa dhaliyay?",
+   "items": [
+    [
+     "warning",
+     "Niyad-jab siyaasadeed"
+    ],
+    [
+     "scales",
+     "Federaal aan hirgelin"
+    ],
+    [
+     "building",
+     "Khilaaf dowlad-goboleed iyo dhexe"
+    ],
+    [
+     "people",
+     "Tabashooyin gudaha"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "steps",
+   "kicker": "Dhibaatadu waa gudaha",
+   "title": "Waxa mudnaanta leh",
+   "items": [
+    [
+     "building",
+     "Xoojinta hay'adaha"
+    ],
+    [
+     "money",
+     "Maaliyad hufan"
+    ],
+    [
+     "person",
+     "Shaqaale karti ku dhisan"
+    ],
+    [
+     "check",
+     "Adeegyo tayo leh"
+    ],
+    [
+     "eye",
+     "Isla-xisaabtan gudaha"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "compare",
+   "kicker": "Kala saar labada",
+   "title": "Difaac xuquuq iyo go'itaan",
+   "left": {
+    "label": "Difaac xuquuq",
+    "icon": "scales",
+    "color": "green",
+    "points": [
+     "Sharci iyo dastuur",
+     "Puntland adag",
+     "Qayb ka ah Soomaaliya"
+    ]
+   },
+   "right": {
+    "label": "Go'itaan",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "Xuduud cusub",
+     "Ma dhiso hay'ad",
+     "Ma keeno caddaalad"
+    ]
+   },
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "lightbulb",
+   "kicker": "Gunaanad",
+   "title": "Ka guur dawladnimo qofeed, u gudub dawladnimo hay'adeed",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

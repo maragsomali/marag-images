@@ -1,0 +1,174 @@
+{
+ "issue": "Cadadka 19-aad · Oct 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "book",
+   "kicker": "Bulsho · Muxyadiin Xuseen Ciid",
+   "title": "Heshiis-doon: raadinta nabadda",
+   "sub": "Buug uu qoray Warsame Axmed Camalle",
+   "note": "Nabaddu ma aha dagaal la'aan oo keliya",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "icons",
+   "kicker": "Buugga",
+   "title": "Maxuu ka hadlayaa?",
+   "items": [
+    [
+     "warning",
+     "Colaadda"
+    ],
+    [
+     "people",
+     "Kala-qaybsanaanta"
+    ],
+    [
+     "eye",
+     "Cabsida"
+    ],
+    [
+     "check",
+     "Nabad waarta"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "hero",
+   "icon": "people",
+   "kicker": "Farriinta koowaad",
+   "title": "Heshiisku ma aha isku-mid-noqosho",
+   "sub": "Waa awoodda lagu wada noolaado iyadoo la kala duwan yahay",
+   "note": "Kala duwanaanshuhu khasab ma aha inuu colaad dhalo",
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "steps",
+   "kicker": "Sheekada eeyaha",
+   "title": "Miciya Weyne iyo Qaylo Weyne",
+   "items": [
+    [
+     "lock",
+     "Cirfiid: eey uu isku difaaco"
+    ],
+    [
+     "warning",
+     "Dhinaca kale: eey la mid ah"
+    ],
+    [
+     "chart",
+     "Cabsidu way korortaa"
+    ],
+    [
+     "cross",
+     "Amnigii lama helin"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "hero",
+   "icon": "scales",
+   "kicker": "Su'aasha furaha ah",
+   "title": "Nabad ma la wadaagi karaa, markey qaybsan tahay?",
+   "note": "Amnigaagu haddii uu deriska u yahay cabsi, labadiinaba amni-darro ayaa sugaysa",
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "compare",
+   "kicker": "Xusuusta colaadda",
+   "title": "Aargoosi mise heshiis?",
+   "left": {
+    "label": "Aargoosi",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "Dhibkayga oo keliya",
+     "Taariikh hal dhinac",
+     "Nacayb la dhaxlo"
+    ]
+   },
+   "right": {
+    "label": "Heshiis",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Xanuunka labada dhinac",
+     "Masuuliyaddayda",
+     "Khasaare la wadaago"
+    ]
+   },
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "cards",
+   "kicker": "Geeddi Dheere",
+   "title": "Erayga \"annaga\"",
+   "items": [
+    [
+     "people",
+     "Dhimanayaashu waa dadkeenna"
+    ],
+    [
+     "person",
+     "Agoontu waa carruurteenna"
+    ],
+    [
+     "flag",
+     "Geed hal jirid, laamo kala duwan"
+    ],
+    [
+     "warning",
+     "Diyaaraduhu hub bay keenaan, nabad ma keenaan"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "compare",
+   "kicker": "Qiimeynta buugga",
+   "title": "Xoog iyo xad",
+   "left": {
+    "label": "Xoogga",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Af la fahmi karo",
+     "Kharashka dhabta ah",
+     "Akhristaha ayaa dooda"
+    ]
+   },
+   "right": {
+    "label": "Xadka",
+    "icon": "lightbulb",
+    "color": "blue",
+    "points": [
+     "Khudbado toos ah",
+     "Hay'ado si kooban",
+     "Midnimo waa bilow"
+    ]
+   },
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "lightbulb",
+   "kicker": "Gunaanad",
+   "title": "Raadinta nabadda yaanan ka daalin",
+   "sub": "Dhaxalka jiilka dambe maanta ayuu inaga bilaabmaa",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

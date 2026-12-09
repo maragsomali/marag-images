@@ -1,0 +1,181 @@
+{
+ "issue": "Cadadka 19-aad · Oct 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "book",
+   "kicker": "Diin iyo Dawlad · Dr Mohamed Ali",
+   "title": "Calmaaniyadda iyo Shareecada",
+   "sub": "Taxanaha Diin iyo Dawlad, qaybta 6aad",
+   "note": "Sidee calmaaniyaddu u aragtaa sharci-dejinta?",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "icons",
+   "kicker": "Axwaasha shakhsiga",
+   "title": "Tanaasul qayb ah?",
+   "items": [
+    [
+     "people",
+     "Guurka"
+    ],
+    [
+     "cross",
+     "Furriinka"
+    ],
+    [
+     "money",
+     "Dhaxalka"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "compare",
+   "kicker": "Sida qoraagu u arko",
+   "title": "Laba aragtiyood",
+   "left": {
+    "label": "Calmaaniyadda",
+    "icon": "building",
+    "color": "blue",
+    "points": [
+     "Diintu waa damiir",
+     "Masaajidka oo keliya",
+     "Sharcigu waa bulshada"
+    ]
+   },
+   "right": {
+    "label": "Islaamka",
+    "icon": "book",
+    "color": "green",
+    "points": [
+     "Abuurid iyo amar",
+     "Nolosha oo dhan",
+     "Waqti kasta"
+    ]
+   },
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "hero",
+   "icon": "person",
+   "kicker": "Tusaale: Turkiga",
+   "title": "Atatürk iyo la dagaallanka Shareecada",
+   "sub": "Sharciga Islaamka waxaa laga saaray nolosha oo dhan, xitaa qoyska",
+   "note": "Qoraagu: calmaaniyaddii ugu saamaynta badnayd dalalka Islaamka",
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "icons",
+   "kicker": "Xeerka qoyska",
+   "title": "Waxa la beddelay",
+   "items": [
+    [
+     "cross",
+     "Furriin la mamnuucay"
+    ],
+    [
+     "people",
+     "Afar xaas la diiday"
+    ],
+    [
+     "scales",
+     "Dhaxal la simay"
+    ],
+    [
+     "document",
+     "Xeer Swiss & Talyaani"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "compare",
+   "kicker": "Shakiib Araslaan",
+   "title": "Ka sii fogaatay Yurub",
+   "left": {
+    "label": "Galbeedka",
+    "icon": "building",
+    "color": "blue",
+    "points": [
+     "Kaniisado lama xirin",
+     "Cibaado lama taaban",
+     "Dawlad aan diin lahayn"
+    ]
+   },
+   "right": {
+    "label": "Atatürk",
+    "icon": "warning",
+    "color": "red",
+    "points": [
+     "Aadaanka Carabiga la diiday",
+     "Masaajid la xiray",
+     "Awqaaf la baabi'iyay"
+    ]
+   },
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "steps",
+   "kicker": "Doodda qoraaga",
+   "title": "Calmaaniyadda iyo sharci-dejinta",
+   "items": [
+    [
+     "people",
+     "Sharcigu waa xaq bulsho"
+    ],
+    [
+     "scales",
+     "Xaqii Alle aadanaha loo wareejiyo"
+    ],
+    [
+     "ballot",
+     "Baarlamaan xalaaleeya wax la xarrimay"
+    ],
+    [
+     "globe",
+     "Waqooyiga Afrika: qaar ayaa ku daydaay"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "cards",
+   "kicker": "Aragtida Islaamka",
+   "title": "Maxay Shareecadu u ansax tahay?",
+   "items": [
+    [
+     "book",
+     "Alle ayaa leh abuurid iyo amar (Al-Acraaf: 54)"
+    ],
+    [
+     "eye",
+     "Cilmigiisu wuxuu koobaa wax walba (Yuunus: 61)"
+    ],
+    [
+     "clock",
+     "Ku habboon waqti iyo goob kasta"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "scales",
+   "kicker": "Gunaanad",
+   "title": "Shareecadu waa xayndaab ilaaliya bulshada",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

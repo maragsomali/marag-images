@@ -1,0 +1,194 @@
+{
+ "issue": "Cadadka 19-aad · Oct 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "globe",
+   "kicker": "Siyaasad · Cabdiraxmaan Muxumed Cabdi",
+   "title": "Soomaaliya iyo dunida quwadaha badan",
+   "note": "Isbahaysiyo sii beddelmaya: fursad mise khatar?",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "steps",
+   "kicker": "Nidaamka caalamka",
+   "title": "Hal quwad ilaa quwado badan",
+   "items": [
+    [
+     "flag",
+     "Dagaalkii Qaboobaa kadib: Maraykan"
+    ],
+    [
+     "globe",
+     "Shiinaha oo kordhay, Ruushka oo soo noqday"
+    ],
+    [
+     "building",
+     "Turkiga, Imaaraadka, Sacuudiga, Hindiya"
+    ],
+    [
+     "clock",
+     "2026: Somaliland, dekedo, Turkiga"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "icons",
+   "kicker": "Quwadaha waaweyn",
+   "title": "Yaa Soomaaliya ku lug leh?",
+   "items": [
+    [
+     "flag",
+     "Maraykan: amniga"
+    ],
+    [
+     "globe",
+     "Shiinaha: Badda Cas"
+    ],
+    [
+     "building",
+     "Ruushka: diblomaasi"
+    ],
+    [
+     "people",
+     "Yurub: taageero amni"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "cards",
+   "kicker": "Quwadaha gobolka",
+   "title": "Dano kala duwan",
+   "items": [
+    [
+     "flag",
+     "Turkiga: ciidan, dekedo, shidaal"
+    ],
+    [
+     "money",
+     "Imaaraadka: dekedda Berbera"
+    ],
+    [
+     "check",
+     "Sacuudiga & Masar: midnimada"
+    ],
+    [
+     "warning",
+     "Itoobiya: marin badeed"
+    ],
+    [
+     "lock",
+     "Pakistan: difaac badeed"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "hero",
+   "icon": "globe",
+   "kicker": "Juqraafiga",
+   "title": "Xeeb dheer iyo Bab-el-Mandeb",
+   "sub": "Awood gorgortan, ama goob ay quwaduhu ku tartamaan",
+   "note": "Badda Cas iyo burcad-badeednimada ayaa muhiimadda kordhiya",
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "steps",
+   "kicker": "Amniga",
+   "title": "Mustaqbalka AUSSOM",
+   "items": [
+    [
+     "flag",
+     "ATMIS waxaa beddelay AUSSOM"
+    ],
+    [
+     "people",
+     "Ciidamada si tartiib ah loo dhimo"
+    ],
+    [
+     "money",
+     "Maalgelin hubanti la'aan ah"
+    ],
+    [
+     "warning",
+     "Khatar: ku-tiirsanaan laba-geesood"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "compare",
+   "kicker": "Tartanka quwadaha",
+   "title": "Fursado iyo khataro",
+   "left": {
+    "label": "Fursado",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Maalgelin & kaabayaal",
+     "Tababar & amni",
+     "Suuqyo cusub"
+    ]
+   },
+   "right": {
+    "label": "Khataro",
+    "icon": "warning",
+    "color": "red",
+    "points": [
+     "Ku-tiirsanaan",
+     "Faragelin dibadeed",
+     "Shuruud siyaasadeed"
+    ]
+   },
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "steps",
+   "kicker": "Talooyinka qoraaga",
+   "title": "Maxaa loo baahan yahay?",
+   "items": [
+    [
+     "document",
+     "Istaraatiijiyad qaran oo cad"
+    ],
+    [
+     "ballot",
+     "Baarlamaanka ha eego heshiisyada"
+    ],
+    [
+     "eye",
+     "Heshiisyo hufan oo sharci ah"
+    ],
+    [
+     "lock",
+     "Ciidan xoog leh & ciidan badeed"
+    ],
+    [
+     "scales",
+     "Siyaasad dibadeed dheellitiran"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "flag",
+   "kicker": "Gunaanad",
+   "title": "Ha ku tiirsanaan hal quwad: dheellitir iyo dan qaran",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

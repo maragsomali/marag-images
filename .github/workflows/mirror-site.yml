@@ -20,6 +20,7 @@ jobs:
         run: |
           git config user.name "marag-mirror-bot"
           git config user.email "actions@users.noreply.github.com"
+          date -u +%FT%TZ > cache/last_run.txt   # always commit, so the posting job sees a fresh mirror even when nothing changed
           git add cache
           git diff --cached --quiet || git commit -m "Update site mirror $(date -u +%F)"
           git pull --rebase

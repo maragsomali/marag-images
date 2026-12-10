@@ -1,0 +1,174 @@
+{
+ "issue": "Caddadka 18aad · Sept 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "globe",
+   "kicker": "Caalamka · Aadan Salaad (Aadan-Badiic)",
+   "title": "Bilashada Bariga iyo Galbashada Galbeedka",
+   "sub": "Awoodda caalamka oo u guuraysa Aasiya",
+   "note": "Qormada 1aad ee taxane, laga soo turjumay Ash-Shanqiidi",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "compare",
+   "kicker": "Isbeddelka awoodda",
+   "title": "Galbeed iyo Bari",
+   "left": {
+    "label": "Galbeedka Atlaantig",
+    "icon": "chart",
+    "color": "red",
+    "points": [
+     "Maraykanka iyo Yurub",
+     "Saameyn sii wiiqmaysa",
+     "Weli ku dheggan goobta"
+    ]
+   },
+   "right": {
+    "label": "Bariga Aasiya",
+    "icon": "chart",
+    "color": "green",
+    "points": [
+     "Kobaca Shiinaha",
+     "Soo-kabashada Ruushka",
+     "Doonaya inay buuxiyaan firaaqa"
+    ]
+   },
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "cards",
+   "kicker": "Ereyga",
+   "title": "Halka uu ka yimid",
+   "items": [
+    [
+     "document",
+     "1938: Al-Zayaat, maqaal difaaca Falastiin"
+    ],
+    [
+     "flag",
+     "Xilligii Cumar: Bari iyo Galbeed oo kulmay"
+    ],
+    [
+     "flag",
+     "Xilligii Salaaxuddiin: mar kale"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "hero",
+   "icon": "lightbulb",
+   "kicker": "Fiiro gaar ah",
+   "title": "\"Bariga\" halkan waa Shiinaha iyo Yuraasiya",
+   "sub": "Dunida Islaamku waa dhul u dhexeeya labada dhinac",
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "steps",
+   "kicker": "Ruushka",
+   "title": "Jahawareer kadib soo noqosho",
+   "items": [
+    [
+     "warning",
+     "Gorbachev: taag-darro"
+    ],
+    [
+     "warning",
+     "Yeltsin: jahawareer"
+    ],
+    [
+     "flag",
+     "Putin: soo-noqosho istaraatiiji"
+    ],
+    [
+     "globe",
+     "Yukrayn: isbeddelka oo dedejiyay"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "icons",
+   "kicker": "Aqoonyahannada",
+   "title": "Saddex aragtiyood",
+   "items": [
+    [
+     "flag",
+     "Reer Aasiya xamaasad leh"
+    ],
+    [
+     "warning",
+     "Reer Galbeed walaacsan (Mearsheimer)"
+    ],
+    [
+     "scales",
+     "Dhexdhexaad: wada-noolaansho"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "cards",
+   "kicker": "Manhajka: Geopolitics",
+   "title": "Juqraafigu waa saldhig",
+   "items": [
+    [
+     "globe",
+     "Jamaal Xamdaan: dawladda iyo dhulkeeda"
+    ],
+    [
+     "building",
+     "Spykman: wasiirradu way tagaan, buuruhu way joogaan"
+    ],
+    [
+     "chart",
+     "Juqraafigu wuxuu go'aamiyaa awoodda"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "steps",
+   "kicker": "Malik Binu Nebi",
+   "title": "Waxa dunida Islaamku u baahan tahay",
+   "items": [
+    [
+     "eye",
+     "Inay dunida taqaan"
+    ],
+    [
+     "person",
+     "Inay nafteeda taqaan"
+    ],
+    [
+     "megaphone",
+     "Inay dadka kale barto"
+    ],
+    [
+     "lightbulb",
+     "Aragti istiraatiiji ah"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "globe",
+   "kicker": "Gunaanad",
+   "title": "Ka gudub dhibbanaha, noqo wax-saameeye",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

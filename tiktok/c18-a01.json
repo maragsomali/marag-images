@@ -1,0 +1,166 @@
+{
+ "issue": "Caddadka 18aad · Sept 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "globe",
+   "kicker": "Siyaasad · Muxyadiin Xuseen Ciid",
+   "title": "Dr. Cumar Cismaan Raabi iyo damaca badda",
+   "sub": "Digniintii 1988 ee hamiga baddeed ee Itoobiya",
+   "note": "Buugga: L'État et le Pan-Somalisme (1988)",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "cards",
+   "kicker": "Taariikh",
+   "title": "Su'aal aan cusbayn",
+   "items": [
+    [
+     "clock",
+     "1977–78: dagaalkii Soomaaliya iyo Itoobiya"
+    ],
+    [
+     "book",
+     "1988: buugga Raabi oo soo baxay"
+    ],
+    [
+     "globe",
+     "Maanta: doodda dekedaha iyo Badda Cas"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "hero",
+   "icon": "book",
+   "kicker": "Bogga 187",
+   "title": "\"Quwad qaaradeed, dabadeedna quwad baddeed\"",
+   "sub": "Raabi: hamiga Itoobiya kuma ekaan doono berriga",
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "steps",
+   "kicker": "Doodda Raabi (bogagga 186–191)",
+   "title": "Sida uu u arkay",
+   "items": [
+    [
+     "flag",
+     "Dhulka gudaha: marxalad keliya"
+    ],
+    [
+     "globe",
+     "Yoolka: awood goboleed"
+    ],
+    [
+     "building",
+     "Xeebaha iyo marin-biyoodka"
+    ],
+    [
+     "people",
+     "Taageero shisheeye"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "icons",
+   "kicker": "Taariikhda uu soo qaatay",
+   "title": "Faragelin dibadeed",
+   "items": [
+    [
+     "building",
+     "Constantinople"
+    ],
+    [
+     "flag",
+     "Bortuqiiska"
+    ],
+    [
+     "globe",
+     "Gumaysiga Yurub"
+    ],
+    [
+     "people",
+     "Soofiyeedka iyo Kuuba"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "cards",
+   "kicker": "Badda Cas iyo Gacanka Cadmeed",
+   "title": "Ka weyn ganacsi",
+   "items": [
+    [
+     "globe",
+     "Waxay isku xiraan qaarado iyo suuqyo"
+    ],
+    [
+     "lock",
+     "Dano amni"
+    ],
+    [
+     "money",
+     "Miisaan dhaqaale"
+    ],
+    [
+     "chart",
+     "Saameyn: Bariga Afrika, Carabta, Bariga Dhexe"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "hero",
+   "icon": "flag",
+   "kicker": "Bogga 191",
+   "title": "Soomaaliya: bartamaha falanqaynta",
+   "sub": "Xeebta waa amni, madax-bannaani iyo miisaan istaraatiiji",
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "compare",
+   "kicker": "Kala saar",
+   "title": "Baahi iyo damac",
+   "left": {
+    "label": "Baahi marin-badeed",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Marin ganacsi sharci ah",
+     "Heshiis dekadeed",
+     "Isku xidh dhaqaale"
+    ]
+   },
+   "right": {
+    "label": "Damac dhuleed",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "Ku xadgudub madax-bannaani",
+     "Go'aan dal kale",
+     "Xuduud la jebiyo"
+    ]
+   },
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "lightbulb",
+   "kicker": "Gunaanad",
+   "title": "Dhulku marxalad, baddu hami",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "issue": "Caddadka 18aad · Sept 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "people",
+   "kicker": "Bulsho · Caasha Geele Diiriye",
+   "title": "Aanooyinka qabiilka iyo raadadka ay reebaan",
+   "sub": "Maxaa loogu aarsadaa qof aan waxba galabsan?",
+   "note": "Qoraagu waa xildhibaankii iyo wasiirkii ugu horreeyay ee dumar ah ee Puntland",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "cards",
+   "kicker": "Aano maxay tahay?",
+   "title": "Khilaaf aan xal loo helin",
+   "items": [
+    [
+     "people",
+     "Laba reer oo khilaafkoodu xal waayay"
+    ],
+    [
+     "warning",
+     "Reerka dilaaga ayaa la ugaarsadaa"
+    ],
+    [
+     "person",
+     "Qofka ugu magaca dheer ayaa la doortaa"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "compare",
+   "kicker": "Diinta iyo caadada",
+   "title": "Qisaas mise aano?",
+   "left": {
+    "label": "Diinta",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Nafuhu waa siman yihiin",
+     "Dilaaga keliya ayaa la qisaasaa",
+     "Ama mag lagu heshiiyo"
+    ]
+   },
+   "right": {
+    "label": "Aanada",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "Qof aan dambi gelin",
+     "Aargoosi ka badan dambiga",
+     "Jahli iyo caado"
+    ]
+   },
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "icons",
+   "kicker": "Sababaha",
+   "title": "Maxaa aanada huriya?",
+   "items": [
+    [
+     "warning",
+     "Cabsi in reer daciif loo arko"
+    ],
+    [
+     "lock",
+     "Dilaaga oo la gabaadsiiyo"
+    ],
+    [
+     "money",
+     "Hub, balwad iyo shaqo la'aan"
+    ],
+    [
+     "document",
+     "Heshiis qisaas oo maqan"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "hero",
+   "icon": "book",
+   "kicker": "Culimada iyo dhaqanka",
+   "title": "Hoggaanka dhaqanka oo awood beelay",
+   "sub": "Siyaasad, magaalo-joognimo iyo dilaa loo arko \"geesi\"",
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "cards",
+   "kicker": "Dowladda",
+   "title": "Maxaa hor istaagay?",
+   "items": [
+    [
+     "warning",
+     "Qabaa'il hub la mid ah kan dowladda haysta"
+    ],
+    [
+     "building",
+     "Dowlad dhexe oo daciif ah"
+    ],
+    [
+     "globe",
+     "Dilaaga oo u gudba deegaan kale"
+    ],
+    [
+     "people",
+     "Dib-u-heshiisiin aan ku filnayn"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "steps",
+   "kicker": "Xalka",
+   "title": "Tallaabooyinka qoraaga",
+   "items": [
+    [
+     "document",
+     "Heshiis dowladda iyo shacabka"
+    ],
+    [
+     "gavel",
+     "Dambiilayaasha sharciga la mariyo"
+    ],
+    [
+     "scales",
+     "Heshiis qisaas oo qabaa'ilka"
+    ],
+    [
+     "people",
+     "Isimada iyo culimada hormuud"
+    ],
+    [
+     "globe",
+     "Is-celinta dambiilayaasha"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "icons",
+   "kicker": "Wacyigelin",
+   "title": "Cid walba door bay leedahay",
+   "items": [
+    [
+     "book",
+     "Culimada"
+    ],
+    [
+     "people",
+     "Bulshada rayidka"
+    ],
+    [
+     "lightbulb",
+     "Indheergaradka"
+    ],
+    [
+     "building",
+     "Dowladda"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "scales",
+   "kicker": "Gunaanad",
+   "title": "Dilaaga keliya ha la qisaaso",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

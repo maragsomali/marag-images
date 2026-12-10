@@ -6,9 +6,10 @@
   "https://maragmagazine.so/kalsoonida-bangiyada-soomaaliya-xatooyada-gudaha-iyo-daldaloollooyinka-maamulka-maaliyadee",
   "https://maragmagazine.so/qodobbo%20fure%20u%20ah%20fahamka%20taariikhda%20soomaaliya",
   "https://maragmagazine.so/soomaaliyeey-kee-bay-noogu-badisaa-midnimo-mise-kala-qaybsanaan",
-  "https://maragmagazine.so/xil-ka-qaadista-guddoomiyaha-maxkamadda-sare-maxay-uga-dhigan-tahay-garsoorka-soomaaliya"
+  "https://maragmagazine.so/xil-ka-qaadista-guddoomiyaha-maxkamadda-sare-maxay-uga-dhigan-tahay-garsoorka-soomaaliya",
+  "https://maragmagazine.so/miyir-daboolka-xukun-jacaylka-hubris-syndrome-iyo-cilmi-nafsiga-siyaasadda"
  ],
- "last_posted_date": "2026-12-09",
+ "last_posted_date": "2026-12-10",
  "tiktok": {
   "issue_url": "https://maragmagazine.so/cadadyo/cadadka-18-caddadka-18-aad",
   "issues_index": "https://maragmagazine.so/cadadyo",
@@ -28,18 +29,21 @@
    "https://maragmagazine.so/garsoorka-iyo-cadaaladda-soomaaliya-kalsooni-darrada-maxkamadaha-iyo-doorka-garsoorka-dhaq",
    "https://maragmagazine.so/soomaaliya-iyo-dunida-quwadaha-badan-qiimeynta-isbahaysiyada-sii-beddelmaya",
    "https://maragmagazine.so/taxana-diin-iyo-dawlad-calmaaniyadda-iyo-shareecada-qaybtii-6-aad",
-   "https://maragmagazine.so/buugga-heshiis-doon-raadinta-nabadda-iyo-awoodda-midnimada-bulshada"
+   "https://maragmagazine.so/buugga-heshiis-doon-raadinta-nabadda-iyo-awoodda-midnimada-bulshada",
+   "https://maragmagazine.so/dr-cumar-cismaan-raabi-1988-kii-iyo-digniintii-damaca-itoobiya-ee-badda",
+   "https://maragmagazine.so/bilashada-bariga-iyo-galbashada-galbeedka-isbeddelka-awoodaha-caalamka-iyo-aayaha-dunida-i",
+   "https://maragmagazine.so/aanooyinka-qabiilka-iyo-raadadka-ay-reebaan"
   ],
   "next_file_index": 1,
   "rule": "Main track starts at issue 19 and goes DOWN (19, 18, 17 ... 1). PRIORITY: when a new issue is published (usually around the 28th), switch videos to that new issue until all its articles are done (about 4 days at 3/day), then return to the main track where it stopped. Never repeat an article already in articles_done; skip such articles (issue 1 articles 1-4 are already done).",
   "main_issue_number": 18,
   "priority_issue_url": null,
   "direction": "down",
-  "prepared_for": "2026-12-09",
+  "prepared_for": "2026-12-10",
   "prepared_videos": [
-   "tiktok/c19-a10.mp4",
-   "tiktok/c19-a11.mp4",
-   "tiktok/c19-a12.mp4"
+   "tiktok/c18-a01.mp4",
+   "tiktok/c18-a02.mp4",
+   "tiktok/c18-a03.mp4"
   ]
  },
  "latest_issue_number": 20,

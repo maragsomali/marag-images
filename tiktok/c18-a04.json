@@ -1,0 +1,172 @@
+{
+ "issue": "Caddadka 18aad · Sept 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "globe",
+   "kicker": "Dhaqan · Cabdiweli Axmed Muumin",
+   "title": "Dal qalaad iyo da'yarta Soomaaliyeed",
+   "sub": "Dugulka Soomaali baad mooddaa, misna waa duul kale!",
+   "note": "Qaybtii 3-aad ee taxanaha",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "icons",
+   "kicker": "Arar",
+   "title": "Taxanaha ilaa hadda",
+   "items": [
+    [
+     "warning",
+     "Jab iyo burbur"
+    ],
+    [
+     "globe",
+     "Qax adduunka oo dhan"
+    ],
+    [
+     "people",
+     "Dhallinyarada qurbaha"
+    ],
+    [
+     "book",
+     "Dhaqan iyo diin"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "hero",
+   "icon": "document",
+   "kicker": "Charles Eliot · 1905",
+   "title": "\"Dhaldhalaalka ilbaxnimada\"",
+   "sub": "Buugga The East Africa Protectorate",
+   "note": "Talo: Soomaalida ku jiid walxaha iyo bilicda magaalada",
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "cards",
+   "kicker": "Culimada Islaamka",
+   "title": "Digniin ka dhan ah ilbaxnimada maadiga",
+   "items": [
+    [
+     "book",
+     "Maryan Jamiila"
+    ],
+    [
+     "book",
+     "Mustafa Sibaaci"
+    ],
+    [
+     "book",
+     "Abul Xasan an-Nadwi"
+    ],
+    [
+     "lightbulb",
+     "Maxamed Iqbal"
+    ],
+    [
+     "book",
+     "Maxamed Asad"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "hero",
+   "icon": "megaphone",
+   "kicker": "Sayid Maxamed Cabdulle Xasan",
+   "title": "\"Dirhankuu idiin qubahayaa\"",
+   "sub": "Macaanka gumeystaha waa sun dib loo dareemo",
+   "note": "Suugaanta halganka iyo digniinta da'yarta",
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "timeline",
+   "kicker": "Dagaal boqol sano ah",
+   "title": "Hadba weji cusub",
+   "items": [
+    [
+     "1901",
+     "Gumeysiga Bariga Afrika"
+    ],
+    [
+     "1960",
+     "Maamul laga dhaxlay gumeystaha"
+    ],
+    [
+     "1991",
+     "Jab, kala qaybsanaan iyo qax"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "compare",
+   "kicker": "Hayaan baas, hoy qalaad",
+   "title": "Halkee laga yimid, halkee loo yimid?",
+   "left": {
+    "label": "Soomaalida",
+    "icon": "people",
+    "color": "blue",
+    "points": [
+     "Muslimiin",
+     "Reer miyi dhaqan ahaan",
+     "Af qalaad ma garanayaan"
+    ]
+   },
+   "right": {
+    "label": "Yurub",
+    "icon": "building",
+    "color": "red",
+    "points": [
+     "Diimo kale ama diin la'aan",
+     "Magaalo boqollaal sano jirtay",
+     "Bulsho kala sarraysa"
+    ]
+   },
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "icons",
+   "kicker": "Caqabadaha qoyska",
+   "title": "Maxaa dhallinyarada hor yaal?",
+   "items": [
+    [
+     "people",
+     "Qoysas kala go'ay"
+    ],
+    [
+     "person",
+     "Carruur waalid la'aan ah"
+    ],
+    [
+     "school",
+     "Af iyo waxbarasho"
+    ],
+    [
+     "building",
+     "Deegaan la go'doomiyay"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "book",
+   "kicker": "Gunaanad",
+   "title": "Ha ku hafan dhaldhalaalka",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

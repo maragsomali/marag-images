@@ -1,0 +1,170 @@
+{
+ "issue": "Caddadka 18aad · Sept 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "people",
+   "kicker": "Bulsho · Dr. Jaylaani",
+   "title": "Maxaa qofka ku riixa guurka qof ajnabi ah?",
+   "sub": "11 sababood oo maqaalku sharxayo",
+   "note": "Qoraagu waa bare jaamacadeed iyo xildhibaan, Garoowe",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "icons",
+   "kicker": "Sababaha 1–4",
+   "title": "Jacayl, shaqo, waxbarasho, safar",
+   "items": [
+    [
+     "people",
+     "Jacayl iyo isfaham"
+    ],
+    [
+     "building",
+     "Goobta shaqada"
+    ],
+    [
+     "school",
+     "Jaamacadaha caalamiga"
+    ],
+    [
+     "globe",
+     "\"Calaf waa laba cagood\""
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "cards",
+   "kicker": "Sababta 5aad",
+   "title": "Baraha bulshada",
+   "items": [
+    [
+     "computer",
+     "Facebook, TikTok, Instagram, WhatsApp"
+    ],
+    [
+     "people",
+     "Kumannaan ku guursaday internetka"
+    ],
+    [
+     "check",
+     "Hadda waa wax caadi ah"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "icons",
+   "kicker": "Sababaha 6–9",
+   "title": "Ganacsi, qoys, dhaqan, dhaqaale",
+   "items": [
+    [
+     "money",
+     "Xiriir ganacsi"
+    ],
+    [
+     "people",
+     "Qaraabo isbarisa"
+    ],
+    [
+     "lightbulb",
+     "Xiiso dhaqan cusub"
+    ],
+    [
+     "chart",
+     "Fursad dhaqaale"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "hero",
+   "icon": "book",
+   "kicker": "Sababta 10aad",
+   "title": "Diin iyo akhlaaq ka hor qowmiyad",
+   "sub": "Isku-dhowaansho diineed waa saldhig qoys waara",
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "hero",
+   "icon": "lock",
+   "kicker": "Sababta 11aad",
+   "title": "Sir faaftay iyo bog cusub",
+   "sub": "Ceeb iyo hadal-hayn bulsho ayaa qofka ku riixa nolol cusub",
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "compare",
+   "kicker": "Labada dhinac",
+   "title": "Faa'iido iyo caqabad",
+   "left": {
+    "label": "Dhanka togan",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Dhaqan iyo af cusub",
+     "Aragti ballaaran",
+     "Xiriirro caalami ah"
+    ]
+   },
+   "right": {
+    "label": "Dhanka taban",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "Khilaaf dhaqan iyo af",
+     "Fiiso iyo shuruuc adag",
+     "Guur dano gaar ah"
+    ]
+   },
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "steps",
+   "kicker": "Aasaaska guur waara",
+   "title": "Shanta tiir",
+   "items": [
+    [
+     "book",
+     "Diin"
+    ],
+    [
+     "check",
+     "Akhlaaq"
+    ],
+    [
+     "people",
+     "Isfaham"
+    ],
+    [
+     "person",
+     "Masuuliyad"
+    ],
+    [
+     "eye",
+     "Baaritaan wanaagsan"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "lightbulb",
+   "kicker": "Gunaanad",
+   "title": "Dhalasho iyo lacag keligood kuma filna",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

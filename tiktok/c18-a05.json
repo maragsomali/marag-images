@@ -1,0 +1,184 @@
+{
+ "issue": "Caddadka 18aad · Sept 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "chart",
+   "kicker": "Amni · Mustafe Cismaan Faarax",
+   "title": "Daacish iyo Al-Shabaab: xeelado isbeddelaya",
+   "sub": "Warbixin cusub oo Qaramada Midoobay",
+   "note": "Qoraagu waa Ku-xigeenka Agaasimaha, Balqiis Insights",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "dots",
+   "kicker": "Daacish-Soomaaliya",
+   "title": "Dagaalyahanno aad u yaraaday",
+   "total": 100,
+   "highlight": 17,
+   "big": "150–250",
+   "big_label": "Qiyaasta UN; hore 900–1,500",
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "steps",
+   "kicker": "Hawlgalka Hilaac · Puntland",
+   "title": "Sidee loo wiiqay?",
+   "items": [
+    [
+     "flag",
+     "Gulufkii bilowgii 2025"
+    ],
+    [
+     "building",
+     "Saldhigyo la qabsaday"
+    ],
+    [
+     "lock",
+     "Bakhaarro hub iyo marinno sahay"
+    ],
+    [
+     "globe",
+     "Taageero cirka ah"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "icons",
+   "kicker": "Weli ma dhammaan",
+   "title": "Isku day ku soo laabasho",
+   "items": [
+    [
+     "warning",
+     "Cal-Miskaad"
+    ],
+    [
+     "warning",
+     "Togga Jaceel"
+    ],
+    [
+     "warning",
+     "Buuraha Golis"
+    ],
+    [
+     "money",
+     "Baad ganacsatada Bari"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "icons",
+   "kicker": "Al-Shabaab",
+   "title": "Saddex awood oo weli jira",
+   "items": [
+    [
+     "money",
+     "Dhaqaale"
+    ],
+    [
+     "person",
+     "Hoggaan buuxsamaya"
+    ],
+    [
+     "globe",
+     "Shabakad dhuleed"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "cards",
+   "kicker": "Khatarta cusub",
+   "title": "Xiriirka Yemen",
+   "items": [
+    [
+     "globe",
+     "Al-Qaacida Yemen iyo Xuutiyiinta"
+    ],
+    [
+     "school",
+     "Safar iyo tababar"
+    ],
+    [
+     "warning",
+     "Hub fog iyo ka-hortag diyaaradaha"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "compare",
+   "kicker": "Laba kooxood",
+   "title": "Laba istaraatiijiyadood",
+   "left": {
+    "label": "Daacish",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "Saldhigyo la waayay",
+     "Dhaqaale yaraaday",
+     "Badbaado iyo dib-u-dhis"
+    ]
+   },
+   "right": {
+    "label": "Al-Shabaab",
+    "icon": "warning",
+    "color": "blue",
+    "points": [
+     "Weerarro yar",
+     "Dhaqaale weli jira",
+     "Xiriirro dibadeed"
+    ]
+   },
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "steps",
+   "kicker": "Maxaa loo baahan yahay?",
+   "title": "Talooyinka qoraaga",
+   "items": [
+    [
+     "lock",
+     "Amni joogto ah iyo maamul rayid"
+    ],
+    [
+     "people",
+     "Iskaashi Federaal iyo Puntland"
+    ],
+    [
+     "money",
+     "La-dagaallanka maalgelinta"
+    ],
+    [
+     "eye",
+     "Ilaalinta xeebaha iyo xiriirrada"
+    ],
+    [
+     "clock",
+     "Diyaar u ahaanshaha dhammaadka AUSSOM 31 Dis 2026"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "flag",
+   "kicker": "Gunaanad",
+   "title": "Guushu waa in aysan dib u soo laaban",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

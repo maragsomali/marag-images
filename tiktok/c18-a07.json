@@ -1,0 +1,161 @@
+{
+ "issue": "Caddadka 18aad · Sept 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "person",
+   "kicker": "Siyaasad · Cali Xaaji Warsame",
+   "title": "Firimbiga Cartan iyo jiilka cusub",
+   "sub": "Soomaaliya, Trump iyo adkaysiga bulshada",
+   "note": "Sida uu qoraalku sheegayo",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "cards",
+   "kicker": "Juun 2026 · Miami",
+   "title": "Garsoorihii la soo celiyay",
+   "items": [
+    [
+     "person",
+     "Garsoore 34 jir ah, CAF-ta sannadka"
+    ],
+    [
+     "clock",
+     "Ku dhawaad 11 saacadood oo su'aalo"
+    ],
+    [
+     "cross",
+     "Dib loogu celiyay Istanbul"
+    ],
+    [
+     "warning",
+     "\"Tuhun amni\" caddayn la'aan"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "dots",
+   "kicker": "Xayiraadda safarka",
+   "title": "Ciqaab baasaboor",
+   "total": 40,
+   "highlight": 1,
+   "big": "~40",
+   "big_label": "waddan ayaa ku jira liiska mamnuucidda; Soomaaliya waa mid ka mid ah",
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "steps",
+   "kicker": "Kadib celinta",
+   "title": "Laga celiyay, lana sharfay",
+   "items": [
+    [
+     "cross",
+     "Miami: laga celiyay"
+    ],
+    [
+     "flag",
+     "Muqdisho: soo dhaweyn geesi"
+    ],
+    [
+     "people",
+     "Afrika oo garab istaagtay"
+    ],
+    [
+     "check",
+     "UEFA oo u doortay"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "hero",
+   "icon": "check",
+   "kicker": "12 Ogosto 2026 · Salzburg",
+   "title": "\"Tani waa Koobkaygii Adduunka\"",
+   "sub": "Xaakimkii ugu horreeyay ee aan Yurub u dhalan ee garsoora UEFA Super Cup",
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "cards",
+   "kicker": "Tirada ayaa jawaab ah",
+   "title": "Soomaalida Maraykanka",
+   "items": [
+    [
+     "people",
+     "Ku dhawaad 260,000 qof"
+    ],
+    [
+     "flag",
+     "In ka badan 90% waa muwaadiniin"
+    ],
+    [
+     "money",
+     "~$500M dakhli qoys sannadle"
+    ],
+    [
+     "building",
+     "~$67M canshuur"
+    ]
+   ],
+   "big": "$8B",
+   "big_label": "dhaqdhaqaaq dhaqaale Minnesota",
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "compare",
+   "kicker": "\"Qashin\"",
+   "title": "Aflagaado iyo jawaab",
+   "left": {
+    "label": "Trump",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "\"Qashin\"",
+     "\"Waxba kuma darsan\"",
+     "Erayo af-xumo ah"
+    ]
+   },
+   "right": {
+    "label": "Soomaalida",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Kaftan iyo faan",
+     "Xirfadlayaal la soo bandhigay",
+     "Calanka 1da Luulyo"
+    ]
+   },
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "dots",
+   "kicker": "Rajada",
+   "title": "Dal dhallinyaro",
+   "total": 100,
+   "highlight": 70,
+   "big": "70%",
+   "big_label": "Soomaalida da'doodu way ka yar tahay 30 sano",
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "lightbulb",
+   "kicker": "Gunaanad",
+   "title": "Qaran u qalma dhallinyarada",
+   "sub": "Doorasho, ciidan qaran iyo la dagaallanka musuqa",
+   "outro": true,
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

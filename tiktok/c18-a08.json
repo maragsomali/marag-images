@@ -1,0 +1,187 @@
+{
+ "issue": "Caddadka 18aad · Sept 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "book",
+   "kicker": "Bulsho · Dr. Baadiyow",
+   "title": "Cibaado badan, akhlaaq yar",
+   "sub": "Maxaa innaga qaldan?",
+   "note": "Su'aal qalbiga iyo maskaxda taabanaysa",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "icons",
+   "kicker": "Bulsho diin leh",
+   "title": "Cibaadadu way badan tahay",
+   "items": [
+    [
+     "building",
+     "Masaajid buuxa"
+    ],
+    [
+     "clock",
+     "Salaad iyo soon"
+    ],
+    [
+     "globe",
+     "Xaj iyo Cumro"
+    ],
+    [
+     "book",
+     "Qur'aan la akhriyo"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "cards",
+   "kicker": "Haddana",
+   "title": "Soddon sano oo burbur",
+   "items": [
+    [
+     "warning",
+     "Colaad iyo kala-qaybsanaan"
+    ],
+    [
+     "money",
+     "Saboolnimo iyo gargaar"
+    ],
+    [
+     "cross",
+     "Musuqmaasuq"
+    ],
+    [
+     "building",
+     "Dawlad-darro"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "steps",
+   "kicker": "Ujeeddada cibaadada",
+   "title": "Cibaado kasta raad ha yeelato",
+   "items": [
+    [
+     "clock",
+     "Salaad: ka reebid xumaanta"
+    ],
+    [
+     "lock",
+     "Soon: is-xakamayn"
+    ],
+    [
+     "money",
+     "Sako: naxariis"
+    ],
+    [
+     "people",
+     "Xaj: walaaltinimo"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "hero",
+   "icon": "lightbulb",
+   "kicker": "Tusaale",
+   "title": "Caano la ruxay, subag la waayay",
+   "sub": "Cibaado aan akhlaaq dhalin: dadaal waa jiraa, natiijadu waa maqan tahay",
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "compare",
+   "kicker": "Cabbirka diinnimada",
+   "title": "Maxaynu qiyaasnaa?",
+   "left": {
+    "label": "Muuqaalka",
+    "icon": "eye",
+    "color": "red",
+    "points": [
+     "Inta la tukado",
+     "Inta la soomo",
+     "Inta Xaj la tago"
+    ]
+   },
+   "right": {
+    "label": "Akhlaaqda",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Daacadnimo",
+     "Caddaalad",
+     "Naxariis iyo kalsooni"
+    ]
+   },
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "icons",
+   "kicker": "Ma diinta ayaa fashilantay?",
+   "title": "Farqiga rumayn iyo ficil",
+   "items": [
+    [
+     "people",
+     "Safka masaajidka, xaq la qaato"
+    ],
+    [
+     "book",
+     "Qur'aan iyo musuqmaasuq"
+    ],
+    [
+     "megaphone",
+     "Magaca diinta, aamusnaan dulmi"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "steps",
+   "kicker": "Hoggaanka",
+   "title": "Silsiladda dawladnimada",
+   "items": [
+    [
+     "lightbulb",
+     "Iimaan"
+    ],
+    [
+     "check",
+     "Akhlaaq"
+    ],
+    [
+     "person",
+     "Ficil"
+    ],
+    [
+     "building",
+     "Hay'ado"
+    ],
+    [
+     "flag",
+     "Dawlad shaqaynaysa"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "person",
+   "kicker": "Gunaanad",
+   "title": "Islaamku ma ina beddelay?",
+   "sub": "Isbeddelku wuxuu ka bilaaban karaa qalbiga qofka iyo akhlaaqda hoggaamiyaha",
+   "outro": true,
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

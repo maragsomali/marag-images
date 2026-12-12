@@ -1,0 +1,211 @@
+{
+ "issue": "Caddadka 18aad · Sept 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "building",
+   "kicker": "Bulsho · Cabdinur C. Soofe",
+   "title": "Qurxinta magaalada mise qurxinta nolosha?",
+   "sub": "Duminta guryaha iyo meheradaha",
+   "note": "Muqdisho, Boosaaso iyo magaalooyin kale",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "icons",
+   "kicker": "Magacyada la adeegsado",
+   "title": "Erayo maqal ahaan qurux badan",
+   "items": [
+    [
+     "globe",
+     "Ballaarinta waddooyinka"
+    ],
+    [
+     "eye",
+     "Bilicda magaalada"
+    ],
+    [
+     "document",
+     "Qorshaynta magaalada"
+    ],
+    [
+     "building",
+     "Kaabayaasha danta guud"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "steps",
+   "kicker": "Meherad yar",
+   "title": "Silsilad dhaqaale",
+   "items": [
+    [
+     "person",
+     "Ganacsade"
+    ],
+    [
+     "people",
+     "Qoys ku tiirsan"
+    ],
+    [
+     "school",
+     "Kiro, cunto, waxbarasho"
+    ],
+    [
+     "chart",
+     "Jumlo, gaadiid, macaamiil"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "cards",
+   "kicker": "Guri la dumiyey",
+   "title": "Mise nolol la dumiyey?",
+   "items": [
+    [
+     "building",
+     "Hoy iyo goob ganacsi"
+    ],
+    [
+     "people",
+     "Derisnimo iyo xasillooni"
+    ],
+    [
+     "school",
+     "Carruur iyo adeegyo"
+    ],
+    [
+     "warning",
+     "Khasaare dhaqaale iyo nafsi"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "compare",
+   "kicker": "Labada waddo",
+   "title": "Hagaajin mise barakicin?",
+   "left": {
+    "label": "Hagaajin",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Dadka waa la ilaaliyaa",
+     "Meel kale ayaa la diyaariyaa",
+     "Ganacsigu wuu socdaa"
+    ]
+   },
+   "right": {
+    "label": "Barakicin",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "Dadka nugul ayaa la saaraa",
+     "Hoy beddel ah ma jiro",
+     "Nolol-maalmeed lumay"
+    ]
+   },
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "timeline",
+   "kicker": "Mabaadi'da",
+   "title": "Sharciyo iyo hagayaal",
+   "items": [
+    [
+     "2000",
+     "Cernea: khataraha dib-u-dejinta"
+    ],
+    [
+     "2012",
+     "IFC: Heerka 5aad"
+    ],
+    [
+     "2015",
+     "SDG 11: magaalooyin loo dhan yahay"
+    ],
+    [
+     "2019",
+     "Hagaha Ka-saarista Qaranka"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "icons",
+   "kicker": "Su'aal culus",
+   "title": "Yaa ka faa'iidaya?",
+   "items": [
+    [
+     "money",
+     "Dano gaar ah"
+    ],
+    [
+     "warning",
+     "Musuqmaasuq"
+    ],
+    [
+     "cross",
+     "Isla-xisaabtan la'aan"
+    ],
+    [
+     "eye",
+     "Hufnaan iyo daba-gal"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "steps",
+   "kicker": "Maxaa gudboon?",
+   "title": "Mashruuc kasta ka hor",
+   "items": [
+    [
+     "chart",
+     "Qiimeyn saameyn"
+    ],
+    [
+     "money",
+     "Qiimeyn hanti"
+    ],
+    [
+     "people",
+     "La-tashi dhab ah"
+    ],
+    [
+     "megaphone",
+     "Ogeysiis ku filan"
+    ],
+    [
+     "document",
+     "Qorshe dib-u-dejin"
+    ],
+    [
+     "building",
+     "Goobo beddel ah"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "lightbulb",
+   "kicker": "Gunaanad",
+   "title": "Waddo ballaaran iyo qoys hoygiisa haysta",
+   "sub": "Horumar dhab ahi ma tunto xuquuqda muwaadinka",
+   "outro": true,
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

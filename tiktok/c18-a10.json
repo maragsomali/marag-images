@@ -1,0 +1,199 @@
+{
+ "issue": "Caddadka 18aad · Sept 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "people",
+   "kicker": "Siyaasad · Abdikariim H. Osman",
+   "title": "Dhallinyarada iyo dowladnimada",
+   "sub": "Jiil fursad la'aan ah",
+   "note": "Heshiis bulsho oo daciifay",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "icons",
+   "kicker": "Jiilka ugu badan",
+   "title": "Caqabadaha dhallinyarada",
+   "items": [
+    [
+     "money",
+     "Shaqo la'aan"
+    ],
+    [
+     "school",
+     "Waxbarasho aan siman"
+    ],
+    [
+     "building",
+     "Caafimaad liita"
+    ],
+    [
+     "ballot",
+     "Cod siyaasadeed yar"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "compare",
+   "kicker": "Heshiiska bulshada",
+   "title": "Waajibaad is-dhaafsi ah",
+   "left": {
+    "label": "Muwaadinka",
+    "icon": "person",
+    "color": "blue",
+    "points": [
+     "Wuxuu ilaaliyaa sharciga",
+     "Wuxuu gutaa waajibaadka",
+     "Wuxuu ka qaybgalaa qaranka"
+    ]
+   },
+   "right": {
+    "label": "Dowladda",
+    "icon": "building",
+    "color": "green",
+    "points": [
+     "Amni iyo caddaalad",
+     "Adeegyo aasaasi ah",
+     "Fursado shaqo"
+    ]
+   },
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "cards",
+   "kicker": "Bangiga Adduunka",
+   "title": "Suuqa shaqada sannad kasta",
+   "big": "500,000",
+   "big_label": "qof ayaa sannad walba suuqa shaqada soo gala",
+   "items": [
+    [
+     "people",
+     "Shaqo doonka oo sii kordhaya"
+    ],
+    [
+     "chart",
+     "Shaqooyin aad uga yar"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "steps",
+   "kicker": "Shaqo la'aan dheer",
+   "title": "Waxa ay keento",
+   "items": [
+    [
+     "money",
+     "Dakhli la'aan"
+    ],
+    [
+     "person",
+     "Kalsooni lumisa"
+    ],
+    [
+     "warning",
+     "Niyad-jab iyo saboolnimo"
+    ],
+    [
+     "cross",
+     "Ka fogaansho nidaamka"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "cards",
+   "kicker": "Adeegyada dowladda",
+   "title": "Halka dowladnimada laga dareemo",
+   "items": [
+    [
+     "school",
+     "Waxbarasho"
+    ],
+    [
+     "building",
+     "Caafimaad"
+    ],
+    [
+     "lock",
+     "Amni"
+    ],
+    [
+     "scales",
+     "Caddaalad"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "compare",
+   "kicker": "Musuqmaasuqa",
+   "title": "Sidee fursadda loo helaa?",
+   "left": {
+    "label": "Karti",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Aqoon iyo xirfad",
+     "Tartan caddaalad ah",
+     "Kalsooni nidaamka"
+    ]
+   },
+   "right": {
+    "label": "Xiriir",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "Awood iyo qaraabo",
+     "Fursad aan sinnayn",
+     "Rajo dhaawacan"
+    ]
+   },
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "steps",
+   "kicker": "Maxaa la qaban karaa?",
+   "title": "Siyaasad qaran oo dhallinyaro",
+   "items": [
+    [
+     "money",
+     "Shaqo-abuur iyo maalgashi"
+    ],
+    [
+     "school",
+     "Waxbarasho iyo caafimaad"
+    ],
+    [
+     "eye",
+     "Hufnaan iyo isla-xisaabtan"
+    ],
+    [
+     "ballot",
+     "Ka-qaybgal go'aamada"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "lightbulb",
+   "kicker": "Gunaanad",
+   "title": "Dowladnimo dhallinyaro ka dhisan",
+   "sub": "Dowlad waarta waxay u baahan tahay dhallinyaro awood leh",
+   "outro": true,
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

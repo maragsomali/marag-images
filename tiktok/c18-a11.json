@@ -1,0 +1,191 @@
+{
+ "issue": "Caddadka 18aad · Sept 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "globe",
+   "kicker": "Bulsho · Mansuur M. Nurre",
+   "title": "Dheelliga ilbaxnimada aadanaha",
+   "sub": "Qaybta 2aad",
+   "note": "Awood ka orodda anshaxa",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "steps",
+   "kicker": "Taariikhda aadanaha",
+   "title": "Awood ka horreysa xigmad",
+   "items": [
+    [
+     "lightbulb",
+     "Dabka: xakamayn ka hor"
+    ],
+    [
+     "building",
+     "Birta: xad ka hor"
+    ],
+    [
+     "warning",
+     "Atom-ka: cabsi nukliyeer"
+    ],
+    [
+     "robot",
+     "Garaadka macmalka"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "icons",
+   "kicker": "Mabda'a",
+   "title": "Saddexda tiir ee ilbaxnimada",
+   "items": [
+    [
+     "lightbulb",
+     "Garasho"
+    ],
+    [
+     "computer",
+     "Awood"
+    ],
+    [
+     "scales",
+     "Anshax"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "cards",
+   "kicker": "Saddex su'aalood",
+   "title": "Tiir kasta su'aashiisa",
+   "items": [
+    [
+     "book",
+     "Garasho: maxaan ognahay?"
+    ],
+    [
+     "computer",
+     "Awood: maxaan samayn karnaa?"
+    ],
+    [
+     "scales",
+     "Anshax: maxaa nala gudboon?"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "compare",
+   "kicker": "Xawaaraha korriinka",
+   "title": "Dheellidu halkan ka bilaabata",
+   "left": {
+    "label": "Awood",
+    "icon": "chart",
+    "color": "red",
+    "points": [
+     "Si degdeg ah u korta",
+     "Aqoon kasta qalab cusub",
+     "Wax abuur iyo wax baabi'in"
+    ]
+   },
+   "right": {
+    "label": "Anshax",
+    "icon": "scales",
+    "color": "blue",
+    "points": [
+     "Si gaabis ah u kora",
+     "Waqti iyo dood u baahan",
+     "Mararka qaar xanuun lagu barto"
+    ]
+   },
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "icons",
+   "kicker": "Astaamaha, ma aha cudurka",
+   "title": "Natiijooyinka dheelliga",
+   "items": [
+    [
+     "warning",
+     "Hub badan"
+    ],
+    [
+     "globe",
+     "Wasakh iyo burbur deegaan"
+    ],
+    [
+     "person",
+     "Hal go'aan, malaayiin waxyeello"
+    ],
+    [
+     "robot",
+     "Khataro cusub"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "steps",
+   "kicker": "Khaladka doodda",
+   "title": "Magaca khatarta mise sababteeda?",
+   "items": [
+    [
+     "warning",
+     "Hub nukliyeer"
+    ],
+    [
+     "globe",
+     "Isbeddel cimilo"
+    ],
+    [
+     "robot",
+     "Garaad macmal"
+    ],
+    [
+     "eye",
+     "Isla cudurkii hore"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "cards",
+   "kicker": "Xalka",
+   "title": "Daawee cudurka, ha daaweyn astaanta",
+   "items": [
+    [
+     "lightbulb",
+     "Faham kala fogaanshaha awood iyo xigmad"
+    ],
+    [
+     "scales",
+     "Isu dheellitir saddexda tiir"
+    ],
+    [
+     "cross",
+     "Khatar kasta goonideeda ma xalliso"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "lightbulb",
+   "kicker": "Gunaanad",
+   "title": "Khatartu waa gudaha ilbaxnimada",
+   "sub": "Awood aan anshax lahayn waxay noqotaa khatar jiritaan",
+   "outro": true,
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

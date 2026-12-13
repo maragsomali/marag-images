@@ -1,0 +1,197 @@
+{
+ "issue": "Caddadka 18aad · Sept 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "flag",
+   "kicker": "Siyaasad · Dr Mohamed Ali",
+   "title": "Fashilka calmaaniyadda ee dalalka Muslimiinta",
+   "sub": "Qaybtii 5aad",
+   "note": "Tusaale: Turkiga",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "compare",
+   "kicker": "Doodda qoraaga",
+   "title": "Maxay calmaaniyaddu u fashilantay?",
+   "left": {
+    "label": "Galbeedka",
+    "icon": "building",
+    "color": "blue",
+    "points": [
+     "Duruuf taariikhi ah ayaa keentay",
+     "Kaniisad iyo dawlad",
+     "Sabab gudaha ka timid"
+    ]
+   },
+   "right": {
+    "label": "Dalalka Muslimiinta",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "Ka hor imanaysa aqoonsiga",
+     "Shisheeye ayaa riixay",
+     "Ummaddu ma aqbasho"
+    ]
+   },
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "steps",
+   "kicker": "Qoraaga aragtidiisa",
+   "title": "Loollan aan dhammaanayn",
+   "items": [
+    [
+     "building",
+     "Xukun calmaani ah"
+    ],
+    [
+     "people",
+     "Ummad diidan"
+    ],
+    [
+     "warning",
+     "Loollan qarsoon ama muuqda"
+    ],
+    [
+     "megaphone",
+     "Maalin uun wuu qarxaa"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "timeline",
+   "kicker": "Turkiga",
+   "title": "Atatürk iyo calmaaniyadda",
+   "items": [
+    [
+     "1924",
+     "Khilaafadii u dambaysay waa la riday"
+    ],
+    [
+     "1925",
+     "Dugsiyada Qur'aanka waa la mamnuucay"
+    ],
+    [
+     "1983",
+     "Le Monde Diplomatique: Islaamku wuu soo noqday"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "icons",
+   "kicker": "Isbeddellada Atatürk",
+   "title": "Nolosha oo dhan la Galbeedeeyay",
+   "items": [
+    [
+     "document",
+     "Dastuur calmaani ah"
+    ],
+    [
+     "school",
+     "Waxbarasho"
+    ],
+    [
+     "scales",
+     "Sharciga qoyska"
+    ],
+    [
+     "megaphone",
+     "Warbaahin iyo ciidan"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "cards",
+   "kicker": "Caddaynta qoraaga",
+   "title": "Islaamku ma damin",
+   "items": [
+    [
+     "building",
+     "Masaajid buuxa"
+    ],
+    [
+     "book",
+     "Kumanaan dugsi Qur'aan"
+    ],
+    [
+     "school",
+     "Machadyo imaamyo"
+    ],
+    [
+     "people",
+     "Turkida Yurub ku nool"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "cards",
+   "kicker": "Siyaasadda",
+   "title": "Islaamku wuxuu noqday xudun doorasho",
+   "items": [
+    [
+     "ballot",
+     "Xisbiga Badbaadada Qaranka"
+    ],
+    [
+     "person",
+     "Necmettin Erbakan"
+    ],
+    [
+     "lock",
+     "Xabsi: Qodobka 163aad"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "compare",
+   "kicker": "Isbeddelka dambe",
+   "title": "Turkiga hore iyo kan maanta",
+   "left": {
+    "label": "Xilligii calmaaniga",
+    "icon": "lock",
+    "color": "red",
+    "points": [
+     "Diinta waa la cadaadiyey",
+     "Dugsiyo la xiray",
+     "Dawladda ayaa maamushay diinta"
+    ]
+   },
+   "right": {
+    "label": "Xilligii Erdoğan",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Shuruuc la beddelay",
+     "Dadku diintooda ku dhaqmaan",
+     "Awoodda Islaamka oo muuqata"
+    ]
+   },
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "lightbulb",
+   "kicker": "Gunaanad",
+   "title": "Aqoonsiga ummadda ayaa ka adkaaday",
+   "sub": "Qoraagu: isku dayga diinta laga fogeeyo ma guulaysan",
+   "outro": true,
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

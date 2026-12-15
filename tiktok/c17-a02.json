@@ -1,0 +1,193 @@
+{
+ "issue": "Cadadka 17-aad · Aug 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "building",
+   "kicker": "Siyaasad · Maxamed Yuusuf Cali",
+   "title": "Yaa hortaagan dawladnimo ka hana-qaadda Puntland?",
+   "sub": "Qaybta 1-aad: wixii hirgalay iyo wixii lagu hungoobay",
+   "note": "Dib-u-eegis tan iyo 1998",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "icons",
+   "kicker": "Axdigii 15 May 1998",
+   "title": "Himilooyinkii aasaasayaasha",
+   "items": [
+    [
+     "lock",
+     "Amni iyo xasillooni"
+    ],
+    [
+     "scales",
+     "Sharci iyo kala dambayn"
+    ],
+    [
+     "money",
+     "Canshuur iyo dakhli"
+    ],
+    [
+     "building",
+     "Jidad, dekedo, garoomo"
+    ],
+    [
+     "school",
+     "Caafimaad iyo waxbarasho"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "compare",
+   "kicker": "Labada seddexan",
+   "title": "Awoodda Puntland",
+   "left": {
+    "label": "Hay'adaha dawladda",
+    "icon": "building",
+    "color": "blue",
+    "points": [
+     "Xukuumadda",
+     "Baarlamaanka",
+     "Garsoorka"
+    ]
+   },
+   "right": {
+    "label": "Awood-bulsho",
+    "icon": "people",
+    "color": "green",
+    "points": [
+     "Isimada",
+     "Culimada",
+     "Ganacsatada"
+    ]
+   },
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "timeline",
+   "kicker": "Taxanaha dawladnimada",
+   "title": "Axdi iyo laba dastuur",
+   "items": [
+    [
+     "1998",
+     "Axdigii lagu aasaasay Puntland"
+    ],
+    [
+     "2005",
+     "Dastuurkii koowaad"
+    ],
+    [
+     "2012",
+     "Dastuurka la ansixiyey"
+    ],
+    [
+     "2023",
+     "Wax-ka-beddel dastuur"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "cards",
+   "kicker": "Golaha xukuumadda",
+   "title": "Xukuumad sii ballaaranaysa",
+   "big": "66",
+   "big_label": "xubnood 2026 (15 ayay ahaayeen 1998)",
+   "items": [
+    [
+     "building",
+     "1998: 9 wasaaradood"
+    ],
+    [
+     "building",
+     "2018: 19 wasaaradood, 56 xubnood"
+    ],
+    [
+     "building",
+     "2026: 21 wasaaradood"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "cards",
+   "kicker": "Miisaaniyadda",
+   "title": "1998 iyo 2026",
+   "big": "$132M",
+   "big_label": "miisaaniyadda sanadka 2026",
+   "items": [
+    [
+     "money",
+     "1998: 8.4 bilyan oo shilin bishii"
+    ],
+    [
+     "people",
+     "1998: 700 shaqaale (boolis)"
+    ],
+    [
+     "people",
+     "2018: 7,500 rayid iyo 3,800 boolis"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "dots",
+   "kicker": "Doorashada degmooyinka",
+   "title": "Golayaasha deegaanka",
+   "total": 36,
+   "highlight": 36,
+   "big": "36",
+   "big_label": "degmo: 3 (2021), 30 (2023), 3 (2024)",
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "icons",
+   "kicker": "Caqabadaha",
+   "title": "Wixii lagu hungoobay",
+   "items": [
+    [
+     "warning",
+     "Ciidan beelaysan"
+    ],
+    [
+     "money",
+     "Musuq-maasuq"
+    ],
+    [
+     "gavel",
+     "Maxkamad dastuuri ah oo maqan"
+    ],
+    [
+     "school",
+     "95% waxbarasho shacab"
+    ],
+    [
+     "people",
+     "Shaqo la'aan iyo tahriib"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "flag",
+   "kicker": "Gunaanad",
+   "title": "Dawladnimo waa hannaan aan dhammaan",
+   "sub": "Qaybta 2-aad ayaa soo socota",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

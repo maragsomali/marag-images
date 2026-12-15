@@ -1,0 +1,183 @@
+{
+ "issue": "Cadadka 17-aad · Aug 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "warning",
+   "kicker": "Siyaasad · Cabdulaahi Faarax Mire",
+   "title": "Dawladnimo iyo awood barbar socota",
+   "sub": "Fahamka kooxaha hubaysan",
+   "note": "Mar la shaqeeya dowladda, mar la tartama",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "icons",
+   "kicker": "Awoodaha Soomaaliya",
+   "title": "Yaa awood leh?",
+   "items": [
+    [
+     "building",
+     "Dowladda Federaalka"
+    ],
+    [
+     "flag",
+     "Dowlad-goboleedyada"
+    ],
+    [
+     "warning",
+     "Kooxaha hubaysan"
+    ],
+    [
+     "people",
+     "Maleeshiyaadka beelaha"
+    ],
+    [
+     "money",
+     "Ganacsatada"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "compare",
+   "kicker": "Jilayaasha isku-dhafan",
+   "title": "Labo waji",
+   "left": {
+    "label": "La shaqeeya",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Buuxiya gaabiska amniga",
+     "Ka faa'iideysta dowladda",
+     "Heshiis la gala"
+    ]
+   },
+   "right": {
+    "label": "La tartama",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "Ka baxsan sharciga",
+     "Madax-bannaani hub",
+     "Isla-xisaabtan la'aan"
+    ]
+   },
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "cards",
+   "kicker": "Buugga Hybrid Actors",
+   "title": "Saddex astaamood",
+   "items": [
+    [
+     "people",
+     "Taageerayaal daacad ah"
+    ],
+    [
+     "building",
+     "Xiriir adag oo dowladda ah"
+    ],
+    [
+     "megaphone",
+     "Dano siyaasadeed"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "steps",
+   "kicker": "Khatarta dhabta",
+   "title": "Siyaasadaynta hubka",
+   "items": [
+    [
+     "people",
+     "Taageero qabiil"
+    ],
+    [
+     "money",
+     "Awood dhaqaale"
+    ],
+    [
+     "gavel",
+     "Cudud ciidan"
+    ],
+    [
+     "warning",
+     "Awood barbar socota dowladda"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "icons",
+   "kicker": "Halka ay ka yimaadaan",
+   "title": "Hub ajende wata",
+   "items": [
+    [
+     "lock",
+     "Ciidamada dagaalka argagixisada"
+    ],
+    [
+     "person",
+     "Madax xilka ka degta"
+    ],
+    [
+     "warning",
+     "Colaadaha dalka"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "hero",
+   "icon": "globe",
+   "kicker": "Tusaale: Suudaan",
+   "title": "Dacmi Sariic iyo dagaal sokeeye",
+   "sub": "Taageero bulsho iyo dhaqaale, kadibna tartan dowladda",
+   "note": "Qax, khasaare nafeed iyo burbur",
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "cards",
+   "kicker": "Xalka waara",
+   "title": "Maxaa loo baahan yahay?",
+   "items": [
+    [
+     "scales",
+     "Awood dhan hoos timaada sharciga"
+    ],
+    [
+     "ballot",
+     "Doorashooyin la saadaalin karo"
+    ],
+    [
+     "document",
+     "Dhowrista heshiisyada bulshada"
+    ],
+    [
+     "gavel",
+     "Caddaalad loo dhan yahay"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "scales",
+   "kicker": "Gunaanad",
+   "title": "Xalku gudaha ka bilaabmaa",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

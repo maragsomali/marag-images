@@ -1,0 +1,192 @@
+{
+ "issue": "Cadadka 17-aad · Aug 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "book",
+   "kicker": "Taariikh · Abdullahi Dhere",
+   "title": "Xigashada taariikhda",
+   "sub": "Taariikhdu ma aha warin keliya",
+   "note": "Falanqayn, sabab iyo duruuf",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "compare",
+   "kicker": "Laba hab",
+   "title": "Warin iyo falanqayn",
+   "left": {
+    "label": "Warin keliya",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "Maxaa dhacay?",
+     "Duruuf la'aan",
+     "Aamus ama buunbuunin"
+    ]
+   },
+   "right": {
+    "label": "Falanqayn",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Maxaa sababay?",
+     "Jawigii iyo duruufaha",
+     "Xaqiiqo iyo fasiraad"
+    ]
+   },
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "compare",
+   "kicker": "Ibnu Khalduun",
+   "title": "Labada waji ee taariikhda",
+   "left": {
+    "label": "Muuqda",
+    "icon": "eye",
+    "color": "blue",
+    "points": [
+     "Diiwaannada",
+     "Dawladihii jiray",
+     "Magacyo caan ah"
+    ]
+   },
+   "right": {
+    "label": "Dahsoon",
+    "icon": "lightbulb",
+    "color": "green",
+    "points": [
+     "Asbaabihii dhabta",
+     "Falgalka bulshada",
+     "Faragelin shisheeye"
+    ]
+   },
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "icons",
+   "kicker": "Digniinaha",
+   "title": "Khaladaadka laga digo",
+   "items": [
+    [
+     "clock",
+     "Ku akhriska maanta (presentism)"
+    ],
+    [
+     "megaphone",
+     "Buunbuunin iyo aamus"
+    ],
+    [
+     "globe",
+     "Isbarbardhig aan cilmi ahayn"
+    ],
+    [
+     "warning",
+     "Leexinta fasiraadda"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "steps",
+   "kicker": "Ilaha gumaysiga",
+   "title": "Akhris naqdin leh",
+   "items": [
+    [
+     "eye",
+     "Indho dhaqan kale"
+    ],
+    [
+     "flag",
+     "Danaha gumaysiga"
+    ],
+    [
+     "document",
+     "Ha la diidin gebi ahaan"
+    ],
+    [
+     "book",
+     "La barbar dhig ilo kale"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "timeline",
+   "kicker": "Tusaale: Richard Burton",
+   "title": "Kaneecada iyo qandhada",
+   "items": [
+    [
+     "1856",
+     "Burton: aqoonta Soomaalida waa khuraafaad"
+    ],
+    [
+     "1880",
+     "Cilmigu wuxuu caddeeyay duumada iyo kaneecada"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "timeline",
+   "kicker": "Xusuusta dhaawacyada",
+   "title": "Tusaalaha Spain",
+   "items": [
+    [
+     "1936",
+     "Dagaalkii sokeeye ee Spain"
+    ],
+    [
+     "1939",
+     "Xukunka Franco ayaa bilaabmay"
+    ],
+    [
+     "1975",
+     "Dhammaadka xukunka Franco"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "cards",
+   "kicker": "Masuuliyadda",
+   "title": "Qoraaga taariikhda",
+   "items": [
+    [
+     "scales",
+     "Ka madax-bannaanow dagaalladii shalay"
+    ],
+    [
+     "cross",
+     "Ha dib-u-qorin taariikhda"
+    ],
+    [
+     "people",
+     "Bogsiin iyo dib-u-heshiisiin"
+    ],
+    [
+     "lightbulb",
+     "Cibro mustaqbalka lagu hago"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "book",
+   "kicker": "Gunaanad",
+   "title": "Taariikhdu waa xaqiiqo iyo fasiraad",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

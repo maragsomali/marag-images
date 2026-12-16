@@ -1,0 +1,181 @@
+{
+ "issue": "Issue 17 · Aug 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "people",
+   "kicker": "Culture · Caasha Geele Diiriye",
+   "title": "Somali traditional leaders: their old role and today's challenges",
+   "sub": "How was trust in the elders worn down?",
+   "note": "The author was Puntland's first woman MP and minister",
+   "start": 0,
+   "end": 15
+  },
+  {
+   "type": "icons",
+   "kicker": "Choosing an elder",
+   "title": "What is a leader chosen for?",
+   "items": [
+    [
+     "book",
+     "Religious and worldly knowledge"
+    ],
+    [
+     "check",
+     "Ability and responsibility"
+    ],
+    [
+     "person",
+     "Morals and generosity"
+    ],
+    [
+     "people",
+     "Representing the clan"
+    ],
+    [
+     "globe",
+     "Ties with other clans"
+    ]
+   ],
+   "start": 15,
+   "end": 30
+  },
+  {
+   "type": "steps",
+   "kicker": "The traditional process",
+   "title": "Consultation and consensus",
+   "items": [
+    [
+     "people",
+     "Clan elders agree"
+    ],
+    [
+     "scales",
+     "Elders and peacemakers accept"
+    ],
+    [
+     "check",
+     "Neighbouring clans endorse"
+    ],
+    [
+     "flag",
+     "Crowning ceremony"
+    ],
+    [
+     "money",
+     "Clan provides livestock"
+    ]
+   ],
+   "start": 30,
+   "end": 45
+  },
+  {
+   "type": "compare",
+   "kicker": "The shift",
+   "title": "Countryside vs city",
+   "left": {
+    "label": "Seat of the past",
+    "icon": "people",
+    "color": "green",
+    "points": [
+     "Among the clan",
+     "Neutral to all",
+     "Peace and mediation"
+    ]
+   },
+   "right": {
+    "label": "City today",
+    "icon": "building",
+    "color": "red",
+    "points": [
+     "Near government",
+     "Close to politicians",
+     "Political ally"
+    ]
+   },
+   "start": 45,
+   "end": 60
+  },
+  {
+   "type": "cards",
+   "kicker": "The consequences",
+   "title": "When an elder takes sides",
+   "items": [
+    [
+     "warning",
+     "Public trust falls"
+    ],
+    [
+     "cross",
+     "Clan divisions grow"
+    ],
+    [
+     "scales",
+     "Neutrality is lost"
+    ],
+    [
+     "flag",
+     "The whole clan tied to one camp"
+    ]
+   ],
+   "start": 60,
+   "end": 75
+  },
+  {
+   "type": "hero",
+   "icon": "warning",
+   "kicker": "A major problem",
+   "title": "Elders the clan never chose",
+   "sub": "Politicians create rival elders and governments recognise them",
+   "note": "Many clans now have several claimants",
+   "start": 75,
+   "end": 90
+  },
+  {
+   "type": "icons",
+   "kicker": "What was lost",
+   "title": "The elders' standing",
+   "items": [
+    [
+     "gavel",
+     "Final say in disputes"
+    ],
+    [
+     "people",
+     "Consultation with the clan"
+    ],
+    [
+     "scales",
+     "Rules of mutual respect"
+    ],
+    [
+     "cross",
+     "Unity among elders"
+    ]
+   ],
+   "start": 90,
+   "end": 105
+  },
+  {
+   "type": "dots",
+   "kicker": "Recommendations",
+   "title": "How can the role be restored?",
+   "total": 10,
+   "highlight": 10,
+   "big": "10",
+   "big_label": "proposals: governments step back, elders stay neutral",
+   "start": 105,
+   "end": 120
+  },
+  {
+   "type": "hero",
+   "icon": "scales",
+   "kicker": "Conclusion",
+   "title": "Traditional office stands above political rivalry",
+   "note": "Read the full article: maragmagazine.so",
+   "outro": true,
+   "start": 120,
+   "end": 135
+  }
+ ]
+}

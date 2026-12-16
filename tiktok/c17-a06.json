@@ -1,0 +1,181 @@
+{
+ "issue": "Cadadka 17-aad · Aug 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "gavel",
+   "kicker": "Sharci · Siciid Daauud",
+   "title": "Maxkamadda Dastuuriga ah: muhiimadeeda iyo maqnaanshaheeda",
+   "sub": "Dastuurka 2012 ayaa jideeyay, weli lama dhisin",
+   "note": "Yaa xalliya khilaafaadka dastuuriga ah?",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "steps",
+   "kicker": "Qodobka 108-aad",
+   "title": "Saddexda heer ee garsoorka",
+   "items": [
+    [
+     "scales",
+     "Maxkamadda Dastuurka"
+    ],
+    [
+     "building",
+     "Maxkamadaha Federaalka"
+    ],
+    [
+     "flag",
+     "Maxkamadaha Dowladaha Xubnaha"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "dots",
+   "kicker": "Qodobka 109B",
+   "title": "Shan garsoore",
+   "total": 5,
+   "highlight": 5,
+   "big": "5",
+   "big_label": "garsoore, oo ay ku jiraan Garsooraha Sare iyo ku-xigeenkiisa",
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "steps",
+   "kicker": "Magacaabista",
+   "title": "Sidee loo magacaabaa garsoorayaasha?",
+   "items": [
+    [
+     "document",
+     "Guddiga Adeegga Garsoorka ayaa soo jeediya"
+    ],
+    [
+     "ballot",
+     "Aqalka Hoose ayaa ansixiya"
+    ],
+    [
+     "person",
+     "Madaxweynaha ayaa magacaaba"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "icons",
+   "kicker": "Doorkeeda",
+   "title": "Maxay qabataa maxkamaddu?",
+   "items": [
+    [
+     "book",
+     "Fasirta Dastuurka"
+    ],
+    [
+     "people",
+     "Xallisa khilaafka Federaalka iyo Xubnaha"
+    ],
+    [
+     "check",
+     "Hubisa sharciyada Baarlamaanka"
+    ],
+    [
+     "gavel",
+     "Dacwadaha xil-ka-qaadista Madaxweynaha"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "timeline",
+   "kicker": "Taariikh",
+   "title": "Garsoor aan dhammaystirnayn",
+   "items": [
+    [
+     "1991",
+     "Burburkii dowladdii dhexe"
+    ],
+    [
+     "2000",
+     "Dowladdii Carta (TNG)"
+    ],
+    [
+     "2012",
+     "Dastuurka oo maxkamadda jideeyay"
+    ],
+    [
+     "2026",
+     "Xeer-ku-darka Maarso; aftida weli ma dhicin"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "cards",
+   "kicker": "Sababaha",
+   "title": "Maxay weli u maqan tahay?",
+   "big": "14+",
+   "big_label": "sano oo dib-u-eegista Dastuurku socotay",
+   "items": [
+    [
+     "warning",
+     "Guddiga Adeegga Garsoorka oo aan shaqaynayn"
+    ],
+    [
+     "ballot",
+     "Afti dadweyne oo dhiman"
+    ],
+    [
+     "people",
+     "Khilaafka Federaalka iyo Xubnaha"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "steps",
+   "kicker": "Shan shuruudood",
+   "title": "Sidee loo dhisi karaa?",
+   "items": [
+    [
+     "building",
+     "Hawlgeli Guddiga Adeegga Garsoorka"
+    ],
+    [
+     "ballot",
+     "Dhammaystir Dastuurka iyo aftida"
+    ],
+    [
+     "people",
+     "Is-afgarad siyaasadeed"
+    ],
+    [
+     "scales",
+     "Garsoorayaal aqoon leh oo madax-bannaan"
+    ],
+    [
+     "lightbulb",
+     "Wacyiga iyo kalsoonida bulshada"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "scales",
+   "kicker": "Gunaanad",
+   "title": "Maxkamaddu waa aasaas xasillooni",
+   "sub": "Ma aha wax la sugo",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

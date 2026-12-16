@@ -1,0 +1,181 @@
+{
+ "issue": "Cadadka 17-aad · Aug 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "people",
+   "kicker": "Dhaqan · Caasha Geele Diiriye",
+   "title": "Hoggaanka dhaqanka: doorkii hore iyo caqabadaha maanta",
+   "sub": "Sidee loo wiiqay kalsoonida isimada?",
+   "note": "Qoraagu waa haweenaydii ugu horreysay ee Puntland ka noqota xildhibaan iyo wasiir",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "icons",
+   "kicker": "Xulashada isimka",
+   "title": "Maxaa lagu doortaa?",
+   "items": [
+    [
+     "book",
+     "Aqoon diineed iyo maadi"
+    ],
+    [
+     "check",
+     "Karti iyo xilkasnimo"
+    ],
+    [
+     "person",
+     "Akhlaaq iyo deeqsinimo"
+    ],
+    [
+     "people",
+     "Matalaadda danta beesha"
+    ],
+    [
+     "globe",
+     "Xiriirka beelaha kale"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "steps",
+   "kicker": "Hannaanka soo jireenka",
+   "title": "Wada-tashi iyo heshiis",
+   "items": [
+    [
+     "people",
+     "Beelweyntu way isku afgartaa"
+    ],
+    [
+     "scales",
+     "Garboodka iyo nabadoonnada"
+    ],
+    [
+     "check",
+     "Beel-wadaagtu way gudoontaa"
+    ],
+    [
+     "flag",
+     "Caleemo-saar iyo caano-shub"
+    ],
+    [
+     "money",
+     "Beeshu waxay u goysaa xoolo"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "compare",
+   "kicker": "Isbeddelka",
+   "title": "Miyi iyo magaalo",
+   "left": {
+    "label": "Fadhigii hore",
+    "icon": "people",
+    "color": "green",
+    "points": [
+     "Deegaanka beesha",
+     "Dhex u ah bulshada",
+     "Nabadeyn iyo xal"
+    ]
+   },
+   "right": {
+    "label": "Magaalada maanta",
+    "icon": "building",
+    "color": "red",
+    "points": [
+     "Agagaarka dawladda",
+     "U dhow siyaasiyiinta",
+     "Garab siyaasadeed"
+    ]
+   },
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "cards",
+   "kicker": "Cawaaqibta",
+   "title": "Marka isimku siyaasadda raaco",
+   "items": [
+    [
+     "warning",
+     "Kalsoonida bulshada oo dhacda"
+    ],
+    [
+     "cross",
+     "Kala qaybsanaan beeleed"
+    ],
+    [
+     "scales",
+     "Dhexdhexaadnimo lumta"
+    ],
+    [
+     "flag",
+     "Beesha oo dhan oo siyaasad lala xiriiriyo"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "hero",
+   "icon": "warning",
+   "kicker": "Dhibaato weyn",
+   "title": "Isimo aan beeshu dooran",
+   "sub": "Siyaasiyiin ayaa isim kale u sameeya, dawladduna way aqoonsataa",
+   "note": "Beel walba dhawr isim ayaa sheeganaya",
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "icons",
+   "kicker": "Waxa lumay",
+   "title": "Meeqaamkii isimada",
+   "items": [
+    [
+     "gavel",
+     "Marjacnimadii xaajada"
+    ],
+    [
+     "people",
+     "Wada-tashigii beesha"
+    ],
+    [
+     "scales",
+     "Xeerarkii is-qadarinta"
+    ],
+    [
+     "cross",
+     "Midnimadii isimada"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "dots",
+   "kicker": "Talo-soo-jeedin",
+   "title": "Sidee loo soo celin karaa?",
+   "total": 10,
+   "highlight": 10,
+   "big": "10",
+   "big_label": "talo: dawladdu faraha ha kala baxdo, isimku dhexdhexaad ha ahaado",
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "scales",
+   "kicker": "Gunaanad",
+   "title": "Xilka dhaqanku wuu ka sarreeyaa loollanka siyaasadeed",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

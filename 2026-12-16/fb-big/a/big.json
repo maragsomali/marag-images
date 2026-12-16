@@ -1,0 +1,217 @@
+{
+ "issue": "Caddadka 19aad · Oct 2026",
+ "short": "Shacabka iyo xakamaynta awoodda · Caasha Geele Diiriye",
+ "url": "https://maragmagazine.so/marka-shacabku-aamuso-yaa-xakamaynaya-awoodda-dowladda",
+ "pages": [
+  {
+   "kicker": "Siyaasad · Hordhac",
+   "title": "Marka shacabku aamuso, yaa xakamaynaya awoodda dowladda?",
+   "blocks": [
+    {
+     "stats": [
+      [
+       "5",
+       "door oo shacabku dowladda ku taageero"
+      ],
+      [
+       "8",
+       "sababood oo keena ku-tagrifalka awoodda"
+      ],
+      [
+       "9",
+       "tiir oo dowladnimo xooggan lagu dhiso"
+      ]
+     ]
+    },
+    {
+     "vs": {
+      "left": {
+       "label": "Waxa shacabka laga rabo",
+       "color": "blue",
+       "points": [
+        "Dowladda la doortay sii fursad iyo waqti",
+        "Ha ka horimaan mucaarado joogto ah",
+        "La shaqee hirgelinta qorshayaasha"
+       ]
+      },
+      "right": {
+       "label": "Waxaan laga rabin",
+       "color": "red",
+       "points": [
+        "Ka tanaasulka kormeerka",
+        "Ka aamusidda khaladaadka",
+        "Taageero aan shuruud lahayn"
+       ]
+      }
+     }
+    },
+    {
+     "h2": "Shanta door ee shacabku dowladda ku taageero"
+    },
+    {
+     "cards": [
+      [
+       "Cashuur bixin",
+       "Lacagta dowladdu ku fuliso hawlaheeda iyo adeegyada bulshada"
+      ],
+      [
+       "Ixtiraamka sharciga",
+       "U hoggaansanaanta shuruucda iyo awaamiirta waafaqsan sharciga"
+      ],
+      [
+       "Sugidda amniga",
+       "Ilaalinta nabadgelyada iyo xasilloonida dalka"
+      ],
+      [
+       "Talo-bixin",
+       "Ka qaybgalka hindisayaasha iyo siyaasadaha dalka"
+      ]
+     ]
+    },
+    {
+     "card": [
+      "Taageeridda qorshayaasha",
+      "In la taageero qorshayaasha horumarineed iyo kuwa siyaasadeed, iyadoo waxqabadka dowladda lala socdo"
+     ],
+     "n": 5
+    }
+   ],
+   "caption": "🗳️ Marka shacabku aamuso, yaa xakamaynaya awoodda dowladda?\n\nQoraaga iyo siyaasiyadda rug-caddaaga ah Caasha Geele Diiriye waxay ku doodaysaa in dawladnimadu ku hanaqaaddo wada-shaqayn, is-aaminaad iyo is-faham ka dhexeeya shacabka iyo dowladda. Shacabka waxaa laga rabaa inay dowladda ay doorteen siiyaan fursad ay ku muujiso waxqabadkeeda, halkii ay bilowgaba mucaarad joogto ah kala hor iman lahaayeen.\n\nLaakiin taageeradaasi macnaheedu ma aha kormeer la'aan. Shacabku waxay dowladda ku taageeraan shan arrimood: cashuur bixin, ixtiraamka sharciga, sugidda amniga, talo-bixin iyo taageeridda qorshayaasha, iyagoo isla markaas la socda waxqabadkeeda.\n\nMaqaalka oo dhamaystiran ka eeg faallada koowaad 👇\n\n#MajaladdaMarag #Caddadka19aad"
+  },
+  {
+   "kicker": "Awooddaha la kala leeyahay",
+   "title": "Awooddu waa amaano, ma aha hanti shakhsi",
+   "blocks": [
+    {
+     "vs": {
+      "left": {
+       "label": "Awoodda shacabka",
+       "color": "green",
+       "points": [
+        "Doorashada dowladda iyo madaxda",
+        "Taageerid iyo la socodka waxqabadka",
+        "Ilaalinta nabadda iyo danta guud",
+        "Su'aal, dhaliil iyo isla xisaabtan"
+       ]
+      },
+      "right": {
+       "label": "Awoodda madaxda",
+       "color": "navy",
+       "points": [
+        "Awood sharci iyo hay'adeed",
+        "Amaano shacabku u igmaday",
+        "U adeegidda shacabka, ma aha dan qabiil",
+        "Hufnaan iyo aqbalidda dhaliisha"
+       ]
+      }
+     }
+    },
+    {
+     "quote": "Awoodda dowladnimadu waxay ka timaaddaa shacabka; madaxda la doortaana waa wakiillo iyo adeegayaal dadweyne, sharciguna wuu xaddidaa awooddooda.",
+     "who": "Caasha Geele Diiriye · macnaha qoraalka"
+    },
+    {
+     "h2": "Marka dowladdu sharciga ka baxdo, shacabku xaq bay u leeyihiin:"
+    },
+    {
+     "chips": [
+      "Inay su'aalo ka weydiiyaan go'aannada",
+      "Inay si cad u dhaliilaan ficillada khaldan",
+      "Inay dalbadaan isla xisaabtan iyo sixitaan",
+      "Inay dalbadaan in tallaabada sharci-darrada la beddelo"
+     ]
+    },
+    {
+     "h2": "Laba ka mid ah sagaalka tiir ee dowladnimo xooggan"
+    },
+    {
+     "cards": [
+      [
+       "Shacab iyo madax masuul ah",
+       "Shacab garanaya xuquuqdiisa, madax ixtiraamta sharciga"
+      ],
+      [
+       "Hay'ado hufan",
+       "Ka madax-bannaan eex, qof-jeclaysi iyo dano gaar ah"
+      ]
+     ]
+    },
+    {
+     "note": "Dowladnimo wanaagsan: wada-shaqayn + dhaliil wax-ku-ool ah + hufnaan + isla xisaabtan."
+    }
+   ],
+   "caption": "⚖️ Awoodda dowladdu waa amaano, ma aha hanti shakhsi\n\nMaqaalku wuxuu kala saarayaa awoodda shacabka iyo tan madaxda. Shacabku waa isha sharciyadda: way doortaan madaxda, way la shaqeeyaan, way la socdaan waxqabadkooda, xaqna u leeyihiin inay su'aalaan, dhaliilaan oo la xisaabtamaan.\n\nMadaxdu waxay leeyihiin awood sharci iyo hay'adeed, balse waa amaano shacabku u igmaday oo sharcigu xaddiday. Waa inay u adeegsadaan u adeegidda shacabka, amniga iyo horumarka, kana fogaadaan dano gaar ah, kooxeed ama qabiil, isla markaana aqbalaan kormeerka iyo dhaliisha.\n\nMaqaalka oo dhamaystiran ka eeg faallada koowaad 👇\n\n#MajaladdaMarag #Caddadka19aad"
+  },
+  {
+   "kicker": "Sababaha iyo xalka",
+   "title": "Maxaa keena ku-tagrifalka awoodda, sideese looga hortagaa?",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Sababta",
+       "Waxa dhaca",
+       "Xalka"
+      ],
+      "colors": [
+       "navy",
+       "red",
+       "green"
+      ],
+      "rows": [
+       [
+        "Isla xisaabtan la'aan",
+        "Cadaadiska bulshada ayaa yaraada",
+        "Hannaan kormeer oo dhab ah"
+       ],
+       [
+        "Aamusnaanta saxaafadda",
+        "Madaxdu waxay dareemaan in aan lala xisaabtamayn",
+        "Wacyiga muwaadinnimada oo la xoojiyo"
+       ],
+       [
+        "Qofka iyo xilka oo la isku qaldo",
+        "Wasiirka khaldamay waxaa la siiyaa taageero aan shuruud lahayn",
+        "Awoodda oo loo arko amaano"
+       ],
+       [
+        "Qabiil iyo nin-jeclaysi",
+        "Khaladaadka madaxda ayaa taageero bulsho hela",
+        "Hoggaan lagu doorto karti iyo daacadnimo"
+       ],
+       [
+        "Bulsho rayid oo daciif ah",
+        "Codka bulshada ayaa wiiqma",
+        "Wada-hadal joogto ah oo dowladda la leh"
+       ]
+      ]
+     }
+    },
+    {
+     "chips": [
+      "Sidoo kale: go'aannada sharci-darrada oo indho la'aan lagu aqbalo",
+      "Iska daawashada hantida iyo xuquuqda dadweynaha",
+      "Ka maqnaanshaha go'aan-qaadashada"
+     ]
+    },
+    {
+     "questions": [
+      "Ma garanaysaa xuquuqdaada iyo waajibaadkaaga muwaadinnimo?",
+      "Ma la xisaabtantaa madaxda aad doorato, mise waad aamustaa?"
+     ]
+    },
+    {
+     "note": "Cidina sharciga kama sarreyso: madaxda iyo shacabkuba waa inay dhowraan dastuurka lagu heshiiyey."
+    },
+    {
+     "author": {
+      "initials": "CG",
+      "name": "Caasha Geele Diiriye",
+      "bio": "Siyaasiyad rug-caddaa ah, mid ka mid ah aasaasayaashii Puntland; haweenaydii ugu horreysay ee Puntland ka noqota xildhibaan iyo wasiir; hoggaamisay Guddiga Madaxa-bannaan ee Dib-u-eegista Dastuurka."
+     }
+    }
+   ],
+   "caption": "🚨 Siddeed sababood oo dowladda ku dhiirrigeliya ku-tagrifalka awoodda\n\nDowladdu waxay sharciga ka leexataa marka ay aragto shacab aamusan oo si fudud loo kala qaybin karo: isla xisaabtan la'aan, go'aanno sharci-darro ah oo indho la'aan lagu aqbalo, saxaafad aamusan, qofka iyo xilka oo la isku qaldo, taageero ku dhisan qabiil iyo nin-jeclaysi, iyo bulsho rayid oo daciif ah.\n\nXalka qoraaguhu soo jeedisay: wacyiga muwaadinnimada, hoggaan lagu doorto karti iyo daacadnimo, hay'ado aan ku xirnayn qof ama qabiil, isla xisaabtan dhab ah, iyo in cidina aysan sharciga ka sarrayn.\n\nMaqaalka oo dhamaystiran ka eeg faallada koowaad 👇\n\n#MajaladdaMarag #Caddadka19aad"
+  }
+ ]
+}

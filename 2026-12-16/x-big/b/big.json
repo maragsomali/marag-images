@@ -1,0 +1,226 @@
+{
+ "issue": "Issue 19 · Oct 2026",
+ "short": "Digital education in Puntland · Bashiir Suulay",
+ "url": "https://maragmagazine.so/dhan-mise-dhimman-siyaasadda-waxbarashada-puntland-qaybta-saddexaad",
+ "pages": [
+  {
+   "kicker": "Part 3 · The world and Puntland",
+   "title": "Two children the same age, two very different classrooms",
+   "blocks": [
+    {
+     "vs": {
+      "left": {
+       "label": "A classroom in Tallinn, Estonia",
+       "color": "green",
+       "points": [
+        "A small robot sits on the desk",
+        "The child gives it a sequence of commands",
+        "He finds his mistake and tries again"
+       ]
+      },
+      "right": {
+       "label": "A classroom in Galkayo, Puntland",
+       "color": "red",
+       "points": [
+        "A computer drawn on the blackboard",
+        "He copies the names of its parts",
+        "An oral exam is waiting"
+       ]
+      }
+     }
+    },
+    {
+     "note": "Both belong to the same generation and will compete in the same global job market."
+    },
+    {
+     "h2": "Where the world is today"
+    },
+    {
+     "timeline": [
+      [
+       "2012",
+       "Estonia launches ProgeTiiger",
+       "Pupils learn robotics and coding, from kindergarten through secondary school."
+      ],
+      [
+       "2016",
+       "Finland: coding from grade one",
+       "Not a separate heavy subject: woven into maths and other subjects to teach a way of thinking."
+      ],
+      [
+       "2023",
+       "South Korea: AI-powered textbooks",
+       "Maths and English in grades 3–4, plus computer science in middle and secondary schools."
+      ],
+      [
+       "2024",
+       "Puntland Education Policy",
+       "Does it keep pace with a technology-driven world? The article's question.",
+       true
+      ]
+     ]
+    },
+    {
+     "h2": "The Estonia example"
+    },
+    {
+     "chips": [
+      "Fewer people than Mogadishu alone",
+      "One of Europe's best-known tech nations",
+      "Global firms: Bolt, Wise, Skype"
+     ]
+    }
+   ],
+   "caption": "A child in Tallinn programs a robot; a child in Galkayo copies a computer drawn on a blackboard. Estonia, Finland and South Korea bet early on coding and AI. Where does Puntland's 2024 education policy stand?\n\nFull article in the first reply 👇\n\n#MaragMagazine"
+  },
+  {
+   "kicker": "The 2024 policy · The document",
+   "title": "What does the policy say about technology?",
+   "blocks": [
+    {
+     "stats": [
+      [
+       "6",
+       "sections that mention technology"
+      ],
+      [
+       "0",
+       "dedicated chapters on digital education"
+      ],
+      [
+       "1",
+       "single mention of STEM"
+      ]
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       "Section",
+       "What the policy says"
+      ],
+      "colors": [
+       "navy",
+       "blue"
+      ],
+      "rows": [
+       [
+        "ECE",
+        "Suitable technology tools"
+       ],
+       [
+        "Secondary",
+        "Technology in teaching and electronic materials"
+       ],
+       [
+        "Teachers",
+        "Use of e-learning in training"
+       ],
+       [
+        "TVET",
+        "Modern equipment"
+       ],
+       [
+        "Management",
+        "Strengthening the EMIS system"
+       ],
+       [
+        "Exams",
+        "An electronic system for the exams board"
+       ]
+      ]
+     }
+    },
+    {
+     "h2": "Words missing from the entire document"
+    },
+    {
+     "chips": [
+      "Artificial intelligence (AI)",
+      "Coding",
+      "Digital literacy and computational thinking"
+     ]
+    },
+    {
+     "vs": {
+      "left": {
+       "label": "Have their own chapter",
+       "color": "green",
+       "points": [
+        "Early childhood education (ECE)",
+        "Primary education",
+        "Teacher training"
+       ]
+      },
+      "right": {
+       "label": "No chapter",
+       "color": "red",
+       "points": [
+        "Digital education",
+        "STEM: higher education only"
+       ]
+      }
+     }
+    }
+   ],
+   "caption": "Puntland's 2024 education policy mentions technology in six sections, yet digital education has no chapter of its own, AI and coding never appear, and STEM is named once, for higher education only.\n\nFull article in the first reply 👇\n\n#MaragMagazine"
+  },
+  {
+   "kicker": "Classroom reality · Solutions",
+   "title": "ICT on the blackboard: what should change?",
+   "blocks": [
+    {
+     "stats": [
+      [
+       "≤5",
+       "schools in all of Puntland with a real computer lab"
+      ],
+      [
+       "Grade 7",
+       "where ICT starts in the curriculum"
+      ]
+     ]
+    },
+    {
+     "quote": "In primary and middle schools ICT is a little theory told aloud, with no practical work. The best teacher borrows the principal's office computer to show pupils a mouse and a keyboard.",
+     "who": "School principal, Galkayo · (paraphrased)"
+    },
+    {
+     "h2": "The author's three proposals"
+    },
+    {
+     "cards": [
+      [
+       "A digital chapter",
+       "Its own section with vision, goals, indicators and a budget"
+      ],
+      [
+       "ICT in primary",
+       "Start in primary school instead of waiting for grade 7"
+      ]
+     ]
+    },
+    {
+     "card": [
+      "Computer labs",
+      "Make them mandatory for large schools that can afford them, with government support"
+     ],
+     "n": 3
+    },
+    {
+     "chips": [
+      "Conclusion: to raise a generation that can compete in a world of AI and coding, direction must start with policy"
+     ]
+    },
+    {
+     "author": {
+      "initials": "BS",
+      "name": "Bashiir Suulay",
+      "bio": "Peacebuilding advocate, university lecturer and author of the book \"Hillaacii Lagu Hungoobey\"."
+     }
+    }
+   ],
+   "caption": "ICT starts in grade 7 on paper, yet at most five schools in Puntland have a real computer lab. The author's fix: a funded digital education chapter, ICT from primary school, and mandatory computer labs.\n\nFull article in the first reply 👇\n\n#MaragMagazine"
+  }
+ ]
+}

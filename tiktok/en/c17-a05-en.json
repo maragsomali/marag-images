@@ -1,0 +1,203 @@
+{
+ "issue": "Issue 17 · Aug 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "scales",
+   "kicker": "Politics · A. Cabdirisaaq",
+   "title": "The marks of a free society",
+   "sub": "Islam and liberalism on freedom and human rights",
+   "note": "Comparing Al-Ghazali and Nigel Ashford",
+   "start": 0,
+   "end": 15
+  },
+  {
+   "type": "compare",
+   "kicker": "Two thinkers",
+   "title": "Two books",
+   "left": {
+    "label": "Al-Ghazali",
+    "icon": "book",
+    "color": "green",
+    "points": [
+     "Egyptian scholar (1917–1996)",
+     "Studied at Al-Azhar",
+     "Human rights and Islam"
+    ]
+   },
+   "right": {
+    "label": "Nigel Ashford",
+    "icon": "book",
+    "color": "blue",
+    "points": [
+     "British scholar",
+     "Prof., Staffordshire University",
+     "Principles for a Free Society"
+    ]
+   },
+   "start": 15,
+   "end": 30
+  },
+  {
+   "type": "icons",
+   "kicker": "Ashford",
+   "title": "Linked building blocks",
+   "items": [
+    [
+     "person",
+     "Individual freedom"
+    ],
+    [
+     "building",
+     "Property"
+    ],
+    [
+     "money",
+     "Free enterprise"
+    ],
+    [
+     "scales",
+     "Rule of law"
+    ],
+    [
+     "people",
+     "Civil society"
+    ]
+   ],
+   "start": 30,
+   "end": 45
+  },
+  {
+   "type": "cards",
+   "kicker": "Where they agree",
+   "title": "No one may be oppressed",
+   "items": [
+    [
+     "scales",
+     "Equality before the law"
+    ],
+    [
+     "gavel",
+     "Independent judiciary"
+    ],
+    [
+     "megaphone",
+     "Freedom of thought"
+    ],
+    [
+     "lock",
+     "Life and property protected"
+    ],
+    [
+     "building",
+     "State power limited"
+    ]
+   ],
+   "start": 45,
+   "end": 60
+  },
+  {
+   "type": "compare",
+   "kicker": "Where they differ",
+   "title": "Where do rights come from?",
+   "left": {
+    "label": "Al-Ghazali",
+    "icon": "book",
+    "color": "green",
+    "points": [
+     "God honoured humankind",
+     "Fixed religious basis",
+     "Property with social duty"
+    ]
+   },
+   "right": {
+    "label": "Ashford",
+    "icon": "person",
+    "color": "red",
+    "points": [
+     "Natural rights",
+     "Change as laws change",
+     "Justice = rules only"
+    ]
+   },
+   "start": 60,
+   "end": 75
+  },
+  {
+   "type": "timeline",
+   "kicker": "Islam came first",
+   "title": "Human rights",
+   "items": [
+    [
+     "1400",
+     "Quran and Sunnah set out rights 1,400 years ago"
+    ],
+    [
+     "1948",
+     "10 Dec: UN declaration, Paris"
+    ],
+    [
+     "2012",
+     "Somalia's provisional constitution"
+    ]
+   ],
+   "start": 75,
+   "end": 90
+  },
+  {
+   "type": "dots",
+   "kicker": "Somalia's constitution",
+   "title": "Chapter 2: fundamental rights",
+   "total": 31,
+   "highlight": 31,
+   "big": "31",
+   "big_label": "articles: dignity, equality, life, speech, fair trial...",
+   "start": 90,
+   "end": 105
+  },
+  {
+   "type": "steps",
+   "kicker": "The marks",
+   "title": "A free society needs",
+   "items": [
+    [
+     "person",
+     "Human dignity"
+    ],
+    [
+     "scales",
+     "Law above rulers and ruled"
+    ],
+    [
+     "gavel",
+     "Independent courts"
+    ],
+    [
+     "megaphone",
+     "Free expression"
+    ],
+    [
+     "people",
+     "Protect the vulnerable"
+    ],
+    [
+     "check",
+     "Freedom with responsibility"
+    ]
+   ],
+   "start": 105,
+   "end": 120
+  },
+  {
+   "type": "hero",
+   "icon": "people",
+   "kicker": "Conclusion",
+   "title": "A united society with one voice",
+   "sub": "Clan division lets the political class trample citizens' rights",
+   "note": "Read the full article: maragmagazine.so",
+   "outro": true,
+   "start": 120,
+   "end": 135
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "issue": "Caddadka 19aad · Oct 2026",
+ "short": "Waxbarashada Dhijitaalka ee Puntland · Bashiir Suulay",
+ "url": "https://maragmagazine.so/dhan-mise-dhimman-siyaasadda-waxbarashada-puntland-qaybta-saddexaad",
+ "pages": [
+  {
+   "kicker": "Qaybta 3aad · Dunida iyo Puntland",
+   "title": "Laba ilmo isku da' ah, laba fasal oo kala fog",
+   "blocks": [
+    {
+     "vs": {
+      "left": {
+       "label": "Fasal ku yaal Tallinn, Estonia",
+       "color": "green",
+       "points": [
+        "Robot yar ayaa miiska saaran",
+        "Ilmuhu amarro isku xiga ayuu siiyaa",
+        "Khaladka ayuu raadiyaa, dib ayuu isugu dayaa"
+       ]
+      },
+      "right": {
+       "label": "Fasal ku yaal Gaalkacyo, Puntland",
+       "color": "red",
+       "points": [
+        "Kombiyuutar sabuuradda lagu sawiray",
+        "Magacyada qaybaha ayuu buugga ku guuriyaa",
+        "Imtixaan afka ah ayaa sugaya"
+       ]
+      }
+     }
+    },
+    {
+     "note": "Labaduba isku qarni ayay dhasheen, berrina isku suuq shaqo oo caalami ah ayay ku tartami doonaan."
+    },
+    {
+     "h2": "Halka ay dunidu marayso"
+    },
+    {
+     "timeline": [
+      [
+       "2012",
+       "Estonia: barnaamijka ProgeTiiger",
+       "Robotics iyo coding ayaa la baraa ardayda, laga bilaabo xannaanada ilaa dugsiga sare."
+      ],
+      [
+       "2016",
+       "Finland: coding fasalka koowaad",
+       "Maaddo gaar ah ma aha; waxaa lagu milmay xisaabta iyo maaddooyinka kale si loo barto hab-fikir."
+      ],
+      [
+       "2023",
+       "Kuuriyada Koonfureed: buugaag AI ah",
+       "Xisaabta iyo Ingiriisiga fasallada 3aad–4aad, iyo cilmiga kombiyuutarka dugsiyada dhexe iyo sare."
+      ],
+      [
+       "2024",
+       "Siyaasadda Waxbarashada Puntland",
+       "Ma la jaanqaadaysaa adduunkan tiknoolajiyaddu hagayso? Su'aasha maqaalka.",
+       true
+      ]
+     ]
+    },
+    {
+     "h2": "Tusaalaha Estonia"
+    },
+    {
+     "chips": [
+      "Dadkeedu way ka yar yihiin dadka Muqdisho oo keliya",
+      "Ka mid ah dalalka Yurub ee ugu caansan tiknoolajiyadda",
+      "Shirkado caalami ah: Bolt, Wise, Skype"
+     ]
+    }
+   ],
+   "caption": "🖥️ Laba ilmo, laba fasal: Tallinn iyo Gaalkacyo\n\nQaybta saddexaad ee taxanaha \"Dhan Mise Dhimman?\" Bashiir Suulay wuxuu isbarbardhigayaa ilmo Estonia ah oo robot amarro siinaya iyo ilmo Gaalkacyo ah oo magacyada qaybaha kombiyuutarka sabuuradda ka guuriya. Labaduba berri isku suuq shaqo ayay ku tartami doonaan.\n\nEstonia waxay 2012 bilowday ProgeTiiger (robotics iyo coding), Finland waxay 2016 coding ka dhigtay qayb ka mid ah dugsiga hoose laga bilaabo fasalka koowaad, Kuuriyada Koonfureedna 2023 waxay soo bandhigtay buugaag AI ku shaqeeya. Siyaasadda Waxbarashada Puntland 2024 xaggee bay ka joogtaa?\n\nMaqaalka oo dhamaystiran ka eeg faallada koowaad 👇\n\n#MajaladdaMarag #Caddadka19aad"
+  },
+  {
+   "kicker": "Siyaasadda 2024 · Dukumentiga",
+   "title": "Siyaasaddu maxay ka tiri tiknoolajiyadda?",
+   "blocks": [
+    {
+     "stats": [
+      [
+       "6",
+       "qaybood oo erayga tiknoolajiyad ku xusan yahay"
+      ],
+      [
+       "0",
+       "cutub gooni ah oo waxbarashada dhijitaalka ah"
+      ],
+      [
+       "1",
+       "jeer oo keliya ayuu STEM ka muuqdaa"
+      ]
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       "Qaybta",
+       "Waxa siyaasaddu sheegtay"
+      ],
+      "colors": [
+       "navy",
+       "blue"
+      ],
+      "rows": [
+       [
+        "ECE",
+        "Aalado tiknoolajiyadeed oo ku habboon"
+       ],
+       [
+        "Dugsiga sare",
+        "Tiknoolajiyad iyo agab elektaroonig ah"
+       ],
+       [
+        "Macallimiinta",
+        "Isticmaalka e-learning-ka ee tababarka"
+       ],
+       [
+        "TVET",
+        "Qalab casri ah"
+       ],
+       [
+        "Maamulka",
+        "Xoojinta nidaamka EMIS"
+       ],
+       [
+        "Imtixaanaadka",
+        "Nidaam elektaroonig ah"
+       ]
+      ]
+     }
+    },
+    {
+     "h2": "Ereyada aan meelna kaga jirin dukumentiga"
+    },
+    {
+     "chips": [
+      "Garaadka macmalka ah (AI)",
+      "Barnaamij-samaynta (coding)",
+      "Aqoonta dhijitaalka iyo hab-fikirka kombiyuutarka"
+     ]
+    },
+    {
+     "vs": {
+      "left": {
+       "label": "Waxay leeyihiin cutub gooni ah",
+       "color": "green",
+       "points": [
+        "Waxbarashada xannaanada (ECE)",
+        "Waxbarashada hoose",
+        "Tababarka macallimiinta"
+       ]
+      },
+      "right": {
+       "label": "Cutub ma leh",
+       "color": "red",
+       "points": [
+        "Waxbarashada dhijitaalka ah",
+        "STEM: tacliinta sare oo keliya"
+       ]
+      }
+     }
+    }
+   ],
+   "caption": "📄 Siyaasadda Waxbarashada Puntland 2024: tiknoolajiyad waa la xusay, qorshe se ma leh\n\nErayga tiknoolajiyad wuxuu ka muuqdaa lix qaybood: ECE, dugsiga sare, tababarka macallimiinta (e-learning), TVET, maamulka (EMIS) iyo imtixaanaadka. Hase yeeshee, halka ECE iyo tababarka macallimiinta ay leeyihiin cutub gooni ah oo leh aragti iyo istaraatiijiyad, waxbarashada dhijitaalka ahi cutub uma laha.\n\nAI, coding, aqoonta dhijitaalka iyo hab-fikirka kombiyuutarka meelna kagama jiraan dukumentiga, STEM-na hal mar ayuu ka muuqdaa, isagoo ku kooban tacliinta sare.\n\nMaqaalka oo dhamaystiran ka eeg faallada koowaad 👇\n\n#MajaladdaMarag #Caddadka19aad"
+  },
+  {
+   "kicker": "Xaqiiqada fasalka · Xalka",
+   "title": "ICT oo sabuuradda ku kooban: maxaa la sameeyaa?",
+   "blocks": [
+    {
+     "stats": [
+      [
+       "≤5",
+       "dugsi oo keliya oo Puntland oo dhan ku leh laab kombiyuutar dhab ah"
+      ],
+      [
+       "Fasalka 7",
+       "halka maaddada ICT ka bilaabato manhajka"
+      ]
+     ]
+    },
+    {
+     "quote": "Dugsiyada hoose-dhexe ICT waa aragti kooban oo afka la isku sheego; shaqo gacmeed ma jirto. Macallinka ugu fiican wuxuu ardayda u geeyaa kombiyuutarka xafiiska maamulaha.",
+     "who": "Maamule dugsi, Gaalkacyo · (macnaha hadalkiisa)"
+    },
+    {
+     "h2": "Saddex talo oo qoraaga"
+    },
+    {
+     "cards": [
+      [
+       "Cutub dhijitaal ah",
+       "Qayb gooni ah oo leh aragti, hadafyo, tilmaameyaal iyo miisaaniyad"
+      ],
+      [
+       "ICT dugsiga hoose",
+       "Ha laga bilaabo dugsiga hoose, ha la sugin fasalka toddobaad"
+      ]
+     ]
+    },
+    {
+     "card": [
+      "Laabab kombiyuutar",
+      "Dugsiyada waaweyn ee awooda ha laga dhigo khasab, dowladduna ha gacan siiso hirgelinta"
+     ],
+     "n": 3
+    },
+    {
+     "chips": [
+      "Gunaanad: jiil la tartami kara duni AI iyo coding hagto, jihayntiisu waxay ka bilaabataa siyaasadda"
+     ]
+    },
+    {
+     "author": {
+      "initials": "BS",
+      "name": "Bashiir Suulay",
+      "bio": "Aqoonyahan u dhaqdhaqaaqa nabad-dhiska, bare jaamacadeed, qoraaga buugga \"Hillaacii Lagu Hungoobey\"."
+     }
+    }
+   ],
+   "caption": "🏫 Xaqiiqada fasallada: ICT oo afka iyo sabuuradda ku kooban\n\nManhajku wuxuu ICT ku bilaabaa fasalka toddobaad, balse dugsiyada Puntland oo dhan kuwa haysta laab kombiyuutar dhab ah kama badna shan. Arday badan ayaa dugsiga sare dhammaysta iyagoon weligood kombiyuutar taaban, macallimiin badanna tababar ICT ma haystaan.\n\nQoraagu wuxuu soo jeedinayaa: cutub gooni ah oo waxbarashada dhijitaalka ah oo leh miisaaniyad, ICT oo laga bilaabo dugsiga hoose, iyo laabab kombiyuutar oo khasab laga dhigo. Jihayntu waa inay ka bilaabato siyaasadda.\n\nMaqaalka oo dhamaystiran ka eeg faallada koowaad 👇\n\n#MajaladdaMarag #Caddadka19aad"
+  }
+ ]
+}

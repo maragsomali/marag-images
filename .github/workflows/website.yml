@@ -40,7 +40,8 @@ jobs:
         run: |
           git config user.name "marag-site-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add website/content website/static
+          git add website/content
+          if [ -d website/static ]; then git add website/static; fi
           git diff --cached --quiet || (git commit -m "Website: import issue content" && git pull --rebase && git push)
       - name: Deploy live
         if: env.HAS_FIREBASE == 'true'

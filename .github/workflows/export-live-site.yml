@@ -1,0 +1,30 @@
+name: Export live site (one-off migration)
+on:
+  workflow_dispatch:
+    inputs:
+      assets:
+        description: "Also download images and PDFs"
+        default: "no"
+permissions:
+  contents: write
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - run: python website/tools/export_live.py
+      - if: ${{ inputs.assets == 'yes' }}
+        run: python website/tools/download_assets.py
+      - name: Commit export
+        run: |
+          git config user.name "marag-mirror-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add website/export website/static || true
+          git diff --cached --quiet || git commit -m "Export live site $(date -u +%F)"
+          git pull --rebase
+          git push

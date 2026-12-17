@@ -21,6 +21,7 @@ _inc = {p for i in issues for p in i["articles"]}
 for f in glob.glob(f"{W}/content/articles/*.json"):
     a = json.load(open(f))
     if a["path"] in _inc: arts[a["path"]] = a
+AUTH = {json.load(open(f))["slug"]: json.load(open(f)) for f in glob.glob(f"{W}/content/authors/*.json")}
 pages = {json.load(open(f))["path"]: json.load(open(f)) for f in glob.glob(f"{W}/content/pages/*.json")}
 issue_by_n = {i["number"]: i for i in issues}
 ordered = []  # newest issue first, then issue order
@@ -69,12 +70,18 @@ def initials(name):
 CAT_SLUG = {}
 for a in ordered:
     a["cat_slug"] = CAT_SLUG.setdefault(a["category"], slugify(a["category"].replace("&", "iyo")))
-    a["author_slug"] = slugify(a["author"]) or "marag"
+    a["author_slug"] = a.get("author_slug") or slugify(a["author"]) or "marag"
 authors = {}
 for a in ordered:
-    au = authors.setdefault(a["author_slug"], {"name": a["author"], "bio": "", "arts": []})
+    _ad = AUTH.get(a["author_slug"], {})
+    au = authors.setdefault(a["author_slug"], {"name": _ad.get("name") or a["author"], "bio": _ad.get("bio", ""), "photo": _ad.get("photo"), "arts": []})
     au["arts"].append(a)
     if len(a.get("author_bio", "")) > len(au["bio"]): au["bio"] = a["author_bio"]
+
+def avatar(slug, name, big=False):
+    ph = authors.get(slug, {}).get("photo")
+    if ph: return f'<img class="av{" big" if big else ""}" src="{e(ph)}" alt="{e(name)}" loading="lazy">'
+    return f'<span class="av{" big" if big else ""}">{initials(name)}</span>'
 
 def issue_short(n):
     return f"Cadadka {n}aad"
@@ -120,7 +127,8 @@ def cover(iss, big=False):
 
 def card(a, show_issue=True):
     iss = f' · <a href="{e(issue_by_n[a["issue"]]["path"])}">{issue_short(a["issue"])}</a>' if show_issue and a["issue"] in issue_by_n else ""
-    return f"""<article class="card" data-cat="{a['cat_slug']}"><a class="cat" href="/maqaallo?qayb={a['cat_slug']}">{e(a['category'])}</a>
+    img = f'<a class="thumb" href="{e(a["path"])}"><img src="{e(a["image"])}" alt="" loading="lazy"></a>' if a.get("image") else ""
+    return f"""<article class="card" data-cat="{a['cat_slug']}">{img}<a class="cat" href="/maqaallo?qayb={a['cat_slug']}">{e(a['category'])}</a>
 <h3><a href="{e(a['path'])}">{e(a['title'])}</a></h3><p>{e(a['summary'])}</p>
 <div class="meta"><a href="/qoraa/{a['author_slug']}">{e(a['author'])}</a> · {e(a['date'])}{iss}</div></article>"""
 
@@ -209,11 +217,12 @@ def build():
             rel = [x for x in ordered if x["category"] == a["category"] and x is not a][:3]
             body = f"""<article class="art"><header class="wrap ah"><a class="cat" href="/maqaallo?qayb={a['cat_slug']}">{e(a['category'])}</a>
 <h1>{e(a['title'])}</h1><p class="lead">{e(a['summary'])}</p>
-<div class="byline"><span class="av">{initials(a['author'])}</span><div><a href="/qoraa/{a['author_slug']}"><b>{e(a['author'])}</b></a><br>
+<div class="byline">{avatar(a['author_slug'], a['author'])}<div><a href="/qoraa/{a['author_slug']}"><b>{e(a['author'])}</b></a><br>
 {e(a['date'])} · <a href="{e(iss['path'])}">{e(iss['label'])}</a></div></div></header>
+{f'<div class="wrap fimg"><img src="{e(a["image"])}" alt="" fetchpriority="high"></div>' if a.get("image") else ''}
 <div class="wrap body">{render_blocks(a['blocks'])}
 {share}
-<aside class="abox"><span class="av">{initials(a['author'])}</span><div><div class="kick">Qoraaga</div><h3><a href="/qoraa/{a['author_slug']}">{e(a['author'])}</a></h3>{bio}
+<aside class="abox">{avatar(a['author_slug'], a['author'])}<div><div class="kick">Qoraaga</div><h3><a href="/qoraa/{a['author_slug']}">{e(a['author'])}</a></h3>{bio}
 <a class="more" href="/qoraa/{a['author_slug']}">Akhri qoraallada qoraaga →</a></div></aside>
 <nav class="pnx">{prev_}{next_}</nav></div></article>
 {f'<section class="band"><div class="wrap sec"><div class="sech"><h2>Maqaallo la xiriira</h2></div><div class="grid">{"".join(card(x) for x in rel)}</div></div></section>' if rel else ''}"""
@@ -221,11 +230,11 @@ def build():
     # authors
     al = sorted(authors.items(), key=lambda kv: (-len(kv[1]["arts"]), kv[1]["name"]))
     body = f"""<section class="wrap sec"><div class="ph"><div class="kick">Qorayaal</div><h1>Qorayaasha Marag</h1><p>{len(al)} qoraa.</p></div>
-<div class="agrid">{''.join(f'<a class="acard" href="/qoraa/{s}"><span class="av">{initials(v["name"])}</span><b>{e(v["name"])}</b><span>{len(v["arts"])} maqaal</span></a>' for s, v in al)}</div></section>"""
+<div class="agrid">{''.join(f'<a class="acard" href="/qoraa/{s}">{avatar(s, v["name"])}<b>{e(v["name"])}</b><span>{len(v["arts"])} maqaal</span></a>' for s, v in al)}</div></section>"""
     write("/qorayaal", layout("/qorayaal", "Qorayaal", body, active="/qorayaal"))
     for s, v in al:
         bio = "".join(f"<p>{e(x)}</p>" for x in v["bio"].split("\n\n") if x)
-        body = f"""<section class="wrap sec"><div class="aprof"><span class="av big">{initials(v['name'])}</span><div><div class="kick">Qoraa</div><h1>{e(v['name'])}</h1>{bio}</div></div>
+        body = f"""<section class="wrap sec"><div class="aprof">{avatar(s, v['name'], True)}<div><div class="kick">Qoraa</div><h1>{e(v['name'])}</h1>{bio}</div></div>
 <div class="sech"><h2>Maqaallada ({len(v['arts'])})</h2></div><div class="grid">{''.join(card(a) for a in v['arts'])}</div></section>"""
         write(f"/qoraa/{s}", layout(f"/qoraa/{s}", v["name"], body, v["bio"][:160], active="/qorayaal"))
     # static pages

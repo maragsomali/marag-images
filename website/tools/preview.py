@@ -6,8 +6,8 @@ class H(http.server.SimpleHTTPRequestHandler):
     def translate_path(s, path):
         p = urllib.parse.unquote(urllib.parse.urlparse(path).path)
         f = os.path.join(ROOT, p.lstrip("/"))
+        if not os.path.isfile(f) and os.path.exists(f + ".html"): return f + ".html"
         if os.path.isdir(f) and os.path.exists(os.path.join(f, "index.html")): return os.path.join(f, "index.html")
-        if not os.path.exists(f) and os.path.exists(f + ".html"): return f + ".html"
         return f if os.path.exists(f) else os.path.join(ROOT, "404.html")
     def log_message(s, *a): pass
 http.server.ThreadingHTTPServer(("127.0.0.1", int(sys.argv[1]) if len(sys.argv) > 1 else 8080), H).serve_forever()

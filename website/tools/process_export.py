@@ -97,6 +97,10 @@ for f in glob.glob(f"{C}/issues/*.json"):
     m = soup(ef).find("main")
     img = m.find("img")
     if img: i["cover"] = img.get("src")
+    dl = m.find("a", string=re.compile("PDF")) or next((x for x in m.find_all("a") if "PDF" in x.get_text()), None)
+    if dl and dl.get("href"):
+        href = dl["href"]
+        if href.startswith("http") or os.path.exists(f"{W}/static" + unquote(href)): i["pdf"] = href
     intro = max((p.get_text(" ", strip=True) for p in m.find_all("p") if not p.find_parent("a")), key=len, default="")
     if len(intro) > 80: i["intro"] = intro
     json.dump(i, open(f, "w"), ensure_ascii=False, indent=1); stats["issues"] += 1

@@ -165,7 +165,7 @@ def build():
 <div class="hero-tx"><div class="kick">Cadadka cusub · {e(latest['label'])}</div>
 <h1><a href="{e(lead['path'])}">{e(lead['title'])}</a></h1><p class="lead">{e(lead['summary'])}</p>
 <div class="meta"><a href="/qoraa/{lead['author_slug']}">{e(lead['author'])}</a> · {e(lead['date'])}</div>
-<div class="btns"><a class="btn" href="{e(latest['path'])}">Akhri cadadka</a><a class="btn ghost" href="{e(latest['pdf'])}" download>Soo deji PDF</a></div></div></div></section>
+<div class="btns"><a class="btn" href="{e(latest['path'])}">Akhri cadadka</a><a class="btn ghost" href="{e(latest['pdf'])}" target="_blank" rel="noopener">Soo deji PDF</a></div></div></div></section>
 <section class="wrap sec"><div class="sech"><h2>Maqaallada cadadkan</h2><a href="{e(latest['path'])}">Dhammaan →</a></div>
 <div class="grid">{''.join(card(a, False) for a in rest)}</div></section>
 <section class="band"><div class="wrap sec"><div class="sech"><h2>Cadadyadii hore</h2><a href="/cadadyo">Dhammaan cadadyada →</a></div>
@@ -183,7 +183,8 @@ def build():
     body = f"""<section class="wrap sec"><div class="ph"><div class="kick">Cadadyo</div><h1>Dhammaan cadadyada</h1>
 <p>Cadad cusub ayaa soo baxa bil kasta. Akhri online ama soo deji PDF-ka.</p></div>
 <div class="igrid">{''.join(issue_tile(i) for i in issues)}</div></section>"""
-    write("/cadadyo", layout("/cadadyo", "Cadadyo", body, active="/cadadyo"))
+    doc = layout("/cadadyo", "Cadadyo", body, active="/cadadyo")
+    write("/cadadyo", doc); write("/cadadyo/index", doc)   # both, so /cadadyo works whichever Firebase prefers
     for iss in issues:
         ia = [arts[p] for p in iss["articles"] if p in arts]
         nav = []
@@ -193,7 +194,7 @@ def build():
         body = f"""<section class="ihead"><div class="wrap heroin"><div class="hero-cv">{cover(iss, True)}</div>
 <div class="hero-tx"><div class="kick">Cadad</div><h1>{e(iss['label'])}</h1>
 {f'<p class="lead">{e(iss["intro"])}</p>' if iss.get('intro') else ''}<p class="lead">{len(ia)} maqaal oo ku saabsan siyaasadda, bulshada, taariikhda iyo in ka badan.</p>
-<div class="btns"><a class="btn" href="{e(iss['pdf'])}" download>Soo deji PDF</a><a class="btn ghost" href="{e(iss['pdf'])}" target="_blank" rel="noopener">Ka akhri PDF</a></div></div></div></section>
+<div class="btns"><a class="btn" href="{e(iss['pdf'])}" target="_blank" rel="noopener">Soo deji PDF</a></div></div></div></section>
 <section class="wrap sec"><div class="sech"><h2>Tusmada cadadka</h2></div><ol class="toc">{toc}</ol>
 <div class="pn">{''.join(nav)}</div></section>"""
         write(iss["path"], layout(iss["path"], iss["label"], body, f"{iss['label']} ee Majaladda Marag: {len(ia)} maqaal.", active="/cadadyo"))

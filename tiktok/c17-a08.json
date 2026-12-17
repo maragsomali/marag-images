@@ -1,0 +1,189 @@
+{
+ "issue": "Cadadka 17-aad · Aug 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "book",
+   "kicker": "Siyaasad · Dr Mohamed Ali",
+   "title": "Diinta iyo siyaasadda: ma la kala saari karaa?",
+   "sub": "Taxanaha Diin iyo Dawlad, qaybta 4aad",
+   "note": "Calmaaniyadda iyo aragtida Islaamka",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "compare",
+   "kicker": "Laba aragtiyood",
+   "title": "Xiriirka diinta iyo siyaasadda",
+   "left": {
+    "label": "Calmaaniyadda",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "Waa isdiid iyo isku dhac",
+     "Diintu masjidka ha joogto",
+     "Siyaasaddu waa dan adduun"
+    ]
+   },
+   "right": {
+    "label": "Aragtida Islaamka",
+    "icon": "book",
+    "color": "green",
+    "points": [
+     "Islaamku nolosha oo dhan buu koobaa",
+     "Siyaasad toosan oo akhlaaq leh",
+     "Ujeeddo aakhiro iyo ajar"
+    ]
+   },
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "icons",
+   "kicker": "Doodda calmaaniyiinta",
+   "title": "Sababta ay u kala saaraan",
+   "items": [
+    [
+     "globe",
+     "Isha: Alle iyo aadanaha"
+    ],
+    [
+     "eye",
+     "Dabeecad: hufnaan iyo khiyaano"
+    ],
+    [
+     "clock",
+     "Ujeeddo: aakhiro iyo adduun"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "compare",
+   "kicker": "Siminaar · 19 Dis 1980",
+   "title": "Laba jawaab oo kala duwan",
+   "left": {
+    "label": "Mustafa Khalil, Masar",
+    "icon": "person",
+    "color": "blue",
+    "points": [
+     "Diin iyo qaran kala saar",
+     "Caqiidada siyaasad looma adeegsado",
+     "Masriyiintu way kala saaraan"
+    ]
+   },
+   "right": {
+    "label": "Prof. David, Israa'iil",
+    "icon": "person",
+    "color": "red",
+    "points": [
+     "Yuhuudnimadu waa diin",
+     "Waa shacab",
+     "Waa waddan"
+    ]
+   },
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "steps",
+   "kicker": "Tiirarka calmaaniyadda",
+   "title": "Shanta mabda' ee ay ku dhisan tahay",
+   "items": [
+    [
+     "cross",
+     "Diidmada Islaam dhamaystiran"
+    ],
+    [
+     "scales",
+     "Siyaasad diin kuma jirto"
+    ],
+    [
+     "megaphone",
+     "Ceebaynta Islaam siyaasadeed"
+    ],
+    [
+     "document",
+     "Xaraf-raac ayay ku eedeeyaan"
+    ],
+    [
+     "clock",
+     "Siyaasad isbeddel, diin sugan"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "hero",
+   "icon": "warning",
+   "kicker": "Machiavelli",
+   "title": "Ujeeddadu ma qiil u tahay habka?",
+   "sub": "Siyaasad akhlaaq ka arradan",
+   "note": "Keli-taliyayaashu waxay ku marmarsiyoodaan amniga qaranka",
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "cards",
+   "kicker": "Siyaasad diin ku xiran",
+   "title": "Waxa ay ka dhigan tahay",
+   "items": [
+    [
+     "scales",
+     "Caddaalad iyo qaybsi siman"
+    ],
+    [
+     "people",
+     "Daryeelka agoonta iyo masaakiinta"
+    ],
+    [
+     "check",
+     "Fursado siman oo dadka loo abuuro"
+    ],
+    [
+     "megaphone",
+     "Xaqa oo madaxda loogu sheego"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "icons",
+   "kicker": "Marcel Boisard",
+   "title": "Farqiga labada sharci",
+   "items": [
+    [
+     "people",
+     "Galbeed: rabitaanka shacabka"
+    ],
+    [
+     "book",
+     "Islaam: sharcigu waa xag Alle"
+    ],
+    [
+     "scales",
+     "Galbeed: nidaam iyo caddaalad"
+    ],
+    [
+     "lightbulb",
+     "Islaam: u dhowaanshaha Alle"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "school",
+   "kicker": "Gunaanad",
+   "title": "Aqoonyahanku waa ilaalada fikirka bulshada",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

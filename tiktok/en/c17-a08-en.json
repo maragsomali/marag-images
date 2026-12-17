@@ -1,0 +1,189 @@
+{
+ "issue": "Issue 17 · Aug 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "book",
+   "kicker": "Politics · Dr Mohamed Ali",
+   "title": "Religion and politics: can they be separated?",
+   "sub": "Religion and State series, part 4",
+   "note": "Secularism versus the Islamic view",
+   "start": 0,
+   "end": 15
+  },
+  {
+   "type": "compare",
+   "kicker": "Two views",
+   "title": "How religion and politics relate",
+   "left": {
+    "label": "Secularism",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "Opposed and in conflict",
+     "Keep religion in the mosque",
+     "Politics is worldly interest"
+    ]
+   },
+   "right": {
+    "label": "Islamic view",
+    "icon": "book",
+    "color": "green",
+    "points": [
+     "Islam covers all of life",
+     "Upright, ethical politics",
+     "Aims at the hereafter too"
+    ]
+   },
+   "start": 15,
+   "end": 30
+  },
+  {
+   "type": "icons",
+   "kicker": "The secular argument",
+   "title": "Why they separate them",
+   "items": [
+    [
+     "globe",
+     "Source: God versus humans"
+    ],
+    [
+     "eye",
+     "Nature: purity versus cunning"
+    ],
+    [
+     "clock",
+     "Aim: hereafter versus this world"
+    ]
+   ],
+   "start": 30,
+   "end": 45
+  },
+  {
+   "type": "compare",
+   "kicker": "Seminar · 19 Dec 1980",
+   "title": "Two very different answers",
+   "left": {
+    "label": "Mustafa Khalil, Egypt",
+    "icon": "person",
+    "color": "blue",
+    "points": [
+     "Separate faith and nation",
+     "Faith is no political tool",
+     "Egyptians keep them apart"
+    ]
+   },
+   "right": {
+    "label": "Prof. David, Israel",
+    "icon": "person",
+    "color": "red",
+    "points": [
+     "Judaism is a religion",
+     "It is a people",
+     "It is a homeland"
+    ]
+   },
+   "start": 45,
+   "end": 60
+  },
+  {
+   "type": "steps",
+   "kicker": "Pillars of secularism",
+   "title": "Five principles it rests on",
+   "items": [
+    [
+     "cross",
+     "Rejecting Islam as complete"
+    ],
+    [
+     "scales",
+     "No religion in politics"
+    ],
+    [
+     "megaphone",
+     "Branding 'political Islam'"
+    ],
+    [
+     "document",
+     "Charge of literalism"
+    ],
+    [
+     "clock",
+     "Politics changes, faith is fixed"
+    ]
+   ],
+   "start": 60,
+   "end": 75
+  },
+  {
+   "type": "hero",
+   "icon": "warning",
+   "kicker": "Machiavelli",
+   "title": "Does the end justify the means?",
+   "sub": "Politics stripped of ethics",
+   "note": "Dictators use 'national security' as their excuse",
+   "start": 75,
+   "end": 90
+  },
+  {
+   "type": "cards",
+   "kicker": "Politics tied to faith",
+   "title": "What it means",
+   "items": [
+    [
+     "scales",
+     "Justice and fair distribution"
+    ],
+    [
+     "people",
+     "Care for orphans and the poor"
+    ],
+    [
+     "check",
+     "Equal opportunities for all"
+    ],
+    [
+     "megaphone",
+     "Speaking truth to leaders"
+    ]
+   ],
+   "start": 90,
+   "end": 105
+  },
+  {
+   "type": "icons",
+   "kicker": "Marcel Boisard",
+   "title": "How the two laws differ",
+   "items": [
+    [
+     "people",
+     "West: the will of the people"
+    ],
+    [
+     "book",
+     "Islam: law comes from God"
+    ],
+    [
+     "scales",
+     "West: order and social justice"
+    ],
+    [
+     "lightbulb",
+     "Islam: drawing closer to God"
+    ]
+   ],
+   "start": 105,
+   "end": 120
+  },
+  {
+   "type": "hero",
+   "icon": "school",
+   "kicker": "Conclusion",
+   "title": "Scholars are the guardians of a society's ideas",
+   "note": "Read the full article: maragmagazine.so",
+   "outro": true,
+   "start": 120,
+   "end": 135
+  }
+ ]
+}

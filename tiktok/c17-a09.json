@@ -1,0 +1,190 @@
+{
+ "issue": "Cadadka 17-aad · Aug 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "gavel",
+   "kicker": "Sharci · Farhan Xaabsey",
+   "title": "Garsoorka iyo halbeegga caddaaladda",
+   "sub": "Taariikhda garsoorka Soomaaliya, qaybta 1aad",
+   "note": "Garsoorku waa tiirka saddexaad ee dowladnimada",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "icons",
+   "kicker": "Doorka garsoorka",
+   "title": "Maxuu qabtaa?",
+   "items": [
+    [
+     "document",
+     "Fasirka shuruucda"
+    ],
+    [
+     "scales",
+     "Garnaqa khilaafaadka"
+    ],
+    [
+     "lock",
+     "Ilaalinta xuquuqda"
+    ],
+    [
+     "people",
+     "Kalsoonida bulshada"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "cards",
+   "kicker": "Halbeegga caddaaladda",
+   "title": "Xukunku ma waafaqsan yahay:",
+   "items": [
+    [
+     "check",
+     "Sharciga?"
+    ],
+    [
+     "scales",
+     "Mabaadi'da caddaaladda?"
+    ],
+    [
+     "people",
+     "Xuquuqda dadka?"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "steps",
+   "kicker": "Gumeysiga ka hor",
+   "title": "Yaa khilaafaadka xallin jiray?",
+   "items": [
+    [
+     "book",
+     "Culimada"
+    ],
+    [
+     "people",
+     "Odayaasha dhaqanka"
+    ],
+    [
+     "flag",
+     "Salaadiinta"
+    ],
+    [
+     "person",
+     "Hoggaamiyeyaasha bulshada"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "compare",
+   "kicker": "Labada tiir",
+   "title": "Garsoorkii hore",
+   "left": {
+    "label": "Shareecada Islaamka",
+    "icon": "book",
+    "color": "green",
+    "points": [
+     "Culimo iyo maamul Islaami",
+     "Caddaalad ku dhisan diin",
+     "Nabad iyo xiriir la celiyo"
+    ]
+   },
+   "right": {
+    "label": "Xeer-dhaqameedka",
+    "icon": "people",
+    "color": "blue",
+    "points": [
+     "Dil iyo dhaawac",
+     "Muranka dhulka iyo xoolaha",
+     "Khilaafka qoysaska"
+    ]
+   },
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "icons",
+   "kicker": "Xilligii gumeysiga",
+   "title": "Saddex sharci oo isku dhafan",
+   "items": [
+    [
+     "building",
+     "Maxkamadaha gumeysiga"
+    ],
+    [
+     "book",
+     "Shareecada: qoys, guur, dhaxal"
+    ],
+    [
+     "people",
+     "Xeer-dhaqameedka"
+    ],
+    [
+     "document",
+     "Qareenno iyo habraacyo"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "timeline",
+   "kicker": "Xornimada ka dib",
+   "title": "Isbeddellada garsoorka",
+   "items": [
+    [
+     "1960",
+     "Garsoor qaran oo la mideeyey"
+    ],
+    [
+     "1969",
+     "Milatari: sharciyo cusub"
+    ],
+    [
+     "1991",
+     "Burbur: nidaamyo kala duwan"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "cards",
+   "kicker": "1991 kadib",
+   "title": "Garsoorro kala duwan",
+   "items": [
+    [
+     "flag",
+     "Garsoorka dowlad-goboleedyada"
+    ],
+    [
+     "people",
+     "Maxkamadaha dhaqanka"
+    ],
+    [
+     "book",
+     "Maxkamadaha Shareecada"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "scales",
+   "kicker": "Gunaanad",
+   "title": "Caddaaladdu waxay u baahan tahay garsoor madax-bannaan oo dhexdhexaad ah",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

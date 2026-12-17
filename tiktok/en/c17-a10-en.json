@@ -1,0 +1,156 @@
+{
+ "issue": "Issue 17 · Aug 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "globe",
+   "kicker": "Society · Mansuur Mukhtaar",
+   "title": "The imbalance of human civilisation",
+   "sub": "Why is the universe so silent?",
+   "note": "Series, part 1",
+   "start": 0,
+   "end": 15
+  },
+  {
+   "type": "dots",
+   "kicker": "The universe",
+   "title": "Hundreds of billions of galaxies",
+   "total": 100,
+   "highlight": 100,
+   "big": "14",
+   "big_label": "billion years: the universe's age",
+   "start": 15,
+   "end": 30
+  },
+  {
+   "type": "hero",
+   "icon": "eye",
+   "kicker": "Fermi Paradox",
+   "title": "Where are all the other civilisations?",
+   "sub": "A universe that should teem with life is silent",
+   "start": 30,
+   "end": 45
+  },
+  {
+   "type": "cards",
+   "kicker": "Proposed answers",
+   "title": "What explains the silence?",
+   "items": [
+    [
+     "person",
+     "Perhaps we are alone"
+    ],
+    [
+     "globe",
+     "They are too far apart"
+    ],
+    [
+     "lock",
+     "They hide on purpose"
+    ],
+    [
+     "warning",
+     "The Great Filter"
+    ]
+   ],
+   "start": 45,
+   "end": 60
+  },
+  {
+   "type": "compare",
+   "kicker": "Robin Hanson",
+   "title": "The Great Filter: where is it?",
+   "left": {
+    "label": "If it is behind us",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "A very hard stage passed",
+     "Humanity came through",
+     "The danger lies behind"
+    ]
+   },
+   "right": {
+    "label": "If it lies ahead",
+    "icon": "warning",
+    "color": "red",
+    "points": [
+     "A test still to come",
+     "Civilisation at risk",
+     "An uncertain future"
+    ]
+   },
+   "start": 60,
+   "end": 75
+  },
+  {
+   "type": "icons",
+   "kicker": "Candidate threats",
+   "title": "What could destroy us",
+   "items": [
+    [
+     "warning",
+     "Nuclear weapons"
+    ],
+    [
+     "globe",
+     "Climate change"
+    ],
+    [
+     "cross",
+     "Engineered diseases"
+    ],
+    [
+     "robot",
+     "Artificial intelligence"
+    ]
+   ],
+   "start": 75,
+   "end": 90
+  },
+  {
+   "type": "hero",
+   "icon": "lightbulb",
+   "kicker": "The author's view",
+   "title": "They are all symptoms. What is the cause?",
+   "sub": "The filter may be a recurring law, not a single thing",
+   "start": 90,
+   "end": 105
+  },
+  {
+   "type": "steps",
+   "kicker": "Three pillars",
+   "title": "Civilisation stands on",
+   "items": [
+    [
+     "lightbulb",
+     "Understanding"
+    ],
+    [
+     "chart",
+     "Power"
+    ],
+    [
+     "scales",
+     "Ethics"
+    ],
+    [
+     "warning",
+     "Power outrunning them = imbalance"
+    ]
+   ],
+   "start": 105,
+   "end": 120
+  },
+  {
+   "type": "hero",
+   "icon": "scales",
+   "kicker": "The question",
+   "title": "Can a civilisation survive if its power outruns its wisdom?",
+   "note": "Read the full article: maragmagazine.so",
+   "outro": true,
+   "start": 120,
+   "end": 135
+  }
+ ]
+}

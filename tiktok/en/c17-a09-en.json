@@ -1,0 +1,190 @@
+{
+ "issue": "Issue 17 · Aug 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "gavel",
+   "kicker": "Law · Farhan Xaabsey",
+   "title": "The judiciary and the measure of justice",
+   "sub": "Somalia's judicial history, part 1",
+   "note": "The judiciary is the third pillar of the state",
+   "start": 0,
+   "end": 15
+  },
+  {
+   "type": "icons",
+   "kicker": "The judiciary's role",
+   "title": "What does it do?",
+   "items": [
+    [
+     "document",
+     "Interprets the law"
+    ],
+    [
+     "scales",
+     "Settles disputes"
+    ],
+    [
+     "lock",
+     "Protects rights"
+    ],
+    [
+     "people",
+     "Builds public trust"
+    ]
+   ],
+   "start": 15,
+   "end": 30
+  },
+  {
+   "type": "cards",
+   "kicker": "The measure of justice",
+   "title": "Does a ruling respect:",
+   "items": [
+    [
+     "check",
+     "The law?"
+    ],
+    [
+     "scales",
+     "Principles of justice?"
+    ],
+    [
+     "people",
+     "People's rights?"
+    ]
+   ],
+   "start": 30,
+   "end": 45
+  },
+  {
+   "type": "steps",
+   "kicker": "Before colonial rule",
+   "title": "Who settled disputes?",
+   "items": [
+    [
+     "book",
+     "Religious scholars"
+    ],
+    [
+     "people",
+     "Traditional elders"
+    ],
+    [
+     "flag",
+     "Sultans"
+    ],
+    [
+     "person",
+     "Community leaders"
+    ]
+   ],
+   "start": 45,
+   "end": 60
+  },
+  {
+   "type": "compare",
+   "kicker": "Two pillars",
+   "title": "Justice before colonialism",
+   "left": {
+    "label": "Islamic Sharia",
+    "icon": "book",
+    "color": "green",
+    "points": [
+     "Scholars and Islamic rule",
+     "Justice rooted in faith",
+     "Restoring peace and ties"
+    ]
+   },
+   "right": {
+    "label": "Customary law (xeer)",
+    "icon": "people",
+    "color": "blue",
+    "points": [
+     "Killings and injuries",
+     "Land and livestock disputes",
+     "Family disputes"
+    ]
+   },
+   "start": 60,
+   "end": 75
+  },
+  {
+   "type": "icons",
+   "kicker": "The colonial era",
+   "title": "Three systems side by side",
+   "items": [
+    [
+     "building",
+     "Colonial courts"
+    ],
+    [
+     "book",
+     "Sharia: family, marriage, inheritance"
+    ],
+    [
+     "people",
+     "Customary law"
+    ],
+    [
+     "document",
+     "Lawyers and procedures"
+    ]
+   ],
+   "start": 75,
+   "end": 90
+  },
+  {
+   "type": "timeline",
+   "kicker": "After independence",
+   "title": "How the judiciary changed",
+   "items": [
+    [
+     "1960",
+     "A unified national judiciary"
+    ],
+    [
+     "1969",
+     "Military rule: new laws"
+    ],
+    [
+     "1991",
+     "Collapse: parallel systems"
+    ]
+   ],
+   "start": 90,
+   "end": 105
+  },
+  {
+   "type": "cards",
+   "kicker": "After 1991",
+   "title": "Parallel justice systems",
+   "items": [
+    [
+     "flag",
+     "Member-state courts"
+    ],
+    [
+     "people",
+     "Customary courts"
+    ],
+    [
+     "book",
+     "Sharia courts"
+    ]
+   ],
+   "start": 105,
+   "end": 120
+  },
+  {
+   "type": "hero",
+   "icon": "scales",
+   "kicker": "Conclusion",
+   "title": "Justice needs an independent, impartial judiciary",
+   "note": "Read the full article: maragmagazine.so",
+   "outro": true,
+   "start": 120,
+   "end": 135
+  }
+ ]
+}

@@ -15,9 +15,11 @@
   "https://maragmagazine.so/dhammaadka-xafiiska-qm-soomaaliya-ma-isku-filnaatay",
   "https://maragmagazine.so/soomaaliya-oo-u-baahan-dib-u-habayn-lagu-sameeyo-xeerarka-iyo-nidaamka-sharciga",
   "https://maragmagazine.so/marka-shacabku-aamuso-yaa-xakamaynaya-awoodda-dowladda",
-  "https://maragmagazine.so/dhan-mise-dhimman-siyaasadda-waxbarashada-puntland-qaybta-saddexaad"
+  "https://maragmagazine.so/dhan-mise-dhimman-siyaasadda-waxbarashada-puntland-qaybta-saddexaad",
+  "https://maragmagazine.so/hannaanka-dawladnimo-iyo-maamul-ee-puntland-qaadatay-1998-dadka-ma-khasaareen-mise-waa-ku-",
+  "https://maragmagazine.so/soomaaliya-jamhuuriyadda-saddexaad-ma-la-badbaadin-karaa-mise-waxay-u-baahan-tahay-jamhuur"
  ],
- "last_posted_date": "2026-12-16",
+ "last_posted_date": "2026-12-17",
  "tiktok": {
   "issue_url": "https://maragmagazine.so/cadadyo/cadadka-17-aad",
   "issues_index": "https://maragmagazine.so/cadadyo",
@@ -56,18 +58,21 @@
    "https://maragmagazine.so/dawladnimo-iyo-awood-barbar-socota-fahamka-kooxaha-hubaysan",
    "https://maragmagazine.so/tilmaamaha-bulsho-xor-ah",
    "https://maragmagazine.so/maxkamadda-dastuuriga-ah-muhiimadeeda-iyo-maqnaanshaheeda",
-   "https://maragmagazine.so/hoggaanka-dhaqanka-soomaaliyeed-doorkii-soo-jireenka-ahaa-iyo-caqabadaha-maanta"
+   "https://maragmagazine.so/hoggaanka-dhaqanka-soomaaliyeed-doorkii-soo-jireenka-ahaa-iyo-caqabadaha-maanta",
+   "https://maragmagazine.so/taxanaha-diin-iyo-dawlad-qaybtii-4-aad",
+   "https://maragmagazine.so/garsoorka-iyo-halbeegga-cadaaladda-dalka-qaybta-1-aad",
+   "https://maragmagazine.so/dheelliga-ilbaxnimada-aadanaha-qaybtii-1-aad"
   ],
   "next_file_index": 1,
   "rule": "Main track starts at issue 19 and goes DOWN (19, 18, 17 ... 1). PRIORITY: when a new issue is published (usually around the 28th), switch videos to that new issue until all its articles are done (about 4 days at 3/day), then return to the main track where it stopped. Never repeat an article already in articles_done; skip such articles (issue 1 articles 1-4 are already done).",
   "main_issue_number": 17,
   "priority_issue_url": null,
   "direction": "down",
-  "prepared_for": "2026-12-16",
+  "prepared_for": "2026-12-17",
   "prepared_videos": [
-   "tiktok/c17-a05.mp4",
-   "tiktok/c17-a06.mp4",
-   "tiktok/c17-a07.mp4"
+   "tiktok/c17-a08.mp4",
+   "tiktok/c17-a09.mp4",
+   "tiktok/c17-a10.mp4"
   ]
  },
  "latest_issue_number": 20,

@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       assets:
-        description: "Also download images and PDFs"
+        description: "no = pages only, yes = pages + images/PDFs, only = images/PDFs only"
         default: "no"
 permissions:
   contents: write
@@ -17,8 +17,9 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install playwright && python -m playwright install --with-deps chromium
-      - run: python website/tools/export_live.py
-      - if: ${{ inputs.assets == 'yes' }}
+      - if: ${{ inputs.assets != 'only' }}
+        run: python website/tools/export_live.py
+      - if: ${{ inputs.assets == 'yes' || inputs.assets == 'only' }}
         run: python website/tools/download_assets.py
       - name: Commit export
         run: |

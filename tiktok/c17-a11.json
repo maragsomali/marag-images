@@ -1,0 +1,193 @@
+{
+ "issue": "Cadadka 17-aad · Aug 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "book",
+   "kicker": "Taariikh · Dr. Cabduraxman Baadiyow",
+   "title": "Culimada Qaadiriyadda ee Banaadir",
+   "sub": "Cilmi, hanuunin bulsho iyo iska caabbin gumaysi",
+   "note": "Taxanaha taariikh-nololeedyada haldoorka Soomaaliyeed",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "timeline",
+   "kicker": "Asalka dariiqada",
+   "title": "Baqdaad, Harar, Muqdisho",
+   "items": [
+    [
+     "1166",
+     "Geeridii Shiikh Cabdulqaadir Al-Jiilaani, aasaasaha, Baqdaad"
+    ],
+    [
+     "1502",
+     "Geeridii Abuu Bakar Al-Caydaruus (Yemen), keenaha dariiqada"
+    ],
+    [
+     "1882",
+     "Shiikh Uways oo Baqdaad ka soo noqday"
+    ],
+    [
+     "1909",
+     "Geeridii Uways; Shiikh Faraaj ayaa hoggaanka qabtay"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "cards",
+   "kicker": "Shiikh Al-Shuyuukh",
+   "title": "Shiikh Abikar Mahdar",
+   "big": "1816",
+   "big_label": "Dhashay 1816, geeriyooday 1876: caalimkii ugu horreeyay ee caan ah, macallinka culimo badan",
+   "items": [
+    [
+     "building",
+     "Xarun waxbarasho iyo qabri: Warsheekh"
+    ],
+    [
+     "warning",
+     "Ka guuray Muqdisho: diidmada caadooyinka Minyaas"
+    ],
+    [
+     "people",
+     "Ardaydiisa: Al-Suufi, Axmed Xaaji Mahdi, Al-Zaylacii"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "icons",
+   "kicker": "Shiikh Cabdiraxmaan Al-Suufi",
+   "title": "1829–1904: caalimkii Muqdisho",
+   "items": [
+    [
+     "school",
+     "Wax ku bartay Warsheekh"
+    ],
+    [
+     "book",
+     "Qaadiriyadda iyo Axmadiyadda"
+    ],
+    [
+     "person",
+     "Bayco la galay Shiikh Uways"
+    ],
+    [
+     "megaphone",
+     "Hanuuninta bulshada"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "steps",
+   "kicker": "Shiikh Axmed Xaaji Mahdi (g. 1900)",
+   "title": "Mucaarad gumaysiga Talyaaniga",
+   "items": [
+    [
+     "building",
+     "Nimow: xarunta Daar Al-Hijra"
+    ],
+    [
+     "flag",
+     "1896: weerarka Lafoole, 83 Talyaani ah oo dhintay"
+    ],
+    [
+     "warning",
+     "Talyaanigu wuxuu burburiyay Nimow"
+    ],
+    [
+     "book",
+     "Baramaale: xarun Qur'aan lagu xifdiyo"
+    ],
+    [
+     "school",
+     "Warabale: xarun cusub"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "cards",
+   "kicker": "Shiikh Uways Al-Barawi",
+   "title": "1847–1909: laanta Uwaysiyadda",
+   "items": [
+    [
+     "globe",
+     "Ijaza iyo khirqa laga helay Baqdaad"
+    ],
+    [
+     "clock",
+     "1882: ku soo noqoshada Muqdisho"
+    ],
+    [
+     "people",
+     "Ilaa 500 xerta ah; 150 magac la diiwaangeliyay"
+    ],
+    [
+     "scales",
+     "Wuxuu soo jiitay dabaqadaha bulshada oo dhan"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "icons",
+   "kicker": "Fiditaanka",
+   "title": "Bariga Afrika oo dhan",
+   "items": [
+    [
+     "globe",
+     "Kenya"
+    ],
+    [
+     "globe",
+     "Tansaaniya"
+    ],
+    [
+     "globe",
+     "Uganda"
+    ],
+    [
+     "globe",
+     "Mozambique iyo Malawi"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "dots",
+   "kicker": "Safarkii 1960",
+   "title": "Booqashadii Al-Cayli",
+   "total": 40,
+   "highlight": 1,
+   "big": "40+",
+   "big_label": "qabri oo culimo ah ayuu booqday; haweeneyda keliya: Faadumo bint Bahro, hooyadii Shiikh Uways",
+   "item_icon": "person",
+   "items": [
+    "Banaadir, Bay iyo Bakool"
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "lightbulb",
+   "kicker": "Gunaanad",
+   "title": "Dhaxal waxbarasho iyo diin oo waara",
+   "sub": "Qoyska Al-Faqiih Al-Diin iyo fiqiga Muqdisho",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

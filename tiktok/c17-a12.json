@@ -1,0 +1,177 @@
+{
+ "issue": "Cadadka 17-aad · Aug 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "warning",
+   "kicker": "Bulsho · Dr. Abdinaasir J. Warsame",
+   "title": "Aargoosiga iyo dhibaatadiisa",
+   "sub": "Aragti Islaami ah iyo xalka bulshada Soomaaliyeed",
+   "note": "Dab aan kala soocin dambiilaha iyo kan aan waxba galabsan",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "icons",
+   "kicker": "Dhibaatada",
+   "title": "Saddex dhaawac oo waaweyn",
+   "items": [
+    [
+     "cross",
+     "Dilka dad aan dambi lahayn"
+    ],
+    [
+     "people",
+     "Barakac iyo cabsi"
+    ],
+    [
+     "money",
+     "Hagardaamo dhaqaale"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "cards",
+   "kicker": "Yaa la dilaa?",
+   "title": "Dhibbanayaasha aan waxba galabsan",
+   "items": [
+    [
+     "school",
+     "Dhallinyarada aqoonyahanka ah"
+    ],
+    [
+     "person",
+     "Odayaasha"
+    ],
+    [
+     "money",
+     "Ganacsatada"
+    ],
+    [
+     "flag",
+     "Sababta keliya: beesha ay ka dhasheen"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "steps",
+   "kicker": "Saamaynta dhaqaale",
+   "title": "Colaadda aargoosiga",
+   "items": [
+    [
+     "lock",
+     "Waxay xirtaa jidadka ganacsiga"
+    ],
+    [
+     "chart",
+     "Waxay baabi'isaa maalgashiga"
+    ],
+    [
+     "warning",
+     "Dhallinyarada waxay ka xirtaa shaqo iyo horumar"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "cards",
+   "kicker": "Al-Ancaam: 164",
+   "title": "Islaamku wuu mamnuucay",
+   "big": "1 naf",
+   "big_label": "Naf ma qaaddo dambiga naf kale: dambiilaha keliya ayaa lala xisaabtamaa",
+   "items": [
+    [
+     "people",
+     "Qaraabo, reer iyo qabiil lama ciqaabi karo"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "compare",
+   "kicker": "Qisaas mise aargoosi?",
+   "title": "Farqiga u dhexeeya",
+   "left": {
+    "label": "Qisaas",
+    "icon": "gavel",
+    "color": "green",
+    "points": [
+     "Hannaan garsoor oo sugan",
+     "Sharci ayaa fuliya",
+     "Dambiilaha keliya"
+    ]
+   },
+   "right": {
+    "label": "Aargoosi",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "Gacanta beesha",
+     "Dil sharci-darro ah",
+     "Qof aan waxba galabsan"
+    ]
+   },
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "icons",
+   "kicker": "Ash-Shuuraa: 40",
+   "title": "Cafis iyo heshiisiin",
+   "items": [
+    [
+     "check",
+     "Qofkii cafiya ajarkiisu Eebbe ayuu saaran yahay"
+    ],
+    [
+     "people",
+     "Maslaxadda waa la boorriyaa"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "steps",
+   "kicker": "Xalka",
+   "title": "Afar waddo",
+   "items": [
+    [
+     "gavel",
+     "Garsoor awood leh oo dambiilaha ciqaaba"
+    ],
+    [
+     "book",
+     "Wacyigelin diineed oo culimadu hoggaamiyaan"
+    ],
+    [
+     "people",
+     "Odayaal u dhiiba dambiilaha sharciga"
+    ],
+    [
+     "scales",
+     "Nabadgelyo, sinnaan iyo maamul-wanaag"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "scales",
+   "kicker": "Gunaanad",
+   "title": "Aargoosigu waa dab naftiisa cuna",
+   "sub": "Caddaalad xaq lagu raadiyo, cafis colaad lagu afjaro",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

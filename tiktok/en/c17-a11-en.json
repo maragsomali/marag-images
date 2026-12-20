@@ -1,0 +1,193 @@
+{
+ "issue": "Issue 17 · Aug 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "book",
+   "kicker": "History · Dr. Abdurahman Baadiyow",
+   "title": "The Qadiriyya scholars of Banadir",
+   "sub": "Learning, guidance and resistance to colonialism",
+   "note": "Part of a series of short biographies of Somali leading figures",
+   "start": 0,
+   "end": 15
+  },
+  {
+   "type": "timeline",
+   "kicker": "Origins",
+   "title": "Baghdad, Harar, Mogadishu",
+   "items": [
+    [
+     "1166",
+     "Death of founder Sheikh Abdulqadir al-Jilani, Baghdad"
+    ],
+    [
+     "1502",
+     "Death of Abu Bakr al-Aydarus of Yemen, who brought the order"
+    ],
+    [
+     "1882",
+     "Sheikh Uways returns from Baghdad"
+    ],
+    [
+     "1909",
+     "Uways dies; Sheikh Faraj takes over the lead"
+    ]
+   ],
+   "start": 15,
+   "end": 30
+  },
+  {
+   "type": "cards",
+   "kicker": "Sheikh of Sheikhs",
+   "title": "Sheikh Abikar Mahdar",
+   "big": "1816",
+   "big_label": "Born 1816, died 1876: first widely known Qadiri scholar of Banadir, teacher of many",
+   "items": [
+    [
+     "building",
+     "Centre of learning and tomb in Warsheikh"
+    ],
+    [
+     "warning",
+     "Left Mogadishu over the 'Minyaas' customs"
+    ],
+    [
+     "people",
+     "Students: al-Sufi, Ahmed Haji Mahdi, al-Zayla'i"
+    ]
+   ],
+   "start": 30,
+   "end": 45
+  },
+  {
+   "type": "icons",
+   "kicker": "Sheikh Abdirahman al-Sufi",
+   "title": "1829–1904: Mogadishu's scholar",
+   "items": [
+    [
+     "school",
+     "Studied in Warsheikh"
+    ],
+    [
+     "book",
+     "Qadiriyya and Ahmadiyya"
+    ],
+    [
+     "person",
+     "Pledged to Sheikh Uways"
+    ],
+    [
+     "megaphone",
+     "Guided society"
+    ]
+   ],
+   "start": 45,
+   "end": 60
+  },
+  {
+   "type": "steps",
+   "kicker": "Sheikh Ahmed Haji Mahdi (d. 1900)",
+   "title": "Opponent of Italian rule",
+   "items": [
+    [
+     "building",
+     "Nimow: Dar al-Hijra centre"
+    ],
+    [
+     "flag",
+     "1896 Lafoole attack: 83 Italians killed"
+    ],
+    [
+     "warning",
+     "Italy destroys Nimow"
+    ],
+    [
+     "book",
+     "Baramaale: Quran school"
+    ],
+    [
+     "school",
+     "Warabale: a new centre"
+    ]
+   ],
+   "start": 60,
+   "end": 75
+  },
+  {
+   "type": "cards",
+   "kicker": "Sheikh Uways al-Barawi",
+   "title": "1847–1909: the Uwaysiyya branch",
+   "items": [
+    [
+     "globe",
+     "Received ijaza and khirqa in Baghdad"
+    ],
+    [
+     "clock",
+     "1882: returned to Mogadishu"
+    ],
+    [
+     "people",
+     "Up to 500 disciples; 150 names recorded"
+    ],
+    [
+     "scales",
+     "Reached every class of society"
+    ]
+   ],
+   "start": 75,
+   "end": 90
+  },
+  {
+   "type": "icons",
+   "kicker": "Expansion",
+   "title": "Across East Africa",
+   "items": [
+    [
+     "globe",
+     "Kenya"
+    ],
+    [
+     "globe",
+     "Tanzania"
+    ],
+    [
+     "globe",
+     "Uganda"
+    ],
+    [
+     "globe",
+     "Mozambique and Malawi"
+    ]
+   ],
+   "start": 90,
+   "end": 105
+  },
+  {
+   "type": "dots",
+   "kicker": "The 1960 journey",
+   "title": "Al-Ayli's visit",
+   "total": 40,
+   "highlight": 1,
+   "big": "40+",
+   "big_label": "scholars' tombs visited; the only woman: Fadumo bint Bahro, mother of Sheikh Uways",
+   "item_icon": "person",
+   "items": [
+    "Banadir, Bay and Bakool regions"
+   ],
+   "start": 105,
+   "end": 120
+  },
+  {
+   "type": "hero",
+   "icon": "lightbulb",
+   "kicker": "Conclusion",
+   "title": "A lasting legacy of learning and faith",
+   "sub": "The Al-Faqih al-Din family and Mogadishu's fiqh",
+   "note": "Read the full article: maragmagazine.so",
+   "outro": true,
+   "start": 120,
+   "end": 135
+  }
+ ]
+}

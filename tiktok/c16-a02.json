@@ -1,0 +1,181 @@
+{
+ "issue": "Cadadka 16-aad · Jul 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "flag",
+   "kicker": "Bulsho · Cabdijabaar \"Farma\"",
+   "title": "Dareenka lahaanshaha qaranka",
+   "sub": "Caqabadaha wacyi-la'aanta iyo waddooyinka xalka",
+   "note": "Waddaniyaddu ma aha heeso iyo calan keliya: waa ficil iyo xilkasnimo",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "cards",
+   "kicker": "Aristotle",
+   "title": "Hantida guud",
+   "items": [
+    [
+     "people",
+     "Waxa dadku wada leeyihiin ayaa ugu daryeelka yar"
+    ],
+    [
+     "person",
+     "Qof kastaa naftiisa ayuu ka fekeraa, ee danta guud ma aha"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "icons",
+   "kicker": "Gariirka gudaheenna",
+   "title": "Calaamadaha wacyi-la'aanta",
+   "items": [
+    [
+     "warning",
+     "Qashin waddada lagu tuuro"
+    ],
+    [
+     "lightbulb",
+     "Nalalka waddooyinka oo la jebiyo"
+    ],
+    [
+     "cross",
+     "Jid-gooyo sharci-darro ah"
+    ],
+    [
+     "school",
+     "Agabka dugsiyada iyo isbitaalada"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "steps",
+   "kicker": "Broken Windows Theory",
+   "title": "Aragtida daaqadda jabtay",
+   "items": [
+    [
+     "building",
+     "Daaqad jaban oo aan la dayactirin"
+    ],
+    [
+     "warning",
+     "Daaqado kale ayaa la jebiyaa"
+    ],
+    [
+     "cross",
+     "Wasakh iyo burbur guud"
+    ],
+    [
+     "money",
+     "Canshuurta oo loo arko dhac"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "cards",
+   "kicker": "Rwanda · Umuganda",
+   "title": "Sabtida ugu dambaysa bisha",
+   "big": "1994",
+   "big_label": "Xasuuqa kadib: qof kasta oo qaangaar ah, madaxweynaha ku jiro, wuxuu u soo baxaa nadiifinta dalka",
+   "items": [
+    [
+     "check",
+     "Kigali: magaalada ugu nadiifsan Afrika"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "compare",
+   "kicker": "Laba waddo",
+   "title": "Singapore iyo Japan",
+   "left": {
+    "label": "Singapore",
+    "icon": "gavel",
+    "color": "blue",
+    "points": [
+     "Lee Kuan Yew: anshax ka hor xorriyad",
+     "Ganaax culus",
+     "Xadhig qashin tuurista"
+    ]
+   },
+   "right": {
+    "label": "Japan",
+    "icon": "school",
+    "color": "green",
+    "points": [
+     "Ardaydu dugsiga ayay nadiifiyaan",
+     "Xannaano ilaa dugsi sare",
+     "Mas'uuliyad shakhsi"
+    ]
+   },
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "icons",
+   "kicker": "Goosashada miraha",
+   "title": "Faa'iidooyinka",
+   "items": [
+    [
+     "money",
+     "Miisaaniyad la badbaadiyo"
+    ],
+    [
+     "chart",
+     "Canshuur sharaf leh, musuqmaasuq yar"
+    ],
+    [
+     "eye",
+     "Amni: indhaha iyo dhegaha"
+    ],
+    [
+     "people",
+     "Midnimo ka sarraysa qabiilka"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "steps",
+   "kicker": "Waddada xalka",
+   "title": "Halkee laga bilaabaa?",
+   "items": [
+    [
+     "person",
+     "Guriga: carruurta mas'uuliyad lagu koriyo"
+    ],
+    [
+     "school",
+     "Dugsiyada"
+    ],
+    [
+     "gavel",
+     "Shuruuc adag oo hantida guud ilaaliya"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "lightbulb",
+   "kicker": "Gunaanad",
+   "title": "\"Dawlad baa leh\" ilaa \"Aniga ayaa leh\"",
+   "sub": "Dalku waa gurigeenna weyn",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

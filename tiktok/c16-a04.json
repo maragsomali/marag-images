@@ -1,0 +1,182 @@
+{
+ "issue": "Cadadka 16-aad · Jul 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "book",
+   "kicker": "Taariikh · Dr. Cabduraxman Baadiyow",
+   "title": "Sagaalka qodob ee qaabeeyey bulshada Soomaaliyeed",
+   "sub": "Diin, gumaysi, waddaniyad, dowlad iyo isbeddel",
+   "note": "Marxalad kasta waxay keentay fikrado iyo caqabado cusub",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "dots",
+   "kicker": "Xoogagga taariikhda",
+   "title": "Sagaal isbeddel oo waaweyn",
+   "total": 9,
+   "highlight": 9,
+   "big": "9",
+   "big_label": "xoog oo qaabeeyey aqoonsiga, hoggaaminta iyo siyaasadda Soomaalida",
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "cards",
+   "kicker": "1 · Fiditaanka Islaamka",
+   "title": "Culimo, dariiqooyin iyo saldanado",
+   "items": [
+    [
+     "book",
+     "Aqoon, qiyam iyo hab-nololeed cusub"
+    ],
+    [
+     "people",
+     "Dariiqooyinka Qaadiriyadda iyo Axmadiyadda"
+    ],
+    [
+     "building",
+     "Saldanaddii Cadal iyo Ajuuraan"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "icons",
+   "kicker": "2 · Gumaysiga",
+   "title": "Dhulka oo shan loo qaybiyey",
+   "items": [
+    [
+     "flag",
+     "Ingiriiska"
+    ],
+    [
+     "flag",
+     "Faransiiska"
+    ],
+    [
+     "flag",
+     "Talyaaniga"
+    ],
+    [
+     "flag",
+     "Itoobiya"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "timeline",
+   "kicker": "3 – 4 · Waddaniyad iyo dowlad",
+   "title": "Beel ilaa qaran",
+   "items": [
+    [
+     "1943",
+     "Aasaaska SYL"
+    ],
+    [
+     "1960",
+     "Xornimo iyo Jamhuuriyadda"
+    ],
+    [
+     "1991",
+     "Burburka dowladda dhexe"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "steps",
+   "kicker": "5 · Dhaqdhaqaaqyada Islaamiga",
+   "title": "Laga soo bilaabo 1960-meeyadii",
+   "items": [
+    [
+     "book",
+     "Waxbarasho Islaami ah"
+    ],
+    [
+     "check",
+     "Dib-u-habayn akhlaaqeed"
+    ],
+    [
+     "scales",
+     "Caddaalad bulsho"
+    ],
+    [
+     "school",
+     "Hay'ado diimeed iyo waxbarasho"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "compare",
+   "kicker": "6 – 7 · Burburka kadib",
+   "title": "Laba xoog oo bulshada badbaadiyey",
+   "left": {
+    "label": "Qurbo-joogta",
+    "icon": "globe",
+    "color": "blue",
+    "points": [
+     "Xawaalado iyo maalgelin",
+     "Aqoon iyo xirfado cusub",
+     "Dib-u-heshiisiin"
+    ]
+   },
+   "right": {
+    "label": "Bulshada rayidka",
+    "icon": "people",
+    "color": "green",
+    "points": [
+     "Waxbarasho iyo caafimaad",
+     "Gargaar iyo nabadayn",
+     "Difaaca xuquuqda"
+    ]
+   },
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "cards",
+   "kicker": "8 – 9 · Soomaaliya maanta",
+   "title": "4.5, federaal iyo xagjirnimo",
+   "items": [
+    [
+     "ballot",
+     "4.5 (2000): colaad joojiyey, beelaha xoojiyey"
+    ],
+    [
+     "building",
+     "Federaal: khilaaf khayraad iyo awood"
+    ],
+    [
+     "warning",
+     "Al-Shabaab iyo Daacish"
+    ],
+    [
+     "globe",
+     "Faragelin dibadeed iyo musuqmaasuq"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "lightbulb",
+   "kicker": "Gunaanad",
+   "title": "Casharrada taariikhda ayaa furaha ah",
+   "sub": "Aragti qaran iyo hoggaan karti leh",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 1
+}

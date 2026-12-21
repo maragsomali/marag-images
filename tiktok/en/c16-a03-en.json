@@ -1,0 +1,204 @@
+{
+ "issue": "Issue 16 · Jul 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "flag",
+   "kicker": "Politics · Dr. Mahmud A. Mahmud",
+   "title": "Somalia after 66 years: success or failure?",
+   "sub": "The hopes of the independence struggle and today's institutions",
+   "note": "Independence was a starting point, not a finished state",
+   "start": 0,
+   "end": 15
+  },
+  {
+   "type": "timeline",
+   "kicker": "66 years of change",
+   "title": "The journey of the state",
+   "items": [
+    [
+     "1960",
+     "Independence and union of north and south"
+    ],
+    [
+     "1969",
+     "The military coup"
+    ],
+    [
+     "1991",
+     "Collapse of the central state"
+    ],
+    [
+     "2000",
+     "Third Republic founded in Djibouti"
+    ]
+   ],
+   "start": 15,
+   "end": 30
+  },
+  {
+   "type": "cards",
+   "kicker": "Four eras",
+   "title": "How did we get here?",
+   "items": [
+    [
+     "ballot",
+     "10 years: democracy shadowed by clan politics"
+    ],
+    [
+     "gavel",
+     "21 years: military socialist one-man rule"
+    ],
+    [
+     "warning",
+     "10 years: civil war"
+    ],
+    [
+     "building",
+     "25 years: a state in name only"
+    ]
+   ],
+   "start": 30,
+   "end": 45
+  },
+  {
+   "type": "icons",
+   "kicker": "The 1960 union",
+   "title": "Two colonisers, two systems",
+   "items": [
+    [
+     "flag",
+     "North: British"
+    ],
+    [
+     "flag",
+     "South: Italian"
+    ],
+    [
+     "gavel",
+     "Different laws"
+    ],
+    [
+     "building",
+     "Different administration and services"
+    ]
+   ],
+   "start": 45,
+   "end": 60
+  },
+  {
+   "type": "steps",
+   "kicker": "The 1969 revolution",
+   "title": "Strong on top, decaying below",
+   "items": [
+    [
+     "book",
+     "Somali language written"
+    ],
+    [
+     "building",
+     "Factories and infrastructure"
+    ],
+    [
+     "lock",
+     "Power held by a few"
+    ],
+    [
+     "cross",
+     "Loyalty replaced competence"
+    ]
+   ],
+   "start": 60,
+   "end": 75
+  },
+  {
+   "type": "cards",
+   "kicker": "Federalism · 4.5",
+   "title": "Honey mixed with bitterness",
+   "items": [
+    [
+     "document",
+     "Constitution still unfinished"
+    ],
+    [
+     "money",
+     "Disputes over power, aid and resources"
+    ],
+    [
+     "ballot",
+     "No agreed electoral model"
+    ],
+    [
+     "scales",
+     "No Constitutional Court"
+    ]
+   ],
+   "start": 75,
+   "end": 90
+  },
+  {
+   "type": "icons",
+   "kicker": "An empty democracy",
+   "title": "Elections are not enough",
+   "items": [
+    [
+     "scales",
+     "Strong courts"
+    ],
+    [
+     "people",
+     "Strong political parties"
+    ],
+    [
+     "megaphone",
+     "Free media"
+    ],
+    [
+     "document",
+     "Respect for the constitution"
+    ]
+   ],
+   "start": 90,
+   "end": 105
+  },
+  {
+   "type": "compare",
+   "kicker": "Political culture",
+   "title": "Seats or service?",
+   "left": {
+    "label": "Today",
+    "icon": "money",
+    "color": "red",
+    "points": [
+     "A race for office and seats",
+     "Clan and foreign backing",
+     "Institutions used for gain"
+    ]
+   },
+   "right": {
+    "label": "What is needed",
+    "icon": "people",
+    "color": "green",
+    "points": [
+     "Responsibility for national change",
+     "Institutions that serve people",
+     "Competence and skills"
+    ]
+   },
+   "start": 105,
+   "end": 120
+  },
+  {
+   "type": "hero",
+   "icon": "lightbulb",
+   "kicker": "Conclusion",
+   "title": "A national vision: the public good first",
+   "sub": "Leaders, scholars, business, elders, citizens",
+   "note": "Read the full article: maragmagazine.so",
+   "outro": true,
+   "start": 120,
+   "end": 135
+  }
+ ],
+ "music_variant": 0
+}

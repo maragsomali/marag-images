@@ -1,0 +1,190 @@
+{
+ "issue": "Cadadka 16-aad · Jul 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "warning",
+   "kicker": "Bulsho · Dr. Abdinaasir Jaamac",
+   "title": "Qaadku waa maandooriye",
+   "sub": "Cilmiga, mamnuucidda caalamiga iyo shareecada",
+   "note": "Qaybta ugu dambaysa ee taxanaha \"Qaadka iyo Dhibaatooyinkiisa\"",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "timeline",
+   "kicker": "Caddeymaha sayniska",
+   "title": "Sidee loo ogaaday?",
+   "items": [
+    [
+     "1887",
+     "Flückiger iyo Gerock: Cathine"
+    ],
+    [
+     "1965",
+     "WHO: qaybta \"Khat Type\""
+    ],
+    [
+     "1974",
+     "Baaritaan UN: Cathinone"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "compare",
+   "kicker": "Cathinone",
+   "title": "Qaraabada amphetamine",
+   "left": {
+    "label": "Amphetamine",
+    "icon": "warning",
+    "color": "red",
+    "points": [
+     "Kiciya neerfaha",
+     "Yareeya hurdada iyo daalka",
+     "Kordhiya garaaca wadnaha"
+    ]
+   },
+   "right": {
+    "label": "Cathinone (qaad)",
+    "icon": "warning",
+    "color": "blue",
+    "points": [
+     "Kiimiko ahaan aad ugu dhow",
+     "Isla saamaynta neerfaha",
+     "Dhiig-kar iyo hurdo la'aan"
+    ]
+   },
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "icons",
+   "kicker": "Saamaynta caafimaad",
+   "title": "Waxa qaadku keeno",
+   "items": [
+    [
+     "clock",
+     "Hurdo la'aan"
+    ],
+    [
+     "warning",
+     "Walwal iyo niyad-jab"
+    ],
+    [
+     "chart",
+     "Dhiig-kar iyo garaac wadne"
+    ],
+    [
+     "eye",
+     "Dhalanteed mararka qaar"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "cards",
+   "kicker": "Mamnuucidda",
+   "title": "Dalalka mamnuucay",
+   "items": [
+    [
+     "globe",
+     "Masar iyo Sacuudi Carabiya"
+    ],
+    [
+     "flag",
+     "Sweden (1989), Norway, Denmark"
+    ],
+    [
+     "flag",
+     "Canada"
+    ],
+    [
+     "gavel",
+     "Maraykanka: walax la kontoroolo"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "steps",
+   "kicker": "Maraykanka",
+   "title": "La dagaallanka tahriibinta",
+   "items": [
+    [
+     "document",
+     "Hagayaal loo diyaariyey kastamka"
+    ],
+    [
+     "eye",
+     "Qabasho: garoonka Dulles"
+    ],
+    [
+     "building",
+     "New York, Washington DC, Detroit"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "cards",
+   "kicker": "Maqaasidka shareecada",
+   "title": "Daruuriyaadka uu dhaawaco",
+   "big": "6",
+   "big_label": "diinta, nafta, caqliga, nasabka, maalka iyo cirdiga",
+   "items": [
+    [
+     "lightbulb",
+     "Caqliga: Cathinone wuxuu saameeyaa go'aan qaadashada"
+    ],
+    [
+     "money",
+     "Maalka: lacag caleen ku baxda"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "icons",
+   "kicker": "Fatwooyinka",
+   "title": "Golayaasha xaaraanta ku xukumay",
+   "items": [
+    [
+     "document",
+     "Guddiga Fatwada Sacuudiga"
+    ],
+    [
+     "scales",
+     "Golaha Culimada Waaweyn: Go'aanka 138"
+    ],
+    [
+     "people",
+     "Shirweynaha Madiina, 1402 H"
+    ],
+    [
+     "book",
+     "Al-Azhar, 2012"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "check",
+   "kicker": "Gunaanad",
+   "title": "Qaadku ma aha madadaalo bulsho",
+   "sub": "Waa maandooriye leh saamayn caafimaad, dhaqaale iyo bulsho",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 2
+}

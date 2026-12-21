@@ -1,0 +1,204 @@
+{
+ "issue": "Cadadka 16-aad · Jul 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "flag",
+   "kicker": "Siyaasad · Dr. Maxamuud A. Maxamuud",
+   "title": "Soomaaliya 66 sano kadib: guul mise guuldarro?",
+   "sub": "Rajadii gobannimo-doonka iyo hay'adaha maanta",
+   "note": "Xornimadu waxay ahayd bar-bilow, ee ma ahayn dawladnimo buuxda",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "timeline",
+   "kicker": "66 sano oo isbeddel ah",
+   "title": "Socdaalka dawladnimada",
+   "items": [
+    [
+     "1960",
+     "Xornimo iyo midowga labada gobol"
+    ],
+    [
+     "1969",
+     "Inqilaabkii milatariga"
+    ],
+    [
+     "1991",
+     "Burburka dawladda dhexe"
+    ],
+    [
+     "2000",
+     "Jamhuuriyadda Saddexaad, Jabuuti"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "cards",
+   "kicker": "Afar marxaladood",
+   "title": "Sidee loo soo maray?",
+   "items": [
+    [
+     "ballot",
+     "10 sano: dimuqraadiyad ay qabyaalad hadhaysay"
+    ],
+    [
+     "gavel",
+     "21 sano: hantiwadaag milatari iyo keli-talis"
+    ],
+    [
+     "warning",
+     "10 sano: dagaal sokeeye"
+    ],
+    [
+     "building",
+     "25 sano: dawladnimo maqaarsaar ah"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "icons",
+   "kicker": "Midowgii 1960",
+   "title": "Laba gumayste, laba nidaam",
+   "items": [
+    [
+     "flag",
+     "Waqooyi: Ingiriis"
+    ],
+    [
+     "flag",
+     "Koonfur: Talyaani"
+    ],
+    [
+     "gavel",
+     "Qaanuun kala duwan"
+    ],
+    [
+     "building",
+     "Maamul iyo adeeg kala duwan"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "steps",
+   "kicker": "Kacaankii 1969",
+   "title": "Xoog dushiisa, bolol hoostiisa",
+   "items": [
+    [
+     "book",
+     "Qorista af Soomaaliga"
+    ],
+    [
+     "building",
+     "Warshado iyo kaabayaal"
+    ],
+    [
+     "lock",
+     "Awood ku ururtay tiro yar"
+    ],
+    [
+     "cross",
+     "Daacadnimo ayaa beddeshay karti"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "cards",
+   "kicker": "Federaalka · 4.5",
+   "title": "Malab iyo murre isku milan",
+   "items": [
+    [
+     "document",
+     "Dastuurka oo aan la dhammaystirin"
+    ],
+    [
+     "money",
+     "Qaybsiga awoodda, deeqaha iyo khayraadka"
+    ],
+    [
+     "ballot",
+     "Nooca doorashada oo lagu muransan yahay"
+    ],
+    [
+     "scales",
+     "Maxkamad Dastuuri ah oo maqan"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "icons",
+   "kicker": "Dimuqraadiyad maran",
+   "title": "Doorasho keliya ma aha",
+   "items": [
+    [
+     "scales",
+     "Maxkamado awood leh"
+    ],
+    [
+     "people",
+     "Xisbiyo xooggan"
+    ],
+    [
+     "megaphone",
+     "Warbaahin xor ah"
+    ],
+    [
+     "document",
+     "Ixtiraamka dastuurka"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "compare",
+   "kicker": "Dhaqanka siyaasadeed",
+   "title": "Kursi mise adeeg?",
+   "left": {
+    "label": "Maanta",
+    "icon": "money",
+    "color": "red",
+    "points": [
+     "Tartan xafiis iyo kursi",
+     "Beel iyo taageero shisheeye",
+     "Hay'ad laga macaasho"
+    ]
+   },
+   "right": {
+    "label": "Loo baahan yahay",
+    "icon": "people",
+    "color": "green",
+    "points": [
+     "Mas'uuliyad isbeddel qaran",
+     "Hay'ado bulshada u adeega",
+     "Karti, aqoon iyo xirfad"
+    ]
+   },
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "lightbulb",
+   "kicker": "Gunaanad",
+   "title": "Himilo qaran oo danta guud ka hormarisa",
+   "sub": "Siyaasiyiin, culimo, aqoonyahan, ganacsato, odayaal iyo shacab",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 0
+}

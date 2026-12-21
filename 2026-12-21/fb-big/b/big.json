@@ -1,0 +1,192 @@
+{
+ "issue": "Caddadka 19aad · Oct 2026",
+ "short": "Garsoorka · Fartuun Saalax Axmed",
+ "url": "https://maragmagazine.so/garsoorka-iyo-cadaaladda-soomaaliya-kalsooni-darrada-maxkamadaha-iyo-doorka-garsoorka-dhaq",
+ "pages": [
+  {
+   "kicker": "Sharci · Kalsoonida maxkamadaha",
+   "title": "Garsoorka Soomaaliya: maxaa dadka ka fogeeyey maxkamadaha?",
+   "blocks": [
+    {
+     "stats": [
+      [
+       "3",
+       "nidaam garsoor oo dalka ka wada shaqeeya, is barbar socda"
+      ],
+      [
+       "5",
+       "arrimood oo dhaawacay kalsoonida maxkamadaha"
+      ],
+      [
+       "5",
+       "tallaabo oo kalsoonida dib u dhisi kara"
+      ]
+     ]
+    },
+    {
+     "h2": "Saddexda nidaam ee garsoorka Soomaaliya"
+    },
+    {
+     "cards": [
+      [
+       "Maxkamadaha rasmiga ah",
+       "Dawladdu ayaa maamusha; waa inay noqdaan meel qof kasta, hodan iyo faqiirba, si siman xaqiisa uga raadsado."
+      ],
+      [
+       "Garsoorka dhaqanka",
+       "Odayaasha ayaa door weyn ku leh; muddo dheer ayuu qayb ka ahaa xallinta khilaafaadka bulshada."
+      ],
+      [
+       "Hababka Shareecada",
+       "Culimada iyo maxkamadaha ku dhisan Shareecada Islaamka, oo bulshadu ku kalsoon tahay."
+      ],
+      [
+       "Su'aasha maqaalka",
+       "Maxaa dad badan ugu raadsada xal meel ka baxsan maxkamadaha ay dawladdu maamusho?"
+      ]
+     ]
+    },
+    {
+     "h2": "Shanta arrimood ee kalsoonida dhaawacay"
+    },
+    {
+     "chips": [
+      "Dacwado dib u dhaca",
+      "Kharash aan la awoodin",
+      "Musuqmaasuq laga shakiyo",
+      "Faragelin siyaasadeed",
+      "Saamaynta xiriirka qabiilka"
+     ]
+    },
+    {
+     "quote": "Dadku sharciga aqoon la'aantiis keliya ma aha dhibaatadu; maxkamaduhu waa inay muujiyaan hufnaan, dhexdhexaadnimo iyo adeeg la isku hallayn karo.",
+     "who": "Fartuun Saalax Axmed (macne ahaan)"
+    }
+   ],
+   "caption": "⚖️ Soomaaliya waxaa ka wada shaqeeya saddex nidaam garsoor: maxkamadaha rasmiga ah, garsoorka dhaqanka ee odayaasha iyo hababka ku dhisan Shareecada. Haddaba maxaa dad badan uga leexda maxkamadaha dawladda?\n\nSharci-yaqaan Fartuun Saalax Axmed waxay tilmaamaysaa shan arrimood oo dhaawacay kalsoonida: dacwadaha oo dib u dhaca, kharashka, musuqmaasuq laga shakiyo, faragelin siyaasadeed iyo saamaynta qabiilka.\n\nKalsoonidu kuma dhisna sharci iyo dhismayaal keliya; waxay ku xiran tahay sida caddaaladda dhab ahaan loo fuliyo.\n\nMaqaalka oo dhamaystiran ka eeg faallada koowaad 👇\n\n#MajaladdaMarag #Caddadka19aad"
+  },
+  {
+   "kicker": "Doodda · Dhaqan iyo Shareeco",
+   "title": "Maxaa dadka u dhoweeya odayaasha iyo culimada?",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Nidaamka",
+       "Waxa dadka soo jiita",
+       "Xaddidaadda"
+      ],
+      "colors": [
+       "navy",
+       "green",
+       "red"
+      ],
+      "rows": [
+       [
+        "Dhaqanka (odayaasha)",
+        "U dhowaansho, habraac fudud, kharash yar iyo xiriirka bulshada oo la ilaaliyo",
+        "Sinnaanta dhinacyada lama dammaanad qaado, gaar ahaan qofka tabarta yar"
+       ],
+       [
+        "Shareecada (culimada)",
+        "Aqoonta diinta, qiyamka bulshada iyo xal waafaqsan mabaadi'da Islaamka",
+        "Magaca Shareecada keligiis ma xaqiijiyo in habraac kasta caddaalad yahay"
+       ],
+       [
+        "Maxkamadaha rasmiga",
+        "Sharci qoran iyo awood dawladeed",
+        "Dib-u-dhac, kharash, shaki musuqmaasuq iyo faragelin"
+       ]
+      ]
+     }
+    },
+    {
+     "quote": "Heshiis ka dhashay rabitaan xor ah iyo heshiis ka dhashay cadaadis bulsheed isku mid ma aha.",
+     "who": "Fartuun Saalax Axmed (macne ahaan)"
+    },
+    {
+     "vs": {
+      "left": {
+       "label": "Maxkamadaha Shareecada ee sharciyeysan",
+       "color": "blue",
+       "points": [
+        "Qayb ka ah nidaam sharci oo la aqoonsan yahay",
+        "Waa inay dhowraan xuquuqda dhinacyada"
+       ]
+      },
+      "right": {
+       "label": "Dhexdhexaadin iyo hay'ado aan rasmi ahayn",
+       "color": "navy",
+       "points": [
+        "Culimo dhexdhexaadin sameeya",
+        "Hay'ado ka baxsan nidaamka rasmiga ah"
+       ]
+      }
+     }
+    },
+    {
+     "chips": [
+      "Dhexdhexaadnimo",
+      "Xuquuqda labada dhinac",
+      "Xaqa qofka ee cabashada"
+     ]
+    },
+    {
+     "note": "Odayaashu badanaa waxay yaqaannaan duruufaha dhinacyada iyo xiriirka bulshada, taas oo fududayn karta heshiis ay labada dhinac aqbalaan."
+    }
+   ],
+   "caption": "🤝 Dad badan waxay u jeestaan odayaasha iyo culimada sababo la fahmi karo: way u dhow yihiin, habraacoodu waa fudud yahay, kharashkuna inta badan waa yar yahay, iyagoo ilaaliya xiriirka bulshada iyo qiyamka diinta.\n\nLaakiin qoraagu waxay ka digaysaa in nidaamka dhaqanku aanu mar walba dammaanad qaadin sinnaanta, gaar ahaan qofka aan taageero bulsheed lahayn, iyo in magaca Shareecada keligiis aanu caddaalad xaqiijin haddii aan la dhowrin dhexdhexaadnimada iyo xuquuqda dhinacyada.\n\nWaxay sidoo kale ku baaqaysaa in la kala saaro maxkamadaha Shareecada ee sharciyeysan iyo dhexdhexaadinta aan rasmiga ahayn.\n\nMaqaalka oo dhamaystiran ka eeg faallada koowaad 👇\n\n#MajaladdaMarag #Caddadka19aad"
+  },
+  {
+   "kicker": "Xalka · Dib-u-dhiska kalsoonida",
+   "title": "Shan tallaabo oo kalsoonida maxkamadaha dib u soo celin kara",
+   "blocks": [
+    {
+     "cards": [
+      [
+       "Madax-bannaani",
+       "Garsoor madax-bannaan oo go'aamadiisa ku saleeya sharci iyo caddeyn."
+      ],
+      [
+       "Hufnaan",
+       "La dagaallan musuqmaasuqa iyo hannaan hufan oo cabashooyinka lagu baaro."
+      ],
+      [
+       "Degdeg iyo kharash yar",
+       "Dacwadaha la dedejiyo, caqabadaha kharashka iyo habraacyadana la yareeyo."
+      ],
+      [
+       "Xirfad",
+       "Aqoonta iyo xirfadda garsoorayaasha iyo shaqaalaha maxkamadaha oo la xoojiyo."
+      ]
+     ]
+    },
+    {
+     "card": [
+      "Iskaashiga saddexda nidaam",
+      "Maxkamadaha rasmiga ah, odayaasha dhaqanka iyo culimada oo wada shaqeeya, iyadoo la dhowrayo xuquuqda aasaasiga ah ee muwaadinka."
+     ],
+     "n": 5
+    },
+    {
+     "quote": "Kalsoonidu kuma timaaddo baaqyo; waxay ka timaaddaa caddaalad la arki karo, hufnaan iyo xuquuq qof walba loo ilaaliyo.",
+     "who": "Fartuun Saalax Axmed (macne ahaan)"
+    },
+    {
+     "questions": [
+      "Sidee loo dhisi karaa maxkamado uu muwaadin kastaa si siman u heli karo?",
+      "Dhaqanka iyo Shareecadu sidee bay u kaabi karaan maxkamadaha, iska horna u imaan waayaan?"
+     ]
+    },
+    {
+     "author": {
+      "initials": "FA",
+      "name": "Fartuun Saalax Axmed",
+      "bio": "Sharci-yaqaan, qoraa iyo u doode u taagan aqoonta, xuquuqda iyo awood-siinta haweenka."
+     }
+    }
+   ],
+   "caption": "✅ Sidee dib loogu dhisi karaa kalsoonida maxkamadaha? Qoraagu waxay soo jeedinaysaa shan tallaabo: garsoor madax-bannaan oo sharci iyo caddeyn ku dhisan, la dagaallanka musuqmaasuqa, dacwado degdeg ah oo kharash yar, garsoorayaal xirfad leh, iyo iskaashi dhexmara maxkamadaha, odayaasha iyo culimada.\n\nGunaanadkeedu: xalka waara ma aha in nidaamyada la iska hor keeno, ee waa in la fahmo waxa bulshadu ka filayso caddaaladda, lana dhiso maxkamado hufan oo si siman ugu adeega muwaadin kasta.\n\nAdiguna: maxkamadaha ma ku kalsoon tahay?\n\nMaqaalka oo dhamaystiran ka eeg faallada koowaad 👇\n\n#MajaladdaMarag #Caddadka19aad"
+  }
+ ]
+}

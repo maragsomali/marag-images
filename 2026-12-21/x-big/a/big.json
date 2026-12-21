@@ -1,0 +1,200 @@
+{
+ "issue": "Issue 19 · Oct 2026",
+ "short": "Higher education · Mohamed Abdiwahid Mohamed",
+ "url": "https://maragmagazine.so/tayada-mise-tirada-qiimeyn-ku-saabsan-maalgashiga-tacliinta-sare-ee-soomaaliya-iyo-shaqaal",
+ "pages": [
+  {
+   "kicker": "Society · Higher education in Somalia",
+   "title": "Quality or quantity? The rapid growth of Somali universities",
+   "blocks": [
+    {
+     "stats": [
+      [
+       "4,000",
+       "students at the single state university before the civil war"
+      ],
+      [
+       "50,000+",
+       "students in about 50 higher-education institutions (HIPS, 2013)"
+      ],
+      [
+       "126",
+       "private universities on SIDRA's unofficial list"
+      ]
+     ]
+    },
+    {
+     "h2": "How did the number of universities grow?"
+    },
+    {
+     "timeline": [
+      [
+       "1991<",
+       "One state university",
+       "Before the collapse, Somalia had a single university, in Mogadishu."
+      ],
+      [
+       "2012",
+       "34 new institutions",
+       "Of the 44 institutions HIPS surveyed, 34 were founded between 2004 and 2012."
+      ],
+      [
+       "2020",
+       "ODI & SIDRA: 76 universities",
+       "Reported as registered with the ministry, but not confirmed by official documents."
+      ],
+      [
+       "Today",
+       "National Commission (NCHE)",
+       "Registers, monitors and assesses institutions; reliable data is expected early in the new year.",
+       true
+      ]
+     ]
+    },
+    {
+     "chips": [
+      "Somalia has more universities than Kenya, Tanzania or Ethiopia (ODI/SIDRA data)",
+      "No national system consistently defines, registers and monitors universities"
+     ]
+    },
+    {
+     "quote": "This rapid growth raises a key question: has it produced quality education, or only numbers?",
+     "who": "Mohamed Abdiwahid Mohamed (paraphrased)"
+    },
+    {
+     "note": "Growth itself is not the problem; the problem starts when numbers outrun the capacity to ensure quality."
+    }
+   ],
+   "caption": "Before the war Somalia had one state university with about 4,000 students. By 2013: ~50 institutions and 50,000+ students; one list now counts 126 private universities. Growth, or just numbers?\n\nFull article in the first reply 👇\n\n#MaragMagazine"
+  },
+  {
+   "kicker": "Jobs market · Quality of teaching",
+   "title": "Many graduates, few jobs",
+   "blocks": [
+    {
+     "stats": [
+      [
+       "60%+",
+       "of Somalis aged 15–34 not in work, education or training (IEA, 2025)"
+      ],
+      [
+       "34.2%",
+       "youth unemployment, ages 15–24 (World Bank, 2025)"
+      ],
+      [
+       "80%+",
+       "of Somalia's population is under 35 (UNDP, 2024)"
+      ]
+     ]
+    },
+    {
+     "h2": "Quality: what did the HIPS survey of 44 institutions find?"
+    },
+    {
+     "table": {
+      "head": [
+       "Indicator",
+       "Data",
+       "What it means"
+      ],
+      "colors": [
+       "navy",
+       "blue",
+       "red"
+      ],
+      "rows": [
+       [
+        "Lecturers (2,501)",
+        "11% PhD · 50% Master's · 39% Bachelor's",
+        "Academic level not high enough"
+       ],
+       [
+        "Staff capacity",
+        "86% of institutions complained",
+        "Weak teaching and admin staff"
+       ],
+       [
+        "Facilities",
+        "28 libraries · 32 computer labs",
+        "Engineering without science labs"
+       ],
+       [
+        "Research",
+        "15 reported publications · 0 real research",
+        "Little new knowledge created"
+       ]
+      ]
+     }
+    },
+    {
+     "quote": "Employers struggle to find Somali workers with the skills they need, while thousands of graduates are jobless.",
+     "who": "IEA Somalia, 2025 (paraphrased)"
+    },
+    {
+     "note": "Somalia's labour force: about 3.56 million people (2025). The market still relies mostly on the informal sector."
+    }
+   ],
+   "caption": "Over 60% of Somalis aged 15–34 are not in work, education or training. Only 11% of lecturers held a PhD and none of 44 institutions surveyed did real research. More universities have not meant more jobs.\n\nFull article in the first reply 👇\n\n#MaragMagazine"
+  },
+  {
+   "kicker": "Conclusion · Quality before quantity",
+   "title": "Do universities produce degrees or job-ready skills?",
+   "blocks": [
+    {
+     "vs": {
+      "left": {
+       "label": "What the system produces",
+       "color": "red",
+       "points": [
+        "A certificate for finishing a programme",
+        "Many fields: Computer Science, Business, Law, Medicine",
+        "Growth not based on labour-market needs"
+       ]
+      },
+      "right": {
+       "label": "What the market needs",
+       "color": "green",
+       "points": [
+        "Problem solving and data analysis",
+        "Technology, project management, report writing",
+        "Teamwork and adapting to change"
+       ]
+      }
+     }
+    },
+    {
+     "h2": "The social cost of jobless graduates"
+    },
+    {
+     "chips": [
+      "Frustration and loss of faith in education",
+      "Dangerous migration and the search for chances abroad",
+      "Brain drain: skills paid for at home leave the country",
+      "Jobs unrelated to what graduates studied"
+     ]
+    },
+    {
+     "card": [
+      "Where the real problem lies",
+      "Uneven quality and facilities · limited research and knowledge creation · a gap between the skills taught and the skills the market needs."
+     ],
+     "n": "!"
+    },
+    {
+     "questions": [
+      "Does Somalia need more universities, or better ones?",
+      "How many graduates find work related to their field?"
+     ]
+    },
+    {
+     "author": {
+      "initials": "MM",
+      "name": "Mohamed Abdiwahid Mohamed",
+      "bio": "Researcher and analyst in statistics, data and public policy; BSc Statistics and Planning student, SNU."
+     }
+    }
+   ],
+   "caption": "A degree shows you finished a course; employers want people who solve problems, use data and work in teams. Jobless graduates fuel frustration, risky migration and brain drain. The call: quality over quantity.\n\nFull article in the first reply 👇\n\n#MaragMagazine"
+  }
+ ]
+}

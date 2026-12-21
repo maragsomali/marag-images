@@ -21,9 +21,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
-      # Public (publishable) values of the site's database, same as marag-editorial-hub/.env
-      SUPABASE_URL: ${{ vars.SUPABASE_URL }}
-      SUPABASE_PUBLISHABLE_KEY: ${{ vars.SUPABASE_PUBLISHABLE_KEY }}
+      # Public (publishable) values of the site's database, the same ones every visitor's
+      # browser receives (marag-editorial-hub/.env). Not secret.
+      SUPABASE_URL: ${{ vars.SUPABASE_URL || 'https://c--533c7125-2b44-4bad-b530-5adc219d0269-prod.lovable.cloud' }}
+      SUPABASE_PUBLISHABLE_KEY: ${{ vars.SUPABASE_PUBLISHABLE_KEY || 'sb_publishable_s15loq1e4wgmo7GVQshfrg_zzHXCaVZ' }}
       MARAG_EDITOR_EMAIL: ${{ secrets.MARAG_EDITOR_EMAIL }}
       MARAG_EDITOR_PASSWORD: ${{ secrets.MARAG_EDITOR_PASSWORD }}
     steps:

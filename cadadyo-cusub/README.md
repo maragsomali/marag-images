@@ -38,10 +38,16 @@ QORAAGA
 Word-ka: cinwaannada hoose u isticmaal "Heading 2", liisaskana "List Bullet". Qoraal adag (bold) iyo janjeedh (italic) waa la ilaalinayaa.
 
 ## Sida uu u shaqeeyo
-1. Marka folder-ka la soo geliyo (push), GitHub Action "Website" ayaa:
-   - akhriya faylasha oo hubiya in wax maqan yihiin (warbixinta waxaad ka arkaysaa Actions → Summary),
-   - haddii **DIYAAR.txt aanu jirin**: cadadka wuxuu galaa **preview** keliya (link gaar ah oo 14 maalmood shaqeeya),
-   - haddii **DIYAAR.txt jiro**: cadadka si toos ah ayuu ugu baxaa maragmagazine.so.
-2. Qaybaha jira: Siyaasad, Bulsho, Taariikh, Dhaqanka & Deegaanka, Dhaqaale, Sharci, Caalamka, Teknoolojiyad.
+Website-ka maragmagazine.so (Firebase iyo Lovable labaduba) wuxuu xogta ka akhriyaa hal database. Marka folder-ka la soo geliyo (push), GitHub Action **"Daabac cadadka"** ayaa:
+1. akhriya faylasha oo hubiya in wax maqan yihiin (warbixinta: Actions → Daabac cadadka → Summary);
+2. haddii **DIYAAR.txt aanu jirin**: maqaallada waxay galaan **/admin** iyagoo *qabyo* ah (website-ka kama muuqdaan), si loo eego;
+3. haddii **DIYAAR.txt jiro**: cadadka, PDF-ka, jaldiga iyo maqaallada **si toos ah ayay ugu baxaan website-ka**. Tarjumaadda English iyo Carabi si toos ah ayay u timaadaa (dhowr daqiiqo ilaa saacad);
+4. kadib wuxuu folder-ka ku daraa **DAABACAY.txt**, si aan cadadka mar labaad loo daabicin. Wixii sixid ah kadib **/admin** ayaa lagu sameeyaa.
+
+Qorayaasha: magaca qoraaga waxaa lagu raadiyaa liiska qorayaasha; haddii uusan jirin, qoraa cusub ayaa la abuuraa (warbixinta "QORAAGA" ayaa bio u noqota).
+
+Qaybaha jira: Siyaasad, Bulsho, Dhaqaale, Taariikh, Sharci, Dhaqanka & Deegaanka, Teknoolojiyad, Cilmi-baaris, Caalamka.
+
+Hubin gacanta ah: `python3 website/tools/publish_issue_db.py --check cadadyo-cusub/cadadka-21`
 
 Tusaale buuxa: `cadadyo-cusub/_tusaale/` (folder-ka `_tusaale` lama daabaco).

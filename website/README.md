@@ -1,3 +1,9 @@
+> **Note (Dec 2026):** this static copy is no longer the plan. The owner chose to run the
+> real site (repo `maragsomali/marag-editorial-hub`) on Firebase App Hosting; see
+> `FIREBASE-DEPLOYMENT.md` there. Monthly issues are now written into the site's database
+> by `website/tools/publish_issue_db.py` (workflow "Daabac cadadka"). The files below are
+> kept for reference only and are no longer built or deployed.
+
 # maragmagazine.so on Firebase Hosting
 
 Static site generated from `website/content/` by `website/build.py` and deployed to Firebase Hosting by the GitHub Action **Website** (`.github/workflows/website.yml`).

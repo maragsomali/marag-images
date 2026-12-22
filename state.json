@@ -21,9 +21,11 @@
   "https://maragmagazine.so/kaalinta-indheergaradka-soomaaliyeed-dhab-mise-dhalanteed",
   "https://maragmagazine.so/puntland-ma-gooni-isu-taag-mise-dib-u-dhiska-dawladnimadeena",
   "https://maragmagazine.so/tayada-mise-tirada-qiimeyn-ku-saabsan-maalgashiga-tacliinta-sare-ee-soomaaliya-iyo-shaqaal",
-  "https://maragmagazine.so/garsoorka-iyo-cadaaladda-soomaaliya-kalsooni-darrada-maxkamadaha-iyo-doorka-garsoorka-dhaq"
+  "https://maragmagazine.so/garsoorka-iyo-cadaaladda-soomaaliya-kalsooni-darrada-maxkamadaha-iyo-doorka-garsoorka-dhaq",
+  "https://maragmagazine.so/soomaaliya-iyo-dunida-quwadaha-badan-qiimeynta-isbahaysiyada-sii-beddelmaya",
+  "https://maragmagazine.so/taxana-diin-iyo-dawlad-calmaaniyadda-iyo-shareecada-qaybtii-6-aad"
  ],
- "last_posted_date": "2026-12-21",
+ "last_posted_date": "2026-12-22",
  "tiktok": {
   "issue_url": "https://maragmagazine.so/cadadyo/cadadka-16-aad",
   "issues_index": "https://maragmagazine.so/cadadyo",
@@ -71,18 +73,21 @@
    "https://maragmagazine.so/dareenka-lahaanshaha-qaranka-caqabadaha-wacyi-laaanta-iyo-waddooyinka-xalka",
    "https://maragmagazine.so/soomaaliya-66-sano-kadib-guul-mise-guuldarro",
    "https://maragmagazine.so/sagaalka-qodob-oo-qaabeeyey-bulshada-soomaaliyeed",
-   "https://maragmagazine.so/qaadku-waa-maandooriye-caddeymaha-cilmiga-mamnuucidda-caalamiga-ah-iyo-aragtida-shareecada-islaamka"
+   "https://maragmagazine.so/qaadku-waa-maandooriye-caddeymaha-cilmiga-mamnuucidda-caalamiga-ah-iyo-aragtida-shareecada-islaamka",
+   "https://maragmagazine.so/taxanaha-diin-iyo-dawlad-qaybtii-3-aad",
+   "https://maragmagazine.so/jamhuuriyad-qabyo-ah-66-sano-kaddib-xus-iyo-xasuus-is-khilaafsan",
+   "https://maragmagazine.so/horusocodka-siyaasadeed-samagaradnimada-iyo-sijiragaradnimada-aragti-ku-saabsan-geeddi-socodka-ilbaxnimada-bulshada"
   ],
   "next_file_index": 1,
   "rule": "Main track starts at issue 19 and goes DOWN (19, 18, 17 ... 1). PRIORITY: when a new issue is published (usually around the 28th), switch videos to that new issue until all its articles are done (about 4 days at 3/day), then return to the main track where it stopped. Never repeat an article already in articles_done; skip such articles (issue 1 articles 1-4 are already done).",
   "main_issue_number": 16,
   "priority_issue_url": null,
   "direction": "down",
-  "prepared_for": "2026-12-21",
+  "prepared_for": "2026-12-22",
   "prepared_videos": [
-   "tiktok/c16-a03.mp4",
-   "tiktok/c16-a04.mp4",
-   "tiktok/c16-a05.mp4"
+   "tiktok/c16-a06.mp4",
+   "tiktok/c16-a07.mp4",
+   "tiktok/c16-a08.mp4"
   ]
  },
  "latest_issue_number": 20,

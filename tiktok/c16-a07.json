@@ -1,0 +1,196 @@
+{
+ "issue": "Cadadka 16-aad · Jul 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "flag",
+   "kicker": "Siyaasad · Cabdulaahi Faarax Mire",
+   "title": "Jamhuuriyad qabyo ah: 66 sano kaddib",
+   "sub": "Xus iyo xasuus is-khilaafsan",
+   "note": "Riyooyin aan rumoobin oo riyaaqooduna aanay dhammaan",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "cards",
+   "kicker": "1 Luulyo 1960",
+   "title": "Baaqii Aadan Cabdulle Cismaan",
+   "items": [
+    [
+     "flag",
+     "\"Maanta waxaan helnay dal iyo calan\""
+    ],
+    [
+     "ballot",
+     "Dhowra hay'adaha dimuqraadiyadda"
+    ],
+    [
+     "warning",
+     "Ka digniin musuqmaasuq iyo maamul xumo"
+    ],
+    [
+     "globe",
+     "Nabad iyo saaxiibtinimo dunida"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "icons",
+   "kicker": "26 Juun 1960 · Hargeysa",
+   "title": "\"Kaana siib, kanna saar\"",
+   "items": [
+    [
+     "megaphone",
+     "Gabaygii Timacadde"
+    ],
+    [
+     "flag",
+     "Calankii gumaysiga oo la beddelay"
+    ],
+    [
+     "people",
+     "Dareen midnimo iyo Soomaalinimo"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "steps",
+   "kicker": "Riyooyin aan rumoobin",
+   "title": "Dimuqraadiyad ilaa burbur",
+   "items": [
+    [
+     "ballot",
+     "1960: dimuqraadiyad"
+    ],
+    [
+     "lock",
+     "1969: afgembi iyo keli-talis"
+    ],
+    [
+     "warning",
+     "1991: burbur iyo dagaal sokeeye"
+    ],
+    [
+     "people",
+     "Malaayiin qof oo barakacay"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "cards",
+   "kicker": "Soomaali weyn",
+   "title": "Midnimadii aan dhammaystirmin",
+   "items": [
+    [
+     "flag",
+     "Jabuuti: dawlad madax-bannaan"
+    ],
+    [
+     "globe",
+     "Ogaadeen iyo NFD: Itoobiya iyo Kenya"
+    ],
+    [
+     "warning",
+     "Somaliland 1991: go'itaan ku dhawaaqay"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "compare",
+   "kicker": "Xasuus is-khilaafsan",
+   "title": "1 Luulyo: farxad mise xanuun?",
+   "left": {
+    "label": "Xafladaha",
+    "icon": "flag",
+    "color": "green",
+    "points": [
+     "Calan-taag saq-dhexe",
+     "Dhoollatus iyo heeso wadani",
+     "Khudbado midnimo"
+    ]
+   },
+   "right": {
+    "label": "Xasuusta qaar",
+    "icon": "warning",
+    "color": "red",
+    "points": [
+     "Jiilka 1991: dagaal iyo tahriib",
+     "Waqooyiga: 26 Juun oo keliya",
+     "Barakacayaal iyo qaxooti"
+    ]
+   },
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "icons",
+   "kicker": "Reyner · 1960",
+   "title": "Dhibaatooyinkii laga digay",
+   "items": [
+    [
+     "building",
+     "Hay'ado jilicsan"
+    ],
+    [
+     "money",
+     "Saboolnimo iyo kaabayaal liita"
+    ],
+    [
+     "people",
+     "Siyaasad qabiil ku dhisan"
+    ],
+    [
+     "globe",
+     "Cadaadis dibadeed"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "timeline",
+   "kicker": "Heshiis bulsho oo maqan",
+   "title": "Dastuurro aan dhammaystirmin",
+   "items": [
+    [
+     "1961",
+     "Dastuur afti loo qaaday"
+    ],
+    [
+     "2000",
+     "Carta: axdi ku meel gaar"
+    ],
+    [
+     "2004",
+     "Embagati: TFG"
+    ],
+    [
+     "2012",
+     "Dastuur ku meel gaar, weli qabyo"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "people",
+   "kicker": "Gunaanad",
+   "title": "Heshiis ceelalyo oo cusub",
+   "sub": "\"Markii ceelalyo heshiiso ayey xoolo biyo cabaan\"",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 1
+}

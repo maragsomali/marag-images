@@ -1,0 +1,211 @@
+{
+ "issue": "Caddadka 19aad · Oct 2026",
+ "short": "Siyaasadda dibadda · Cabdiraxmaan Muxumed Cabdi",
+ "url": "https://maragmagazine.so/soomaaliya-iyo-dunida-quwadaha-badan-qiimeynta-isbahaysiyada-sii-beddelmaya",
+ "pages": [
+  {
+   "kicker": "Siyaasad · Geeska Afrika",
+   "title": "Soomaaliya iyo dunida quwadaha badan: fursad mise khatar?",
+   "blocks": [
+    {
+     "stats": [
+      [
+       "10",
+       "dal iyo isbahaysi oo maqaalku xusay inay dan ku leeyihiin Soomaaliya"
+      ],
+      [
+       "2",
+       "badood oo Soomaaliya ku teedsan: Gacanka Cadmeed iyo Badweynta Hindiya"
+      ],
+      [
+       "2026",
+       "sannad ay xiriirrada dibadda ee Soomaaliya si degdeg ah isu beddelayaan"
+      ]
+     ]
+    },
+    {
+     "h2": "Sidee buu nidaamka caalamku isu beddelay?"
+    },
+    {
+     "timeline": [
+      [
+       "Hore",
+       "Nidaam hal xarun leh",
+       "Dagaalkii Qaboobaa kadib, Maraykanka ayaa hoggaaminayay."
+      ],
+      [
+       "Kadib",
+       "Xarumo awood oo badan",
+       "Kororka Shiinaha, soo noqoshada Ruushka iyo quwadaha dhexe: Turkiga, Imaaraadka, Sacuudiga iyo Hindiya."
+      ],
+      [
+       "2026",
+       "Sannad go'aan leh",
+       "Aqoonsiga Somaliland, heshiisyada dekedaha iyo amniga, maalgelinta caalamka iyo howlgalka militari ee Turkiga.",
+       true
+      ]
+     ]
+    },
+    {
+     "h2": "Quwadaha waaweyn iyo doorkooda"
+    },
+    {
+     "cards": [
+      [
+       "Maraykanka",
+       "Door weyn oo amni: dagaalka Al-Shabaab iyo ISIS. Maalgelin qaar ayaa yaraatay, iskaashiga amnigase wuu socdaa."
+      ],
+      [
+       "Shiinaha",
+       "Si cad ayuu u taageeraa midnimada Soomaaliya; dan ayuu ku leeyahay amniga Badda Cas iyo Bab-el-Mandeb."
+      ],
+      [
+       "Ruushka",
+       "Xiriir diblomaasiyadeed ayuu kordhinayaa, inkastoo saameyntiisa tooska ahi weli xaddidan tahay."
+      ],
+      [
+       "Midowga Yurub",
+       "Muddo dheer ayuu ahaa taageere muhiim ah oo amniga iyo maalgelinta howlgallada Afrika."
+      ]
+     ]
+    }
+   ],
+   "caption": "🌍 Dagaalkii Qaboobaa kadib, Maraykanka ayaa muddo dheer hoggaaminayay nidaamka caalamka. Maanta kororka Shiinaha, soo noqoshada Ruushka iyo quwadaha dhexe sida Turkiga, Imaaraadka, Sacuudiga iyo Hindiya ayaa dunida ka dhigay mid xarumo badan oo awood ah ku tartamaan, Geeska Afrikana si gaar ah ayuu u dareemayaa.\n\nCabdiraxmaan Muxumed Cabdi wuxuu tilmaamayaa in 2026 ay muhiimad gaar ah leedahay: aqoonsiga Somaliland, heshiisyada dekedaha iyo amniga, iyo kordhinta howlgalka militari ee Turkiga. Maraykanku wuxuu weli iskaashi amni la leeyahay Soomaaliya, Shiinuhu wuxuu taageeraa midnimada dalka, Ruushkuna diblomaasiyad ayuu kordhinayaa.\n\nSu'aasha maqaalku: isbahaysiyadan cusub sidee bay u saameynayaan madaxbannaanida iyo amniga Soomaaliya?\n\nMaqaalka oo dhamaystiran ka eeg faallada koowaad 👇\n\n#MajaladdaMarag #Caddadka19aad"
+  },
+  {
+   "kicker": "Quwadaha gobolka · Booska Soomaaliya",
+   "title": "Yaa maxay ka doonayaa Soomaaliya?",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Dalka",
+       "Danta iyo doorka",
+       "Fursad / khatar"
+      ],
+      "colors": [
+       "navy",
+       "blue",
+       "red"
+      ],
+      "rows": [
+       [
+        "Turkiga",
+        "Gargaar, kadib tababar ciidan, dekedo, maalgashi, difaac iyo shidaal",
+        "Tababar iyo maalgashi; ku-tiirsanaan haddii si xun loo maamulo"
+       ],
+       [
+        "Imaaraadka",
+        "Dano dhaqaale: dekedda Berbera iyo marinnada ganacsiga",
+        "Saameyn ku salaysan dekedaha"
+       ],
+       [
+        "Itoobiya",
+        "Waxay raadinaysaa marin badeed",
+        "Arrinta badda oo muhiimad dheeraad ah yeelatay"
+       ],
+       [
+        "Pakistan",
+        "Iskaashi difaac: tababar iyo taageero farsamo oo badeed",
+        "Xoojinta awoodda badda"
+       ]
+      ]
+     }
+    },
+    {
+     "chips": [
+      "Sacuudiga: wuxuu taageeraa midnimada Soomaaliya",
+      "Masar: waxay xoojisay xiriirka ay la leedahay Muqdisho"
+     ]
+    },
+    {
+     "h2": "Juqraafiga: awood gorgortan mise goob tartan?"
+    },
+    {
+     "vs": {
+      "left": {
+       "label": "Fursadda",
+       "color": "green",
+       "points": [
+        "Xeeb dheer oo u dhow Bab-el-Mandeb",
+        "Muhiimad ganacsi iyo amni badeed",
+        "Awood gorgortan oo dalka u adeegta"
+       ]
+      },
+      "right": {
+       "label": "Khatarta",
+       "color": "red",
+       "points": [
+        "Weerarada ka dhaca Badda Cas",
+        "Burcad-badeednimo",
+        "Goob ay quwadaha dibaddu ku tartamaan"
+       ]
+      }
+     }
+    },
+    {
+     "quote": "Tartanka quwaduhu wuxuu keenaa saaxiibbo iyo maalgelin, balse wuxuu khatar ku yahay in dalka loo adeegsado.",
+     "who": "Cabdiraxmaan Muxumed Cabdi (macne ahaan)"
+    }
+   ],
+   "caption": "⚓ Turkigu wuxuu Soomaaliya ka bilaabay gargaar bani'aadantinimo, kadibna wuxuu u gudbay tababar ciidan, dekedo, maalgashi, iskaashi difaac, dhismaha ciidamada badda iyo raadinta shidaalka. Imaaraadku wuxuu dan weyn ku leeyahay dekedda Berbera, Itoobiya waxay raadinaysaa marin badeed, Pakistan-na iskaashi difaac ayay la leedahay Soomaaliya.\n\nSacuudiga wuxuu taageeraa midnimada Soomaaliya, Masarna waxay xoojisay xiriirka Muqdisho.\n\nSababta ugu weyn ee danahan: xeebta dheer iyo u dhowaanshaha Bab-el-Mandeb. Booskani wuxuu noqon karaa awood gorgortan, balse wuxuu dalka ka dhigi karaa goob ay quwaduhu ku tartamaan.\n\nMaqaalka oo dhamaystiran ka eeg faallada koowaad 👇\n\n#MajaladdaMarag #Caddadka19aad"
+  },
+  {
+   "kicker": "Amni, dhaqaale · Gunaanad",
+   "title": "Sidee Soomaaliya u ilaalin kartaa madaxbannaanideeda?",
+   "blocks": [
+    {
+     "card": [
+      "AUSSOM: mustaqbal aan hubanti lahayn",
+      "Howlgalkan wuxuu yimid ATMIS kadib; qorshuhu waa in ciidamada la yareeyo iyadoo Soomaaliya qaadanayso amniga. Dhibaatooyinka maalgelinta ayaa keenay khatar ah ku-tiirsanaan laba-geesood ah."
+     ],
+     "n": "!"
+    },
+    {
+     "chips": [
+      "Khilaafka Somaliland: siyaasad iyo juqraafi",
+      "Khilaafaadka federaalka iyo dowlad-goboleedyada",
+      "Maalgelin ku xiran shuruud siyaasadeed"
+     ]
+    },
+    {
+     "h2": "Talooyinka qoraaga"
+    },
+    {
+     "cards": [
+      [
+       "Istaraatiijiyad qaran",
+       "Mudnaan siisa midnimada dhuleed, amniga badda, kobaca dhaqaalaha iyo madaxbannaanida."
+      ],
+      [
+       "Heshiisyo hufan",
+       "Si cad u qeexa muddada, qaybinta dakhliga iyo waajibaadka dhinacyada."
+      ],
+      [
+       "Dib-u-eegis baarlamaan",
+       "Heshiisyada khayraadka, dekedaha iyo saldhigyada oo hubin sharci madax-bannaan mara."
+      ],
+      [
+       "Awood qaran",
+       "Xoojinta Ciidanka Xoogga Dalka, ciidamada badda iyo awoodda diblomaasiyadeed."
+      ]
+     ]
+    },
+    {
+     "questions": [
+      "Soomaaliya ma ku tiirsanaan kartaa hal quwad?",
+      "Yaa hubiya heshiisyada dekedaha iyo saldhigyada?"
+     ]
+    },
+    {
+     "author": {
+      "initials": "CM",
+      "name": "Cabdiraxmaan Muxumed Cabdi",
+      "bio": "Aqoonyahan ku takhasusay Dhaqaalaha (Accounting), faalleeye iyo qoraa falanqeeya siyaasadda Soomaaliya."
+     }
+    }
+   ],
+   "caption": "🛡️ Mustaqbalka AUSSOM, oo yimid ATMIS kadib, ayaa ah isbeddelka ugu weyn ee amniga. Haddii taageerada caalamku yaraato iyadoo ciidamada Soomaaliya aan si ku filan loo xoojin, dalku wuxuu mar kale ku tiirsanaan karaa taageero laba-geesood ah.\n\nQoraagu wuxuu ku baaqayaa siyaasad dibadeed dheellitiran oo aan hal quwad ku tiirsanayn; istaraatiijiyad qaran oo mudnaanta siisa midnimada dhuleed iyo amniga badda; heshiisyo hufan oo qeexa muddada iyo qaybinta dakhliga; iyo dib-u-eegis baarlamaan oo lagu sameeyo heshiisyada dekedaha, khayraadka iyo saldhigyada.\n\nFuruhu: awood lagu ilaaliyo danta qaranka iyo madaxbannaanida.\n\nMaqaalka oo dhamaystiran ka eeg faallada koowaad 👇\n\n#MajaladdaMarag #Caddadka19aad"
+  }
+ ]
+}

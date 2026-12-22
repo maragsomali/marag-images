@@ -1,0 +1,206 @@
+{
+ "issue": "Cadadka 16-aad · Jul 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "lightbulb",
+   "kicker": "Falsafad · Mansuur Mukhtaar Nurre",
+   "title": "Samagaradnimo iyo Sijiragaradnimo",
+   "sub": "Aragti ku saabsan horusocodka siyaasadeed",
+   "note": "Isbeddel kastaa wanaag ma dhalo",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "icons",
+   "kicker": "Bulshaysiga aadanaha",
+   "title": "Sidee ilbaxnimadu u dhalataa?",
+   "items": [
+    [
+     "person",
+     "Qofku waa noole bulsheed"
+    ],
+    [
+     "people",
+     "Wada noolaansho: bulsho"
+    ],
+    [
+     "building",
+     "Qaran, dawlad, magaalo"
+    ],
+    [
+     "document",
+     "Xeerar iyo hay'ado"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "steps",
+   "kicker": "Ilbaxnimadu waa geeddi-socod",
+   "title": "Nidaamku guul iyo boog buu dhalaa",
+   "items": [
+    [
+     "building",
+     "Nidaam gaar ah"
+    ],
+    [
+     "check",
+     "Guulo iyo faa'iidooyin"
+    ],
+    [
+     "warning",
+     "Tabashooyin qarsoon"
+    ],
+    [
+     "clock",
+     "Dayac iyo is-biirsasho"
+    ],
+    [
+     "cross",
+     "Boogo bulsheed"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "cards",
+   "kicker": "Horusocod",
+   "title": "Nidaam cusub oo aan la tijaabin",
+   "items": [
+    [
+     "warning",
+     "Dhibaatadu waxay ku jirtaa nidaamka"
+    ],
+    [
+     "lightbulb",
+     "Xalka mustaqbalka ayaa laga raadiyaa"
+    ],
+    [
+     "scales",
+     "Ma aha wanaag iyo xumaan toona"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "compare",
+   "kicker": "Doodda",
+   "title": "Horusocod iyo Dibusocod",
+   "left": {
+    "label": "Horusocod",
+    "icon": "lightbulb",
+    "color": "blue",
+    "points": [
+     "Nidaamka jira waa dhibaatada",
+     "U guur nidaam cusub",
+     "Mar walba wanaag ma aha"
+    ]
+   },
+   "right": {
+    "label": "Dibusocod",
+    "icon": "clock",
+    "color": "red",
+    "points": [
+     "Isbeddelku waa khatar",
+     "Meel aan la garanayn",
+     "Mar walba xumaan ma aha"
+    ]
+   },
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "cards",
+   "kicker": "Samagaradnimo",
+   "title": "Garashada isha boogaha",
+   "items": [
+    [
+     "eye",
+     "Samo: garashada isha boogaha iyo dawadooda"
+    ],
+    [
+     "warning",
+     "Isha: gumowga garaadka iyo aqoon baadiyowday"
+    ],
+    [
+     "cross",
+     "Qiimaha qofka oo lagu xiro hoosaynta qof kale"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "icons",
+   "kicker": "Samagaradka",
+   "title": "Xuquuq aan lagu dhisin duudsiga cid kale",
+   "items": [
+    [
+     "check",
+     "Nolol"
+    ],
+    [
+     "lock",
+     "Amni"
+    ],
+    [
+     "flag",
+     "Xorriyad"
+    ],
+    [
+     "scales",
+     "Caddaalad"
+    ],
+    [
+     "people",
+     "Karaamo"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "compare",
+   "kicker": "Labada fikradood",
+   "title": "Samagarad iyo Sijiragarad",
+   "left": {
+    "label": "Samagarad",
+    "icon": "lightbulb",
+    "color": "green",
+    "points": [
+     "Garta isha boogaha",
+     "Isbeddel daweeya bulshada",
+     "Nooc horusocod ah"
+    ]
+   },
+   "right": {
+    "label": "Sijiragarad",
+    "icon": "lock",
+    "color": "red",
+    "points": [
+     "Ilaaliya waxa jira",
+     "Diida isbeddelka daweynta",
+     "Ku dheggan nidaam aan xal lahayn"
+    ]
+   },
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "scales",
+   "kicker": "Gunaanad",
+   "title": "Qiimee tayada isbeddelka",
+   "sub": "Ee ha isku qabqabsan isbeddelka laftiisa",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 2
+}

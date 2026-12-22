@@ -1,0 +1,206 @@
+{
+ "issue": "Issue 16 · Jul 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "lightbulb",
+   "kicker": "Philosophy · Mansuur Mukhtaar Nurre",
+   "title": "Samagaradnimo and Sijiragaradnimo",
+   "sub": "A view of political progressivism",
+   "note": "Not every change brings good",
+   "start": 0,
+   "end": 15
+  },
+  {
+   "type": "icons",
+   "kicker": "Humans in society",
+   "title": "How is civilisation born?",
+   "items": [
+    [
+     "person",
+     "Humans are social beings"
+    ],
+    [
+     "people",
+     "Living together: society"
+    ],
+    [
+     "building",
+     "Nation, state, city"
+    ],
+    [
+     "document",
+     "Rules and institutions"
+    ]
+   ],
+   "start": 15,
+   "end": 30
+  },
+  {
+   "type": "steps",
+   "kicker": "Civilisation is a process",
+   "title": "Every system brings gains and wounds",
+   "items": [
+    [
+     "building",
+     "A particular system"
+    ],
+    [
+     "check",
+     "Successes and benefits"
+    ],
+    [
+     "warning",
+     "Hidden grievances"
+    ],
+    [
+     "clock",
+     "Neglect and build-up"
+    ],
+    [
+     "cross",
+     "Social wounds"
+    ]
+   ],
+   "start": 30,
+   "end": 45
+  },
+  {
+   "type": "cards",
+   "kicker": "Progressivism",
+   "title": "A new, untried system",
+   "items": [
+    [
+     "warning",
+     "The problem lies in the system itself"
+    ],
+    [
+     "lightbulb",
+     "Solutions are sought in the future"
+    ],
+    [
+     "scales",
+     "Neither good nor bad in itself"
+    ]
+   ],
+   "start": 45,
+   "end": 60
+  },
+  {
+   "type": "compare",
+   "kicker": "The debate",
+   "title": "Progress and regress",
+   "left": {
+    "label": "Progressive",
+    "icon": "lightbulb",
+    "color": "blue",
+    "points": [
+     "The system is the problem",
+     "Move to a new system",
+     "Not always good"
+    ]
+   },
+   "right": {
+    "label": "Regressive",
+    "icon": "clock",
+    "color": "red",
+    "points": [
+     "Change is a risk",
+     "Heading into the unknown",
+     "Not always bad"
+    ]
+   },
+   "start": 60,
+   "end": 75
+  },
+  {
+   "type": "cards",
+   "kicker": "Samagaradnimo",
+   "title": "Knowing the source of the wounds",
+   "items": [
+    [
+     "eye",
+     "Good means: finding the wounds' source and cure"
+    ],
+    [
+     "warning",
+     "The source: stunted reasoning, lost knowledge"
+    ],
+    [
+     "cross",
+     "Worth tied to putting others down"
+    ]
+   ],
+   "start": 75,
+   "end": 90
+  },
+  {
+   "type": "icons",
+   "kicker": "The 'samagarad'",
+   "title": "Rights not built on denying others",
+   "items": [
+    [
+     "check",
+     "Life"
+    ],
+    [
+     "lock",
+     "Security"
+    ],
+    [
+     "flag",
+     "Freedom"
+    ],
+    [
+     "scales",
+     "Justice"
+    ],
+    [
+     "people",
+     "Dignity"
+    ]
+   ],
+   "start": 90,
+   "end": 105
+  },
+  {
+   "type": "compare",
+   "kicker": "The two ideas",
+   "title": "Samagarad vs Sijiragarad",
+   "left": {
+    "label": "Samagarad",
+    "icon": "lightbulb",
+    "color": "green",
+    "points": [
+     "Sees the wounds' source",
+     "Change that heals society",
+     "A kind of progress"
+    ]
+   },
+   "right": {
+    "label": "Sijiragarad",
+    "icon": "lock",
+    "color": "red",
+    "points": [
+     "Guards what exists",
+     "Rejects healing change",
+     "Clings to a failing system"
+    ]
+   },
+   "start": 105,
+   "end": 120
+  },
+  {
+   "type": "hero",
+   "icon": "scales",
+   "kicker": "Conclusion",
+   "title": "Judge the quality of change",
+   "sub": "Not just whether there is change",
+   "note": "Read the full article: maragmagazine.so",
+   "outro": true,
+   "start": 120,
+   "end": 135
+  }
+ ],
+ "music_variant": 2
+}

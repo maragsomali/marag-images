@@ -1,0 +1,192 @@
+{
+ "issue": "Cadadka 16-aad · Jul 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "book",
+   "kicker": "Diin · Dr Mohamed Ali",
+   "title": "Kala soocidda diinta iyo siyaasadda: xaggee bay salka ku haysaa?",
+   "sub": "Diin iyo Dawlad, qaybta 3aad",
+   "note": "Marka hore: macnaha erayada Diin iyo Siyaasad",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "compare",
+   "kicker": "Laba aragti",
+   "title": "Diintu meeqa bay gaartaa?",
+   "left": {
+    "label": "Calmaaniyadda",
+    "icon": "lock",
+    "color": "red",
+    "points": [
+     "Qofka iyo Alle oo keliya",
+     "Ka fogayn maaraynta nolosha",
+     "Salka: dhaqan reer Galbeed"
+    ]
+   },
+   "right": {
+    "label": "Qoraaga",
+    "icon": "book",
+    "color": "green",
+    "points": [
+     "Nidaam nololeed dhammaystiran",
+     "Fikir, anshax iyo dhaqan",
+     "Xiriirrada bulshada"
+    ]
+   },
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "cards",
+   "kicker": "Diin · luqad ahaan",
+   "title": "Saddex macne oo luqadeed",
+   "items": [
+    [
+     "gavel",
+     "Xukun, maamul, garsoor iyo isla xisaabtan"
+    ],
+    [
+     "check",
+     "U hoggaansamid, adeecid iyo cibaado"
+    ],
+    [
+     "lightbulb",
+     "Manhaj iyo hab-nololeed"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "icons",
+   "kicker": "Ad-Dayyaan",
+   "title": "Xaakimka iyo Garsooraha",
+   "items": [
+    [
+     "scales",
+     "Xukun caddaalad ah"
+    ],
+    [
+     "eye",
+     "Isla xisaabtan"
+    ],
+    [
+     "check",
+     "Abaalmarin"
+    ],
+    [
+     "warning",
+     "Ciqaab"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "steps",
+   "kicker": "Quraanka",
+   "title": "Macnayaasha kalmadda Diin",
+   "items": [
+    [
+     "check",
+     "Abaal-marin"
+    ],
+    [
+     "person",
+     "Daacadnimo"
+    ],
+    [
+     "book",
+     "Caqiidada rususha"
+    ],
+    [
+     "flag",
+     "Caqiido qolo leedahay"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "cards",
+   "kicker": "Siyaasad",
+   "title": "Maamulidda danaha bulshada",
+   "items": [
+    [
+     "people",
+     "Asal ahaan: daryeelka masaalixda bulshada"
+    ],
+    [
+     "book",
+     "Le Robert: fanka lagu hago bulshooyinka"
+    ],
+    [
+     "document",
+     "Qaamuuska sharciga: mabaadi' iyo habraacyo"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "icons",
+   "kicker": "Mulki iyo Xukun",
+   "title": "Quraanka iyo hoggaanka",
+   "items": [
+    [
+     "person",
+     "Taaluut: boqor"
+    ],
+    [
+     "gavel",
+     "Daawuud: mulki iyo xikmad"
+    ],
+    [
+     "people",
+     "Boqoradda Saba"
+    ],
+    [
+     "warning",
+     "Fircoon: dulmi"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "steps",
+   "kicker": "Cumar ibnul Khaddaab",
+   "title": "Waxa hoggaamintu u baahan tahay",
+   "items": [
+    [
+     "lightbulb",
+     "Khibrad iyo aqoon bulsho"
+    ],
+    [
+     "book",
+     "Faham ku dhisan Siirada"
+    ],
+    [
+     "person",
+     "Waayo-aragnimo iyo bisayl siyaasadeed"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "lightbulb",
+   "kicker": "Gunaanad",
+   "title": "Diintu waa nidaam nololeed buuxa",
+   "sub": "Qaybta xigta: kala soocidda",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 0
+}

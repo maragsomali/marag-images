@@ -1,0 +1,214 @@
+{
+ "issue": "Issue 19 · Oct 2026",
+ "short": "Foreign policy · Abdirahman Muhumed Abdi",
+ "url": "https://maragmagazine.so/soomaaliya-iyo-dunida-quwadaha-badan-qiimeynta-isbahaysiyada-sii-beddelmaya",
+ "pages": [
+  {
+   "kicker": "Politics · The Horn of Africa",
+   "title": "Somalia in a multipolar world: opportunity or risk?",
+   "blocks": [
+    {
+     "stats": [
+      [
+       "10",
+       "countries and blocs the article names as having interests in Somalia"
+      ],
+      [
+       "2",
+       "waters on Somalia's coast: the Gulf of Aden and the Indian Ocean"
+      ],
+      [
+       "2026",
+       "a year of fast-changing foreign relations for Somalia"
+      ]
+     ]
+    },
+    {
+     "h2": "How has the world order changed?"
+    },
+    {
+     "timeline": [
+      [
+       "Before",
+       "A single centre of power",
+       "After the Cold War, the order was long seen as US-led."
+      ],
+      [
+       "Then",
+       "Many centres of power",
+       "China's rise, Russia's return and middle powers: Turkey, the UAE, Saudi Arabia and India."
+      ],
+      [
+       "2026",
+       "A decisive year",
+       "Somaliland recognition, port and security deals, shifting global funding and Turkey's growing military role.",
+       true
+      ]
+     ]
+    },
+    {
+     "h2": "The major powers and their roles"
+    },
+    {
+     "cards": [
+      [
+       "United States",
+       "A key security role against al-Shabaab and ISIS-Somalia. Some funding has fallen, but security cooperation continues."
+      ],
+      [
+       "China",
+       "Openly backs Somalia's unity; has strategic interests in Red Sea and Bab el-Mandeb security."
+      ],
+      [
+       "Russia",
+       "Expanding diplomatic ties, though its direct influence in Somalia is still limited."
+      ],
+      [
+       "European Union",
+       "A long-standing supporter of security and of funding for African missions."
+      ]
+     ]
+    }
+   ],
+   "caption": "The US-led order is giving way to many centres of power: China, Russia, Turkey, the UAE, Saudi Arabia, India. For Somalia, on the Gulf of Aden and Indian Ocean, 2026 brings new partners and new risks.\n\nFull article in the first reply 👇\n\n#MaragMagazine"
+  },
+  {
+   "kicker": "Regional powers · Somalia's location",
+   "title": "Who wants what from Somalia?",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Country",
+       "Interest and role",
+       "Opportunity / risk"
+      ],
+      "colors": [
+       "navy",
+       "blue",
+       "red"
+      ],
+      "rows": [
+       [
+        "Turkey",
+        "Aid, then army training, ports, investment, defence, a navy and oil exploration",
+        "Training and investment; dependence if deals are badly managed"
+       ],
+       [
+        "UAE",
+        "Major economic interests: Berbera port and regional trade routes",
+        "Influence built on ports"
+       ],
+       [
+        "Ethiopia",
+        "Seeking access to the sea",
+        "Somalia's sea became even more important"
+       ],
+       [
+        "Pakistan",
+        "Defence cooperation: training and naval technical support",
+        "Stronger naval capacity"
+       ]
+      ]
+     }
+    },
+    {
+     "chips": [
+      "Saudi Arabia: supports Somalia's unity",
+      "Egypt: has strengthened ties with Mogadishu"
+     ]
+    },
+    {
+     "h2": "Geography: bargaining power or battleground?"
+    },
+    {
+     "vs": {
+      "left": {
+       "label": "The opportunity",
+       "color": "green",
+       "points": [
+        "A long coast near Bab el-Mandeb",
+        "Key to trade and maritime security",
+        "Bargaining power for Somalia"
+       ]
+      },
+      "right": {
+       "label": "The risk",
+       "color": "red",
+       "points": [
+        "Attacks in the Red Sea",
+        "The threat of piracy",
+        "An arena for foreign rivalry"
+       ]
+      }
+     }
+    },
+    {
+     "note": "Somalia's location is the main reason so many different powers are interested in the country."
+    },
+    {
+     "quote": "Great-power rivalry gives Somalia more partners and funding to choose from, but also risks the country being used in that rivalry.",
+     "who": "Abdirahman Muhumed Abdi (paraphrased)"
+    }
+   ],
+   "caption": "Turkey went from aid to army training, ports, a navy and oil. The UAE eyes Berbera, Ethiopia wants sea access, Pakistan offers naval help. Somalia's coast near Bab el-Mandeb is leverage, and a battleground.\n\nFull article in the first reply 👇\n\n#MaragMagazine"
+  },
+  {
+   "kicker": "Security, economy · Conclusion",
+   "title": "How can Somalia protect its sovereignty?",
+   "blocks": [
+    {
+     "card": [
+      "AUSSOM: an uncertain future",
+      "The mission followed ATMIS; the plan is to draw down troops as Somalia takes over security. Funding problems raise the risk of renewed reliance on bilateral support."
+     ],
+     "n": "!"
+    },
+    {
+     "chips": [
+      "The Somaliland dispute: political and geographic",
+      "Disputes between the federal government and some member states",
+      "Foreign funding tied to political conditions"
+     ]
+    },
+    {
+     "h2": "The author's recommendations"
+    },
+    {
+     "cards": [
+      [
+       "A national strategy",
+       "Prioritising territorial unity, maritime security, economic growth and sovereignty."
+      ],
+      [
+       "Transparent deals",
+       "Clearly defining duration, revenue sharing and each side's obligations."
+      ],
+      [
+       "Parliamentary review",
+       "Independent legal scrutiny of deals on resources, ports and bases."
+      ],
+      [
+       "National capacity",
+       "Strengthening the Somali National Army, the navy and diplomacy."
+      ]
+     ]
+    },
+    {
+     "questions": [
+      "Can Somalia rely on a single power?",
+      "Who should scrutinise port and base deals?"
+     ]
+    },
+    {
+     "author": {
+      "initials": "AM",
+      "name": "Abdirahman Muhumed Abdi",
+      "bio": "Economics (accounting) specialist, commentator and writer analysing Somali politics."
+     }
+    }
+   ],
+   "caption": "With AUSSOM's funding uncertain, Somalia risks new dependence. The author's advice: a balanced foreign policy, a clear national strategy, transparent deals and parliamentary review of port and base agreements.\n\nFull article in the first reply 👇\n\n#MaragMagazine"
+  }
+ ]
+}

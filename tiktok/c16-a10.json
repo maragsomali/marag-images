@@ -1,0 +1,192 @@
+{
+ "issue": "Cadadka 16-aad · Jul 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "globe",
+   "kicker": "Bulsho · Cabdiweli Axmed Muumin",
+   "title": "Yaa Soomaalida uga horreeyey Reer Galbeedka?",
+   "sub": "Dal qalaad iyo da'yarta Soomaaliyeed, qaybta 2aad",
+   "note": "Muslimiintii ka horreeyey iyo sababaha socdaalkooda",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "icons",
+   "kicker": "Ka horreeyey",
+   "title": "Muslimiintii hore u yimid",
+   "items": [
+    [
+     "globe",
+     "Hindiya"
+    ],
+    [
+     "globe",
+     "Pakistan"
+    ],
+    [
+     "globe",
+     "Bangladesh"
+    ],
+    [
+     "flag",
+     "Nigeria"
+    ],
+    [
+     "people",
+     "Waqooyiga Afrika"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "cards",
+   "kicker": "Gumaysiga",
+   "title": "Xarig dhaqan iyo af",
+   "items": [
+    [
+     "flag",
+     "Dalweynihii Hindiya: gumaysiga Ingiriiska"
+    ],
+    [
+     "book",
+     "Waqooyiga Afrika: afka Faransiiska"
+    ],
+    [
+     "building",
+     "Xiriir dhaqan-dhaqaale gumaystihii kadib"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "steps",
+   "kicker": "Sababaha imaanshaha",
+   "title": "Afar waddo oo ay ku yimaadeen",
+   "items": [
+    [
+     "ballot",
+     "Siyaasad: magangalyo iyo hawlgal"
+    ],
+    [
+     "school",
+     "Waxbarasho: arday dawlado soo direen"
+    ],
+    [
+     "people",
+     "Qaraabo: qoysas sharci ku yimid"
+    ],
+    [
+     "globe",
+     "Badmaax iyo askar dagaallada adduunka"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "cards",
+   "kicker": "Waxa ay haysteen",
+   "title": "Ilbaxnimo fadhiid ah oo dabadheer",
+   "items": [
+    [
+     "building",
+     "Ummado deggan, magaalo iyo kumannaan sano"
+    ],
+    [
+     "people",
+     "Wada-shaqayn, isku-tiirsanaan iyo isku-tashi"
+    ],
+    [
+     "check",
+     "Ma lumin hidde, diin iyo af"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "cards",
+   "kicker": "Soomaalida",
+   "title": "Goormay soo galeen?",
+   "items": [
+    [
+     "clock",
+     "1900-aadkii: badmaaxyo dekedaha Ingiriiska"
+    ],
+    [
+     "people",
+     "Ka hor 1991: qaxooti tiro yar oo waqooyi galbeed"
+    ],
+    [
+     "globe",
+     "1991 kadib: qax ballaaran"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "icons",
+   "kicker": "Saddex farqi",
+   "title": "Maxay dadyowgaas uga duwanaayeen?",
+   "items": [
+    [
+     "building",
+     "Ilbaxnimo dabadheer"
+    ],
+    [
+     "school",
+     "Xulkii dadkooda iyo reer magaal"
+    ],
+    [
+     "book",
+     "Afka gumaystaha oo ay yaqaaneen"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "compare",
+   "kicker": "Barbardhig",
+   "title": "Iyaga iyo Soomaalida",
+   "left": {
+    "label": "Kuwii hore",
+    "icon": "building",
+    "color": "blue",
+    "points": [
+     "Magaalo jiil jiil",
+     "Af-aqooneed reer Galbeed",
+     "Shaqo iyo waxbarasho fudud"
+    ]
+   },
+   "right": {
+    "label": "Soomaalida",
+    "icon": "people",
+    "color": "red",
+    "points": [
+     "Dhaqan reer-miyi iyo reer-guuraa",
+     "Ugu badnaan 10% magaalo ku dhashay",
+     "Qax 1991 kadib"
+    ]
+   },
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "lightbulb",
+   "kicker": "Qaybta xigta",
+   "title": "Sababta la-qabsiga qurbaha u adkaaday",
+   "sub": "Waxaa lagu furfuri doonaa qaybta dambe",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 1
+}

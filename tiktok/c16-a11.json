@@ -1,0 +1,212 @@
+{
+ "issue": "Cadadka 16-aad · Jul 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "building",
+   "kicker": "Siyaasad · Caasha Geele Diiriye",
+   "title": "Dowlad-dhiska Soomaaliya: guulo, caqabado, talooyin",
+   "sub": "Dib-u-eegis 1960 ilaa maanta",
+   "note": "Dhexeeyn, burbur iyo awood-daadejin",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "timeline",
+   "kicker": "Taariikh",
+   "title": "Laba dowladood oo waaweyn",
+   "items": [
+    [
+     "1960",
+     "Xorriyad iyo dowlad rayid ah"
+    ],
+    [
+     "1969",
+     "Dowladdii milateriga"
+    ],
+    [
+     "1991",
+     "Burbur iyo dagaal sokeeye"
+    ],
+    [
+     "2012",
+     "Dastuurka ku-meelgaarka ah"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "compare",
+   "kicker": "Xukunkii milateriga",
+   "title": "Bilow iyo dhammaad",
+   "left": {
+    "label": "Bilowgii",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Warshado iyo beero",
+     "Waxbarasho bilaash ah",
+     "Akhris-qoraal miyiga"
+    ]
+   },
+   "right": {
+    "label": "Dhammaadkii",
+    "icon": "warning",
+    "color": "red",
+    "points": [
+     "Awood gacmo gaar ah",
+     "Musuqmaasuq iyo maskax-guur",
+     "Jabhado iyo kala shaki"
+    ]
+   },
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "icons",
+   "kicker": "Dagaalka kadib",
+   "title": "Bulshadu waxay buuxisay kaalintii dowladda",
+   "items": [
+    [
+     "school",
+     "Waxbarasho iyo caafimaad"
+    ],
+    [
+     "gavel",
+     "Maxkamado deegaan"
+    ],
+    [
+     "people",
+     "Hoggaanka dhaqanka"
+    ],
+    [
+     "building",
+     "Maamullo yaryar"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "cards",
+   "kicker": "Dhaxalka",
+   "title": "Caqabadaha weli jira",
+   "items": [
+    [
+     "scales",
+     "Caddaaladdii oo daciiftay"
+    ],
+    [
+     "warning",
+     "Dawooyin, cunto dhacday iyo hub sharci-darro ah"
+    ],
+    [
+     "globe",
+     "Ku tiirsanaan kaalmo iyo ciidamo shisheeye"
+    ],
+    [
+     "money",
+     "Khayraad aan si hufan looga faa'iidaysan"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "steps",
+   "kicker": "Guulaha",
+   "title": "Waxa la gaaray",
+   "items": [
+    [
+     "building",
+     "Dowladda federaalka iyo shan dowlad-goboleed"
+    ],
+    [
+     "document",
+     "Dastuurka ku-meelgaarka 2012"
+    ],
+    [
+     "check",
+     "Ka bixidda xilligii ku-meelgaarka"
+    ],
+    [
+     "people",
+     "Hoggaamiyeyaal is xigxigay"
+    ],
+    [
+     "chart",
+     "Mashaariic horumarineed"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "cards",
+   "kicker": "Gaabisyada",
+   "title": "Meelaha laga gaabiyey",
+   "items": [
+    [
+     "people",
+     "Dib-u-heshiisiin dhab ah lama gelin"
+    ],
+    [
+     "document",
+     "Dastuurrada lama isla oggolaan"
+    ],
+    [
+     "ballot",
+     "Xulashada qabiilka lagama guurin"
+    ],
+    [
+     "flag",
+     "Ciidan federaal oo loo siman yahay ma jiro"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "steps",
+   "kicker": "Talooyin",
+   "title": "Waddada hore",
+   "items": [
+    [
+     "people",
+     "Dib-u-heshiisiin tuulo-tuulo"
+    ],
+    [
+     "document",
+     "Shuruuc lagu heshiiyey"
+    ],
+    [
+     "flag",
+     "Ciidan federaal oo siman"
+    ],
+    [
+     "gavel",
+     "Maxkamadeynta gabood-falka"
+    ],
+    [
+     "eye",
+     "Bulshada rayidka oo xisaabtanta"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "scales",
+   "kicker": "Gunaanad",
+   "title": "Dawadu waa heshiis iyo isa saamax",
+   "sub": "Casharrada dagaalladii sokeeye",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 2
+}

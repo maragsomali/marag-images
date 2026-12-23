@@ -1,0 +1,186 @@
+{
+ "issue": "Cadadka 16-aad · Jul 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "chalkboard",
+   "kicker": "Waxbarasho · Bashiir Suulay",
+   "title": "Macallinka: halbowlaha waxbarashada Puntland",
+   "sub": "Dhan mise Dhimman? Qaybta 2aad",
+   "note": "Siyaasadda Waxbarashada Puntland (2024)",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "cards",
+   "kicker": "OECD · 2005",
+   "title": "Tayada nidaamku ma dhaafto tayada macallinka",
+   "items": [
+    [
+     "book",
+     "Manhaj casri ah"
+    ],
+    [
+     "building",
+     "Dugsiyo qurux badan"
+    ],
+    [
+     "document",
+     "Buugaag tayo sare leh"
+    ],
+    [
+     "warning",
+     "Macallin la'aantii: qoraal dukumenti ku jira"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "icons",
+   "kicker": "Cilmi-baaris",
+   "title": "Qodobka ugu saamaynta badan guusha ardayga",
+   "items": [
+    [
+     "person",
+     "John Hattie"
+    ],
+    [
+     "person",
+     "Linda Darling-Hammond"
+    ],
+    [
+     "globe",
+     "UNESCO"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "dots",
+   "kicker": "Finland",
+   "title": "Yaa macallin noqda?",
+   "total": 50,
+   "highlight": 5,
+   "big": "<10%",
+   "big_label": "codsadayaasha ayay jaamacadaha qaarkood aqbalaan kulliyadaha waxbarashada",
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "steps",
+   "kicker": "Finland",
+   "title": "Waddada macallinka dugsiga hoose",
+   "items": [
+    [
+     "check",
+     "Tartan adag oo lagu galo"
+    ],
+    [
+     "school",
+     "Mastar kulliyadda waxbarashada"
+    ],
+    [
+     "lightbulb",
+     "Cilmi-nafsiga carruurta iyo manhaj"
+    ],
+    [
+     "chalkboard",
+     "Tababar dheer oo dugsiyada"
+    ],
+    [
+     "eye",
+     "Qiimayn ka hor fasalka"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "cards",
+   "kicker": "Waraysi maamule",
+   "title": "Xaqiiqada dugsiyada Puntland",
+   "items": [
+    [
+     "person",
+     "Dhallinyaro dhowaan dugsiga sare ka baxay"
+    ],
+    [
+     "school",
+     "Qaar aan weli jaamacad dhigan"
+    ],
+    [
+     "document",
+     "Halbeeg rasmi ah oo shaqaalaysiin ma jiro"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "icons",
+   "kicker": "Caqabadaha",
+   "title": "Maxaa macallimiinta tayada leh ka tagsiiya?",
+   "items": [
+    [
+     "money",
+     "Mushahar aad u hooseeya"
+    ],
+    [
+     "cross",
+     "Halbeeg qaran la'aan"
+    ],
+    [
+     "clock",
+     "Xirfadda kama sii nagaadaan"
+    ],
+    [
+     "building",
+     "Shaqooyin kale oo mushahar fiican"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "compare",
+   "kicker": "Barbardhig",
+   "title": "Finland iyo Puntland",
+   "left": {
+    "label": "Finland",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Mastar waxbarasho",
+     "Xulasho adag",
+     "Tababar iyo qiimayn"
+    ]
+   },
+   "right": {
+    "label": "Puntland",
+    "icon": "warning",
+    "color": "red",
+    "points": [
+     "Qalinjabiyeyaal dugsi sare",
+     "Hab-raac afka ah oo keliya",
+     "Mushahar hooseeya"
+    ]
+   },
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "school",
+   "kicker": "Gunaanad",
+   "title": "Macallimiin si fiican loo xulay",
+   "sub": "Dib-u-habayn xulashada iyo tababarka",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 0
+}

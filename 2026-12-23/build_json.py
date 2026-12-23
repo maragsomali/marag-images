@@ -118,7 +118,7 @@ xa = {"issue": "Issue 19 · Oct 2026", "short": "Society · Muxyadiin Xuseen Cii
      ["1", "Cirfiid gets Miciya Weyne", "A force he and his clan can defend themselves with."],
      ["2", "The other side gets Qaylo Weyne", "An equal force that it, too, sees as defence."],
      ["3", "Fear grows, security never comes", "Security built on a neighbour's fear cannot bring lasting peace.", True]]}],
-  "caption": "Heshiis-doon, by Warsame Axmed Camalle, is a novel about conflict, fear and lasting peace. Its message: peace is shared, difference need not mean war, and arming against your neighbour only multiplies fear." + EN_END},
+  "caption": "Heshiis-doon, by Warsame Axmed Camalle, is a literary work about conflict, fear and lasting peace. Its message: peace is shared, difference need not mean war, and arming against your neighbour only multiplies fear." + EN_END},
  {"kicker": "The argument · Memory and unity",
   "title": "Can peace be shared when it is divided?",
   "blocks": [

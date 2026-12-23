@@ -1,6 +1,6 @@
 {
- "issue": "Caddadka 19aad",
- "issue_url": "https://maragmagazine.so/cadadyo/cadadka-19-cadadka-19aad",
+ "issue": "Caddadka 18 aad",
+ "issue_url": "https://maragmagazine.so/cadadyo/cadadka-18-caddadka-18-aad",
  "articles_done": [
   "https://maragmagazine.so/quwadda-soo-koraysa-tan-talada-haysa-qaybta-2aad",
   "https://maragmagazine.so/kalsoonida-bangiyada-soomaaliya-xatooyada-gudaha-iyo-daldaloollooyinka-maamulka-maaliyadee",
@@ -23,9 +23,11 @@
   "https://maragmagazine.so/tayada-mise-tirada-qiimeyn-ku-saabsan-maalgashiga-tacliinta-sare-ee-soomaaliya-iyo-shaqaal",
   "https://maragmagazine.so/garsoorka-iyo-cadaaladda-soomaaliya-kalsooni-darrada-maxkamadaha-iyo-doorka-garsoorka-dhaq",
   "https://maragmagazine.so/soomaaliya-iyo-dunida-quwadaha-badan-qiimeynta-isbahaysiyada-sii-beddelmaya",
-  "https://maragmagazine.so/taxana-diin-iyo-dawlad-calmaaniyadda-iyo-shareecada-qaybtii-6-aad"
+  "https://maragmagazine.so/taxana-diin-iyo-dawlad-calmaaniyadda-iyo-shareecada-qaybtii-6-aad",
+  "https://maragmagazine.so/buugga-heshiis-doon-raadinta-nabadda-iyo-awoodda-midnimada-bulshada",
+  "https://maragmagazine.so/dr-cumar-cismaan-raabi-1988-kii-iyo-digniintii-damaca-itoobiya-ee-badda"
  ],
- "last_posted_date": "2026-12-22",
+ "last_posted_date": "2026-12-23",
  "tiktok": {
   "issue_url": "https://maragmagazine.so/cadadyo/cadadka-16-aad",
   "issues_index": "https://maragmagazine.so/cadadyo",
@@ -76,28 +78,32 @@
    "https://maragmagazine.so/qaadku-waa-maandooriye-caddeymaha-cilmiga-mamnuucidda-caalamiga-ah-iyo-aragtida-shareecada-islaamka",
    "https://maragmagazine.so/taxanaha-diin-iyo-dawlad-qaybtii-3-aad",
    "https://maragmagazine.so/jamhuuriyad-qabyo-ah-66-sano-kaddib-xus-iyo-xasuus-is-khilaafsan",
-   "https://maragmagazine.so/horusocodka-siyaasadeed-samagaradnimada-iyo-sijiragaradnimada-aragti-ku-saabsan-geeddi-socodka-ilbaxnimada-bulshada"
+   "https://maragmagazine.so/horusocodka-siyaasadeed-samagaradnimada-iyo-sijiragaradnimada-aragti-ku-saabsan-geeddi-socodka-ilbaxnimada-bulshada",
+   "https://maragmagazine.so/dhan-mise-dhimman-siyaasadda-waxbarashada-puntland-qaybta-2-aad",
+   "https://maragmagazine.so/dal-qalaad-iyo-dayarta-soomaaliyeed-dugulka-soomaali-baad-mooddaa-misna-waa-duul-kaleqaybtii-2-aad",
+   "https://maragmagazine.so/dib-u-eegis-dowlad-dhiska-soomaaliya-guulo-caqabado-iyo-talooyin"
   ],
   "next_file_index": 1,
   "rule": "Main track starts at issue 19 and goes DOWN (19, 18, 17 ... 1). PRIORITY: when a new issue is published (usually around the 28th), switch videos to that new issue until all its articles are done (about 4 days at 3/day), then return to the main track where it stopped. Never repeat an article already in articles_done; skip such articles (issue 1 articles 1-4 are already done).",
   "main_issue_number": 16,
   "priority_issue_url": null,
   "direction": "down",
-  "prepared_for": "2026-12-22",
+  "prepared_for": "2026-12-23",
   "prepared_videos": [
-   "tiktok/c16-a06.mp4",
-   "tiktok/c16-a07.mp4",
-   "tiktok/c16-a08.mp4"
+   "tiktok/c16-a09.mp4",
+   "tiktok/c16-a10.mp4",
+   "tiktok/c16-a11.mp4"
   ]
  },
  "latest_issue_number": 20,
  "issues_index": "https://maragmagazine.so/cadadyo",
  "infographics": {
   "rule": "Start at issue 20. When the current issue is finished: if a newer issue (> latest_issue_number) exists, take it; otherwise go DOWN to the next lower issue not yet finished (19, 18, ...).",
-  "current_issue_number": 19,
-  "issue_url": "https://maragmagazine.so/cadadyo/cadadka-19-cadadka-19aad",
+  "current_issue_number": 18,
+  "issue_url": "https://maragmagazine.so/cadadyo/cadadka-18-caddadka-18-aad",
   "issues_finished": [
-   20
+   20,
+   19
   ]
  }
 }

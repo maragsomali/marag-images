@@ -1,0 +1,198 @@
+{
+ "issue": "Cadadka 16-aad · Jul 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "flag",
+   "kicker": "Siyaasad · Zakaria Rabiica",
+   "title": "28 sano kadib: Ballantii Garoowe",
+   "sub": "Xisaabta taariikhda Puntland",
+   "note": "Axdiga aasaaska: 15 May 1998",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "cards",
+   "kicker": "1998",
+   "title": "Himiladii aasaaska",
+   "items": [
+    [
+     "building",
+     "Maamul daboola amniga iyo maamulka"
+    ],
+    [
+     "flag",
+     "Tusaale dowladnimo oo Soomaaliya oo dhan ah"
+    ],
+    [
+     "scales",
+     "Federaal: nabad, caddaalad, awood-qaybsi"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "steps",
+   "kicker": "Guulaha",
+   "title": "Waxa la gaaray 28 sano",
+   "items": [
+    [
+     "check",
+     "Xasillooni siyaasadeed iyo amni"
+    ],
+    [
+     "building",
+     "Hay'ado dowladeed"
+    ],
+    [
+     "document",
+     "Nidaam maamul oo sii shaqeeyey"
+    ],
+    [
+     "flag",
+     "Door dib-u-dhiska Soomaaliya"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "compare",
+   "kicker": "Caqabadda ugu weyn",
+   "title": "Hay'ado mise shaqsiyaad?",
+   "left": {
+    "label": "Hay'ado xooggan",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Sharci iyo nidaam",
+     "Madax-bannaani",
+     "Way waaraan"
+    ]
+   },
+   "right": {
+    "label": "Shaqsiyaad",
+    "icon": "warning",
+    "color": "red",
+    "points": [
+     "Awood urursan",
+     "Oggolaansho siyaasadeed",
+     "Daciifa marka la is beddelo"
+    ]
+   },
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "icons",
+   "kicker": "Isla xisaabtan",
+   "title": "Hay'adaha u baahan xoojin",
+   "items": [
+    [
+     "gavel",
+     "Garsoorka"
+    ],
+    [
+     "scales",
+     "Xeer Ilaalinta Guud"
+    ],
+    [
+     "eye",
+     "Hanti-dhawrka Guud"
+    ],
+    [
+     "money",
+     "Xisaabiyaha Guud"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "cards",
+   "kicker": "Musuqmaasuqa",
+   "title": "Halkee buu ka dhashaa?",
+   "items": [
+    [
+     "money",
+     "Ma aha lacag lunta oo keliya"
+    ],
+    [
+     "building",
+     "Hay'ado daciif ah"
+    ],
+    [
+     "eye",
+     "Kormeer aan si buuxda u shaqaynayn"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "cards",
+   "kicker": "Ballanta Axdiga",
+   "title": "Baahinta maamulka iyo federaalka",
+   "items": [
+    [
+     "ballot",
+     "Is-maamulka gobollada iyo degmooyinka"
+    ],
+    [
+     "clock",
+     "Magacaabistu waxay ahayd ku-meelgaar"
+    ],
+    [
+     "people",
+     "Ka qaybgal iyo kalsooni bulsho"
+    ],
+    [
+     "globe",
+     "Aragti federaal oo cad"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "compare",
+   "kicker": "Jiilasha",
+   "title": "Hawshii hore iyo tan maanta",
+   "left": {
+    "label": "Jiilkii 1998",
+    "icon": "flag",
+    "color": "blue",
+    "points": [
+     "Maamul la abuuray",
+     "Xasillooni la helay",
+     "Duruuf aad u adag"
+    ]
+   },
+   "right": {
+    "label": "Jiilka maanta",
+    "icon": "building",
+    "color": "green",
+    "points": [
+     "Hay'ado xooggan",
+     "Maaliyad hufan",
+     "Siyaasad bisil"
+    ]
+   },
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "flag",
+   "kicker": "Gunaanad",
+   "title": "Puntland: xaggee u socotaa?",
+   "sub": "Xisaabta dhabta ah ee Ballantii Garoowe",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 1
+}

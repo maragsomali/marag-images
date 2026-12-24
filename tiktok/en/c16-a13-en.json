@@ -1,0 +1,198 @@
+{
+ "issue": "Issue 16 · Jul 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "flag",
+   "kicker": "Politics · Zakaria Rabiica",
+   "title": "28 years on: the Garowe promise",
+   "sub": "Puntland's account with history",
+   "note": "Founding charter: 15 May 1998",
+   "start": 0,
+   "end": 15
+  },
+  {
+   "type": "cards",
+   "kicker": "1998",
+   "title": "The founding vision",
+   "items": [
+    [
+     "building",
+     "Security and administration for the region"
+    ],
+    [
+     "flag",
+     "A model of statehood for all Somalia"
+    ],
+    [
+     "scales",
+     "Federal: peace, justice, power-sharing"
+    ]
+   ],
+   "start": 15,
+   "end": 30
+  },
+  {
+   "type": "steps",
+   "kicker": "The gains",
+   "title": "What 28 years achieved",
+   "items": [
+    [
+     "check",
+     "Political and security stability"
+    ],
+    [
+     "building",
+     "Government institutions"
+    ],
+    [
+     "document",
+     "A lasting system of administration"
+    ],
+    [
+     "flag",
+     "A role in rebuilding Somalia"
+    ]
+   ],
+   "start": 30,
+   "end": 45
+  },
+  {
+   "type": "compare",
+   "kicker": "The biggest challenge",
+   "title": "Institutions or individuals?",
+   "left": {
+    "label": "Strong institutions",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Law and order",
+     "Independence",
+     "They endure"
+    ]
+   },
+   "right": {
+    "label": "Individuals",
+    "icon": "warning",
+    "color": "red",
+    "points": [
+     "Concentrated power",
+     "Political permission",
+     "Weak when leaders change"
+    ]
+   },
+   "start": 45,
+   "end": 60
+  },
+  {
+   "type": "icons",
+   "kicker": "Accountability",
+   "title": "Institutions to strengthen",
+   "items": [
+    [
+     "gavel",
+     "The judiciary"
+    ],
+    [
+     "scales",
+     "Attorney General"
+    ],
+    [
+     "eye",
+     "Auditor General"
+    ],
+    [
+     "money",
+     "Accountant General"
+    ]
+   ],
+   "start": 60,
+   "end": 75
+  },
+  {
+   "type": "cards",
+   "kicker": "Corruption",
+   "title": "Where does it come from?",
+   "items": [
+    [
+     "money",
+     "Not just stolen money"
+    ],
+    [
+     "building",
+     "Weak institutions"
+    ],
+    [
+     "eye",
+     "Oversight that doesn't fully work"
+    ]
+   ],
+   "start": 75,
+   "end": 90
+  },
+  {
+   "type": "cards",
+   "kicker": "The charter's promise",
+   "title": "Devolution and federalism",
+   "items": [
+    [
+     "ballot",
+     "Self-rule for regions and districts"
+    ],
+    [
+     "clock",
+     "Appointments were meant to be temporary"
+    ],
+    [
+     "people",
+     "Public participation and trust"
+    ],
+    [
+     "globe",
+     "A clear federal vision"
+    ]
+   ],
+   "start": 90,
+   "end": 105
+  },
+  {
+   "type": "compare",
+   "kicker": "Generations",
+   "title": "The first task and today's",
+   "left": {
+    "label": "The 1998 generation",
+    "icon": "flag",
+    "color": "blue",
+    "points": [
+     "Built an administration",
+     "Achieved stability",
+     "In very hard times"
+    ]
+   },
+   "right": {
+    "label": "Today's generation",
+    "icon": "building",
+    "color": "green",
+    "points": [
+     "Strong institutions",
+     "Transparent finances",
+     "Mature politics"
+    ]
+   },
+   "start": 105,
+   "end": 120
+  },
+  {
+   "type": "hero",
+   "icon": "flag",
+   "kicker": "Conclusion",
+   "title": "Puntland: where is it heading?",
+   "sub": "The real account of the Garowe promise",
+   "note": "Read the full article: maragmagazine.so",
+   "outro": true,
+   "start": 120,
+   "end": 135
+  }
+ ],
+ "music_variant": 1
+}

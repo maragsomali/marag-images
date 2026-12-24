@@ -1,0 +1,186 @@
+{
+ "issue": "Cadadka 15-aad · Jun 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "ballot",
+   "kicker": "Siyaasad · Maxamed Cirro",
+   "title": "Siriqda siyaasadda Soomaaliya",
+   "sub": "Maxaa doorashooyinka dib u dhiga?",
+   "note": "Muddo-xileed iyo murannada doorashada",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "timeline",
+   "kicker": "Taariikh",
+   "title": "Doorashooyin had iyo jeer dib u dhaca",
+   "items": [
+    [
+     "2004",
+     "Dowladda federaalka oo la dhisay"
+    ],
+    [
+     "2021",
+     "Doorashadii 2021–2022"
+    ],
+    [
+     "2026",
+     "Muddo-xileedka oo dhammaaday 15 May"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "dots",
+   "kicker": "Dastuurka: doorasho 4tii sano",
+   "title": "Shan madaxweyne tan 2004",
+   "total": 5,
+   "highlight": 5,
+   "big": "0/5",
+   "big_label": "ayaa doorasho ku qabtay waqtigii dastuurka",
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "icons",
+   "kicker": "Cawaaqibka",
+   "title": "Waxa ka dhasha dib-u-dhaca",
+   "items": [
+    [
+     "warning",
+     "Firaaq dastuuri"
+    ],
+    [
+     "scales",
+     "Muran siyaasadeed"
+    ],
+    [
+     "cross",
+     "Isku dhacyo hubaysan"
+    ],
+    [
+     "people",
+     "Utuno qabiil"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "cards",
+   "kicker": "Guddiga doorashada",
+   "title": "Maxaa lagu dhaliilay?",
+   "items": [
+    [
+     "building",
+     "Dowladda ayaa magacowday xubnaha"
+    ],
+    [
+     "cross",
+     "Mucaaradka badankiis waa qaadacay"
+    ],
+    [
+     "ballot",
+     "Banaadir iyo Koonfur Galbeed: eedeymo"
+    ],
+    [
+     "eye",
+     "Natiijada oo la sii sheegi jiray"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "compare",
+   "kicker": "Is-haysiga",
+   "title": "Dowladda iyo mucaaradka",
+   "left": {
+    "label": "Dowladda",
+    "icon": "building",
+    "color": "blue",
+    "points": [
+     "Xasan Shiikh Maxamuud",
+     "Guddi ay magacowday",
+     "Doorashooyin ay qabatay"
+    ]
+   },
+   "right": {
+    "label": "Golaha Mustaqbalka",
+    "icon": "people",
+    "color": "red",
+    "points": [
+     "Siyaasiyiin iyo maamullo",
+     "Guddiga waa qaadaceen",
+     "Mucaaradka ugu weyn"
+    ]
+   },
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "steps",
+   "kicker": "Dhexdhexaadin",
+   "title": "Dadaalka Turkiga",
+   "items": [
+    [
+     "globe",
+     "Turkiga oo hormuud ah"
+    ],
+    [
+     "document",
+     "Xog-ururin saldhigga khilaafka"
+    ],
+    [
+     "people",
+     "Wada-tashiyo Istanbul"
+    ],
+    [
+     "check",
+     "Guddi farsamo oo wadajir ah"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "cards",
+   "kicker": "Xalka qoraaga",
+   "title": "Laba waddo oo doorasho",
+   "items": [
+    [
+     "people",
+     "Guddiyo bulshada ka yimid"
+    ],
+    [
+     "lightbulb",
+     "Lagu xulo karti iyo hufnaan"
+    ],
+    [
+     "ballot",
+     "Qabaa'ilka ha soo xulaan xubnahooda"
+    ],
+    [
+     "flag",
+     "Isimo, culimo, ganacsato oo hoggaamiya"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "scales",
+   "kicker": "Gunaanad",
+   "title": "Hannaan doorasho oo loo dhan yahay",
+   "sub": "Furaha kalsoonida dowlad-dhiska",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 2
+}

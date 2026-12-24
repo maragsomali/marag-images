@@ -1,0 +1,208 @@
+{
+ "issue": "Cadadka 16-aad · Jul 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "globe",
+   "kicker": "Dhaqan · Maxamuud Hoorri",
+   "title": "Baqdaadey Salaamaad",
+   "sub": "Hoyga dhaqanka, fanka iyo ilbaxnimada",
+   "note": "Safar iyo maanso ku saabsan Ciraaq",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "cards",
+   "kicker": "Safarka",
+   "title": "Sababta loo tegay Baqdaad",
+   "items": [
+    [
+     "people",
+     "Wafdi ka socday Soomaaliya"
+    ],
+    [
+     "megaphone",
+     "Madal masraxa waddada ee Carabta"
+    ],
+    [
+     "document",
+     "Maansada oo curatay 29.12.2023"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "icons",
+   "kicker": "Baqdaad",
+   "title": "Astaanta aqoonta iyo garashada",
+   "items": [
+    [
+     "book",
+     "Cilmiga"
+    ],
+    [
+     "lightbulb",
+     "Falsafadda"
+    ],
+    [
+     "chalkboard",
+     "Suugaanta"
+    ],
+    [
+     "eye",
+     "Fanka"
+    ],
+    [
+     "scales",
+     "Fiqiga"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "compare",
+   "kicker": "Ciraaq",
+   "title": "Mugdi kadib, dib-u-kabasho",
+   "left": {
+    "label": "Marxaladdii mugdiga",
+    "icon": "warning",
+    "color": "red",
+    "points": [
+     "Colaado iyo xagjirnimo",
+     "Qax iyo burbur bulsho",
+     "Gaajo iyo macaluul"
+    ]
+   },
+   "right": {
+    "label": "Maanta",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Dib-u-kabasho dhaqaale",
+     "Siyaasad la saxay",
+     "Waxbarasho tayo leh"
+    ]
+   },
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "steps",
+   "kicker": "Booqashada",
+   "title": "Goobaha uu qoraagu tegay",
+   "items": [
+    [
+     "globe",
+     "Webiga Dijla"
+    ],
+    [
+     "building",
+     "Madxafka Ciraaq"
+    ],
+    [
+     "people",
+     "Hoyga Fanaaniinta"
+    ],
+    [
+     "book",
+     "Shaarica Al-Mutanabbi"
+    ],
+    [
+     "school",
+     "Jaamacadda Baqdaad"
+    ],
+    [
+     "building",
+     "Jaamica Sh. Cabdulqaadir Jeylaani"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "cards",
+   "kicker": "Afka iyo haybta",
+   "title": "Afku waa hayb",
+   "items": [
+    [
+     "person",
+     "Qof aan hayb lahayn astaan qaran ma leh"
+    ],
+    [
+     "check",
+     "Ka muuqo meesha aad joogto adoo adiga ah"
+    ],
+    [
+     "book",
+     "Baqdaad waxay ilaashatay fankeeda iyo hiddaheeda"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "icons",
+   "kicker": "Bulshada Baqdaad",
+   "title": "Waxa uu qoraagu ku arkay",
+   "items": [
+    [
+     "people",
+     "Bulsho midaysan"
+    ],
+    [
+     "school",
+     "Jiil aqoon ku hubaysan"
+    ],
+    [
+     "book",
+     "Af iyo dhaqan badbaaday"
+    ],
+    [
+     "building",
+     "Aasaar la ilaaliyo"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "cards",
+   "kicker": "Maansada",
+   "title": "Baqdaadey Salaamaad",
+   "items": [
+    [
+     "megaphone",
+     "Halku-dheg: Baqdaadey salaamaad"
+    ],
+    [
+     "lightbulb",
+     "Cilmi, saynis iyo cirbixin"
+    ],
+    [
+     "book",
+     "Qur'aanka, siirada iyo culimada"
+    ],
+    [
+     "flag",
+     "Nabad, xornimo iyo gobannimo"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "globe",
+   "kicker": "Gunaanad",
+   "title": "Ciraaq: hoyga ilbaxnimada aadanaha",
+   "sub": "Baqdaadey salaamaad",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 0
+}

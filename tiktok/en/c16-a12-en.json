@@ -1,0 +1,208 @@
+{
+ "issue": "Issue 16 · Jul 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "globe",
+   "kicker": "Culture · Maxamuud Hoorri",
+   "title": "Greetings, Baghdad",
+   "sub": "Home of culture, art and civilisation",
+   "note": "A journey and a poem about Iraq",
+   "start": 0,
+   "end": 15
+  },
+  {
+   "type": "cards",
+   "kicker": "The journey",
+   "title": "Why he went to Baghdad",
+   "items": [
+    [
+     "people",
+     "A delegation from Somalia"
+    ],
+    [
+     "megaphone",
+     "An Arab street theatre festival"
+    ],
+    [
+     "document",
+     "The poem was written on 29.12.2023"
+    ]
+   ],
+   "start": 15,
+   "end": 30
+  },
+  {
+   "type": "icons",
+   "kicker": "Baghdad",
+   "title": "A symbol of learning and wisdom",
+   "items": [
+    [
+     "book",
+     "Science"
+    ],
+    [
+     "lightbulb",
+     "Philosophy"
+    ],
+    [
+     "chalkboard",
+     "Literature"
+    ],
+    [
+     "eye",
+     "Art"
+    ],
+    [
+     "scales",
+     "Jurisprudence"
+    ]
+   ],
+   "start": 30,
+   "end": 45
+  },
+  {
+   "type": "compare",
+   "kicker": "Iraq",
+   "title": "After darkness, recovery",
+   "left": {
+    "label": "The dark years",
+    "icon": "warning",
+    "color": "red",
+    "points": [
+     "Conflict and extremism",
+     "Displacement, social collapse",
+     "Hunger and famine"
+    ]
+   },
+   "right": {
+    "label": "Today",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Economic recovery",
+     "Politics put right",
+     "Quality education"
+    ]
+   },
+   "start": 45,
+   "end": 60
+  },
+  {
+   "type": "steps",
+   "kicker": "The visit",
+   "title": "Places the author saw",
+   "items": [
+    [
+     "globe",
+     "The Tigris river"
+    ],
+    [
+     "building",
+     "The Iraq Museum"
+    ],
+    [
+     "people",
+     "The Artists' Syndicate"
+    ],
+    [
+     "book",
+     "Al-Mutanabbi Street"
+    ],
+    [
+     "school",
+     "University of Baghdad"
+    ],
+    [
+     "building",
+     "Sheikh Abdulqadir al-Jilani mosque"
+    ]
+   ],
+   "start": 60,
+   "end": 75
+  },
+  {
+   "type": "cards",
+   "kicker": "Language and identity",
+   "title": "Language is identity",
+   "items": [
+    [
+     "person",
+     "Without identity, no national emblem"
+    ],
+    [
+     "check",
+     "Wherever you are, be seen as yourself"
+    ],
+    [
+     "book",
+     "Baghdad kept its art and heritage"
+    ]
+   ],
+   "start": 75,
+   "end": 90
+  },
+  {
+   "type": "icons",
+   "kicker": "Baghdad's people",
+   "title": "What the author found",
+   "items": [
+    [
+     "people",
+     "A united society"
+    ],
+    [
+     "school",
+     "A generation armed with knowledge"
+    ],
+    [
+     "book",
+     "Language and culture preserved"
+    ],
+    [
+     "building",
+     "Heritage protected"
+    ]
+   ],
+   "start": 90,
+   "end": 105
+  },
+  {
+   "type": "cards",
+   "kicker": "The poem",
+   "title": "Greetings, Baghdad",
+   "items": [
+    [
+     "megaphone",
+     "Refrain: Baqdaadey salaamaad"
+    ],
+    [
+     "lightbulb",
+     "Science and astronomy"
+    ],
+    [
+     "book",
+     "The Qur'an, the Prophet's life, scholars"
+    ],
+    [
+     "flag",
+     "Peace, freedom and dignity"
+    ]
+   ],
+   "start": 105,
+   "end": 120
+  },
+  {
+   "type": "hero",
+   "icon": "globe",
+   "kicker": "Conclusion",
+   "title": "Iraq: a home of human civilisation",
+   "sub": "Greetings, Baghdad",
+   "note": "Read the full article: maragmagazine.so",
+   "outro": true,
+   "start": 120,
+   "end": 135
+  }
+ ],
+ "music_variant": 0
+}

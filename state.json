@@ -27,9 +27,11 @@
   "https://maragmagazine.so/buugga-heshiis-doon-raadinta-nabadda-iyo-awoodda-midnimada-bulshada",
   "https://maragmagazine.so/dr-cumar-cismaan-raabi-1988-kii-iyo-digniintii-damaca-itoobiya-ee-badda",
   "https://maragmagazine.so/bilashada-bariga-iyo-galbashada-galbeedka-isbeddelka-awoodaha-caalamka-iyo-aayaha-dunida-i",
-  "https://maragmagazine.so/aanooyinka-qabiilka-iyo-raadadka-ay-reebaan"
+  "https://maragmagazine.so/aanooyinka-qabiilka-iyo-raadadka-ay-reebaan",
+  "https://maragmagazine.so/dal-qalaad-iyo-da-yarta-soomaaliyeed-dugulka-soomaali-baad-mooddaa-misna-waa-duul-kale-qay",
+  "https://maragmagazine.so/falanqayn-daacish-iyo-al-shabaab-sidee-ayay-xeeladahoodu-isu-beddelayaan"
  ],
- "last_posted_date": "2026-12-24",
+ "last_posted_date": "2026-12-25",
  "tiktok": {
   "issue_url": "https://maragmagazine.so/cadadyo/cadadka-15-aad",
   "issues_index": "https://maragmagazine.so/cadadyo",
@@ -86,7 +88,10 @@
    "https://maragmagazine.so/dib-u-eegis-dowlad-dhiska-soomaaliya-guulo-caqabado-iyo-talooyin",
    "https://maragmagazine.so/baqdaadey-salaamaad-hoyga-dhaqanka-fanka-ilbaxnimada",
    "https://maragmagazine.so/28-sano-kadib-asaaskii-puntland-ballantii-garoowe-iyo-xisaabta-taariikhda",
-   "https://maragmagazine.so/siriqda-siyaasadda-soomaaliya"
+   "https://maragmagazine.so/siriqda-siyaasadda-soomaaliya",
+   "https://maragmagazine.so/shiikh-madar-axmed-shirwac-1825-1918",
+   "https://maragmagazine.so/garsoorka-soomaaliya-ee-saddexda-tiir-ku-taagan",
+   "https://maragmagazine.so/sababaha-dhaliyay-calmaaniyadda-qaybtii-2-aad"
   ],
   "next_file_index": 1,
   "rule": "Main track starts at issue 19 and goes DOWN (19, 18, 17 ... 1). PRIORITY: when a new issue is published (usually around the 28th), switch videos to that new issue until all its articles are done (about 4 days at 3/day), then return to the main track where it stopped. Never repeat an article already in articles_done; skip such articles (issue 1 articles 1-4 are already done).",
@@ -98,6 +103,11 @@
    "tiktok/c16-a12.mp4",
    "tiktok/c16-a13.mp4",
    "tiktok/c15-a02.mp4"
+  ],
+  "last_videos": [
+   "tiktok/c15-a03.mp4",
+   "tiktok/c15-a04.mp4",
+   "tiktok/c15-a05.mp4"
   ]
  },
  "latest_issue_number": 20,

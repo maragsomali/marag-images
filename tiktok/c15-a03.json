@@ -1,0 +1,190 @@
+{
+ "issue": "Cadadka 15-aad · Jun 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "book",
+   "kicker": "Taariikh · Dr. Baadiyow",
+   "title": "Shiikh Madar Axmed Shirwac",
+   "sub": "1825–1918: culimo, nabad iyo beero",
+   "note": "Aasaasihii Hargeysa",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "timeline",
+   "kicker": "Qaadiriyada",
+   "title": "Sidee ay u gaartay Soomaaliya?",
+   "items": [
+    [
+     "1166",
+     "Sh. Cabdulqaadir Jeylaani oo geeriyooday"
+    ],
+    [
+     "1502",
+     "Al-Caydaruus oo faafiyey"
+    ],
+    [
+     "1887",
+     "Itoobiya oo qabsatay Harar"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "cards",
+   "kicker": "Harar",
+   "title": "Xaruntii cilmiga Geeska Afrika",
+   "items": [
+    [
+     "people",
+     "1855: ~2,500 Soomaali ah ayaa ku noolaa"
+    ],
+    [
+     "book",
+     "Laba ka mid ah 3da shiikh ee ugu waaweyn: Soomaali"
+    ],
+    [
+     "money",
+     "Ardaygu wuxuu iska bixin jiray kharashka"
+    ]
+   ],
+   "big": "20+",
+   "big_label": "sano ayuu wax ku bartay Harar",
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "steps",
+   "kicker": "Noloshiisa",
+   "title": "Dhalashadii ilaa Harar",
+   "items": [
+    [
+     "person",
+     "Ku dhashay Hedayta, u dhow Berbera"
+    ],
+    [
+     "book",
+     "Qur'aan ku xafiday dugsi guurguura"
+    ],
+    [
+     "money",
+     "Aabbihii ganacsade ayaa maalgeliyey"
+    ],
+    [
+     "school",
+     "Caalim iyo hoggaamiye Qaadiri"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "timeline",
+   "kicker": "Hargeysa",
+   "title": "Xarunta iyo masaajidka",
+   "items": [
+    [
+     "1860",
+     "Xarunta Jamaac Al-Kabiir (1860-meeyadii)"
+    ],
+    [
+     "1883",
+     "Masaajidka weyn ee Hargeysa"
+    ],
+    [
+     "2026",
+     "Masaajidku weli wuu taagan yahay"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "icons",
+   "kicker": "Dib-u-habaynta",
+   "title": "Saddex tallaabo oo waaweyn",
+   "items": [
+    [
+     "building",
+     "Dejinta reer guuraaga"
+    ],
+    [
+     "people",
+     "Midnimada bulshada"
+    ],
+    [
+     "lightbulb",
+     "Dhiirrigelinta beeraha"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "cards",
+   "kicker": "Beeraha",
+   "title": "Bulshooyin deggan oo wax soo saar leh",
+   "items": [
+    [
+     "globe",
+     "Hargeysa"
+    ],
+    [
+     "globe",
+     "Gebiley"
+    ],
+    [
+     "globe",
+     "Boorama"
+    ],
+    [
+     "check",
+     "Sugnaanta cuntada iyo koboc"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "compare",
+   "kicker": "1887 kadib",
+   "title": "Laba khatarood",
+   "left": {
+    "label": "Itoobiya",
+    "icon": "warning",
+    "color": "red",
+    "points": [
+     "Qabsatay Harar",
+     "Xoolaha ayay dhaci jirtay",
+     "Ballaarin galbeed"
+    ]
+   },
+   "right": {
+    "label": "Ingiriiska",
+    "icon": "flag",
+    "color": "blue",
+    "points": [
+     "Codsigii wuu dhego-tiray",
+     "Suuq xoolo Berbera",
+     "Loo arkay dhib yar"
+    ]
+   },
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "book",
+   "kicker": "Gunaanad",
+   "title": "Ilbaxnimadu waxay ka bilaabataa deganaansho",
+   "sub": "Dhaxalka Shiikh Madar: Hargeysa",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 0
+}

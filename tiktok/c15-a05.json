@@ -1,0 +1,196 @@
+{
+ "issue": "Cadadka 15-aad · Jun 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "building",
+   "kicker": "Taariikh · Dr. Maxamed Cali",
+   "title": "Sababaha dhaliyay Calmaaniyadda",
+   "sub": "Qaybtii 2aad: Kaniisadda Yurub",
+   "note": "Sidee bay Yurub diinta uga fogaatay?",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "icons",
+   "kicker": "Saddex sababood",
+   "title": "Waxa qoraagu xusay",
+   "items": [
+    [
+     "warning",
+     "Xad-gudubka kaniisadda"
+    ],
+    [
+     "lightbulb",
+     "Lagdanka cilmiga"
+    ],
+    [
+     "flag",
+     "Kacaankii Faransiiska"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "cards",
+   "kicker": "Diinta",
+   "title": "Shirarkii beddelay xalaal iyo xaaraan",
+   "items": [
+    [
+     "cross",
+     "Gudniin: waajib, kadib xaaraan"
+    ],
+    [
+     "people",
+     "Guurka wadaaddada: bannaan, kadib mamnuuc"
+    ],
+    [
+     "money",
+     "Canshuur: la canaanto, kadib waajib"
+    ]
+   ],
+   "big": "325",
+   "big_label": "Golaha Nicaea: Masiixiyadda rasmiga ah",
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "cards",
+   "kicker": "Ciqaabta kaniisadda",
+   "title": "Cayrin, habaar iyo eedeyn",
+   "items": [
+    [
+     "person",
+     "Boqorro: Henry IV, Henry III"
+    ],
+    [
+     "book",
+     "Culimo: Arius ilaa Martin Luther"
+    ],
+    [
+     "lightbulb",
+     "Mufakiriin: Giordano Bruno"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "compare",
+   "kicker": "Siyaasadda",
+   "title": "Boqorrada iyo Baadariga",
+   "left": {
+    "label": "Kaniisadda",
+    "icon": "building",
+    "color": "red",
+    "points": [
+     "Baadarigu waa madaxa ugu sarreeya",
+     "Nicholas I",
+     "Boqorradu waa hoos yimaadaan"
+    ]
+   },
+   "right": {
+    "label": "Boqorrada",
+    "icon": "flag",
+    "color": "blue",
+    "points": [
+     "Edward I (Ingiriis)",
+     "Philip IV (Faransiis)",
+     "Faragelin la'aan"
+    ]
+   },
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "cards",
+   "kicker": "Maaliyadda",
+   "title": "Tacliintii iyo dhaqankii",
+   "items": [
+    [
+     "book",
+     "Injiilku wuxuu ka digay urursiga maalka"
+    ],
+    [
+     "money",
+     "Kaniisaddu canshuur ayay ku khasabtay"
+    ],
+    [
+     "building",
+     "Hanti ka badan feudal-ka"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "steps",
+   "kicker": "Cilmiga",
+   "title": "Lagdanka kaniisadda iyo sayniska",
+   "items": [
+    [
+     "globe",
+     "Dagaallada Saliibiyiinta"
+    ],
+    [
+     "school",
+     "Reer Yurub oo wax ku bartay dunida Islaamka"
+    ],
+    [
+     "lightbulb",
+     "Daahfurro cilmiyeed"
+    ],
+    [
+     "gavel",
+     "Maxkamadaha Inquisition"
+    ],
+    [
+     "cross",
+     "Kaniisadda oo laga fogeeyey dawladda"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "compare",
+   "kicker": "Qoraagu wuxuu leeyahay",
+   "title": "Kaniisad iyo saynis, ma aha diin iyo saynis",
+   "left": {
+    "label": "Halka cilmigu ka adkaaday",
+    "icon": "lightbulb",
+    "color": "green",
+    "points": [
+     "Caqliga",
+     "Xaqiiqada",
+     "Daahfurka"
+    ]
+   },
+   "right": {
+    "label": "Halka diintu ku adkaysatay",
+    "icon": "book",
+    "color": "blue",
+    "points": [
+     "Caqiidada",
+     "Qiyamka",
+     "Macnaha nolosha"
+    ]
+   },
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "lightbulb",
+   "kicker": "Gunaanad",
+   "title": "Waayo-aragnimo Yurub ku gaar ahayd",
+   "sub": "Si guud looma dabaqi karo bulsho kasta",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 2
+}

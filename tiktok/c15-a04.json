@@ -1,0 +1,202 @@
+{
+ "issue": "Cadadka 15-aad · Jun 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "scales",
+   "kicker": "Sharci · Maxamuud Bashiir",
+   "title": "Garsoorka Soomaaliya: saddex tiir",
+   "sub": "Shareeco, xeer iyo qaanuun",
+   "note": "Sidee loo iswaafajin karaa?",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "icons",
+   "kicker": "Saddexda nidaam",
+   "title": "Hal dal, saddex sharci",
+   "items": [
+    [
+     "book",
+     "Shareecada Islaamka"
+    ],
+    [
+     "people",
+     "Xeer Dhaqameedka"
+    ],
+    [
+     "gavel",
+     "Qaanuunka Dowladda"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "cards",
+   "kicker": "Shareecada",
+   "title": "Saldhigga ugu sarreeya",
+   "items": [
+    [
+     "document",
+     "Dastuurka, Qodobka 4aad"
+    ],
+    [
+     "book",
+     "Sharci ka hor imaanaya lama samayn karo"
+    ],
+    [
+     "people",
+     "Culimada ayaa murannada xalliya"
+    ]
+   ],
+   "big": "4aad",
+   "big_label": "qodobka dastuurka ee shareecada",
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "cards",
+   "kicker": "Xeer Dhaqameedka",
+   "title": "Dhaxal soo jireen ah",
+   "items": [
+    [
+     "people",
+     "Odayaasha iyo cuqaasha"
+    ],
+    [
+     "scales",
+     "Magta iyo heshiisiinta"
+    ],
+    [
+     "clock",
+     "Xal degdeg ah oo lagu qanco"
+    ],
+    [
+     "check",
+     "Wuxuu u baahan yahay dib-u-eegis"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "steps",
+   "kicker": "Qaanuunka",
+   "title": "Saddexda laamood ee dowladda",
+   "items": [
+    [
+     "building",
+     "Sharci-dejinta: way dejisaa"
+    ],
+    [
+     "gavel",
+     "Garsoorka: wuu fasiraa"
+    ],
+    [
+     "flag",
+     "Fulinta: way fulisaa"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "icons",
+   "kicker": "Caqabadaha",
+   "title": "Maxaa qaanuunka dib u dhigay?",
+   "items": [
+    [
+     "warning",
+     "Wacyi la'aan"
+    ],
+    [
+     "document",
+     "Maxkamado kakan"
+    ],
+    [
+     "clock",
+     "Dacwado daahay"
+    ],
+    [
+     "money",
+     "Kharash garsoor"
+    ],
+    [
+     "cross",
+     "Kalsooni darro"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "compare",
+   "kicker": "Goobaha",
+   "title": "Halka mid kasta ku xooggan yahay",
+   "left": {
+    "label": "Shareeco & Xeer",
+    "icon": "people",
+    "color": "green",
+    "points": [
+     "Guur, furriin, dhaxal",
+     "Nabadayn",
+     "Dib-u-heshiisiin"
+    ]
+   },
+   "right": {
+    "label": "Qaanuunka",
+    "icon": "building",
+    "color": "blue",
+    "points": [
+     "Maamulka guud",
+     "Kala dambaynta",
+     "Amniga iyo siyaasadda"
+    ]
+   },
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "steps",
+   "kicker": "Jidka horumarka",
+   "title": "Iswaafajin iyo isku-dheelitirnaan",
+   "items": [
+    [
+     "book",
+     "Shareecada oo hagta"
+    ],
+    [
+     "people",
+     "Xeerka oo la casriyeeyo"
+    ],
+    [
+     "lightbulb",
+     "Wacyigelin sharciyeed"
+    ],
+    [
+     "clock",
+     "Dacwado la dedejiyo"
+    ],
+    [
+     "scales",
+     "Caddaalad siman"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "scales",
+   "kicker": "Gunaanad",
+   "title": "Saddex tiir oo is kaaba",
+   "sub": "Caddaalad, xasillooni iyo dowladnimo waarta",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 1
+}

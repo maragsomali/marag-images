@@ -1,0 +1,202 @@
+{
+ "issue": "Issue 18 · Sept 2026",
+ "short": "Security · Mustafe Cismaan Faarax",
+ "url": "https://maragmagazine.so/falanqayn-daacish-iyo-al-shabaab-sidee-ayay-xeeladahoodu-isu-beddelayaan",
+ "pages": [
+  {
+   "kicker": "Politics · Security analysis",
+   "title": "ISIS and Al-Shabaab: how are their tactics changing?",
+   "blocks": [
+    {
+     "card": [
+      "The UN report",
+      "Two shifts: ISIS-Somalia has been badly weakened, and Al-Shabaab is changing how it operates. The point is not that they are defeated, but that pressure has forced them to adapt."
+     ],
+     "n": "!"
+    },
+    {
+     "stats": [
+      [
+       "150–250",
+       "ISIS fighters, the current UN estimate"
+      ],
+      [
+       "900–1,500",
+       "the earlier estimate"
+      ],
+      [
+       "31 Dec",
+       "2026: the AUSSOM mandate ends"
+      ]
+     ]
+    },
+    {
+     "h2": "ISIS-Somalia: sharply down, not out"
+    },
+    {
+     "timeline": [
+      [
+       "2025",
+       "Operation Hilaac",
+       "Puntland seized bases, arms depots and supply routes, with air support from international partners."
+      ],
+      [
+       "Then",
+       "New tactics",
+       "ISIS avoided head-on fighting: mines, ambushes and small attacks."
+      ],
+      [
+       "2026",
+       "Attempts to return",
+       "As operations slowed: Cal-Miskaad, Togga Jaceel and the Golis mountains.",
+       true
+      ]
+     ]
+    },
+    {
+     "chips": [
+      "Mostly in the Cal-Miskaad mountains, Bari region",
+      "Fewer foreign fighters joining"
+     ]
+    },
+    {
+     "card": [
+      "What does ISIS need?",
+      "It need not win head-on battles: exploiting gaps where the state is absent, spreading fear, blocking roads and small attacks are enough."
+     ],
+     "n": "?"
+    }
+   ],
+   "caption": "A UN report shows ISIS-Somalia down to 150–250 fighters (from 900–1,500) after Puntland's 2025 Operation Hilaac, while Al-Shabaab changes tactics. Mustafe Cismaan Faarax analyses.\n\nFull article in the first reply 👇\n\n#MaragMagazine"
+  },
+  {
+   "kicker": "Finances · Al-Shabaab · Foreign links",
+   "title": "Al-Shabaab: fewer attacks, strength intact",
+   "blocks": [
+    {
+     "h2": "ISIS: finances hit, network not destroyed"
+    },
+    {
+     "chips": [
+      "Lost much of its role in the global ISIS network",
+      "Sends less money to other African affiliates",
+      "Still extorts some traders in Bari"
+     ]
+    },
+    {
+     "h2": "Al-Shabaab's three remaining strengths"
+    },
+    {
+     "cards": [
+      [
+       "Money",
+       "Revenue fell, especially from Mogadishu, but even the low estimate can fund operations and weapons."
+      ],
+      [
+       "Leadership",
+       "Senior explosives and finance officers were killed; their posts were quickly refilled."
+      ],
+      [
+       "Territorial network",
+       "Far larger than ISIS and spread across more ground."
+      ],
+      [
+       "Fewer attacks = ?",
+       "After many attacks in 2025 they fell; that may mean regrouping, not weakness."
+      ]
+     ]
+    },
+    {
+     "card": [
+      "The biggest worry: Yemen",
+      "Al-Shabaab members have travelled to Yemen for contacts and training, as links grow with Al-Qaeda in Yemen and the Houthis."
+     ],
+     "n": "⚠"
+    },
+    {
+     "chips": [
+      "Long-range weapons",
+      "Artillery",
+      "Counter-drone skills",
+      "A threat to Somali forces and AUSSOM"
+     ]
+    }
+   ],
+   "caption": "Al-Shabaab's attacks fell after 2025, but it keeps money, leadership and territory. The biggest worry: growing ties with Al-Qaeda in Yemen and the Houthis, and the skills they could bring.\n\nFull article in the first reply 👇\n\n#MaragMagazine"
+  },
+  {
+   "kicker": "Comparison · Recommendations · Conclusion",
+   "title": "Two groups, two strategies: what must Somalia do?",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "",
+       "ISIS-Somalia",
+       "Al-Shabaab"
+      ],
+      "colors": [
+       "navy",
+       "blue",
+       "red"
+      ],
+      "rows": [
+       [
+        "Bases",
+        "Most major bases lost",
+        "Spread over wide territory"
+       ],
+       [
+        "Finances",
+        "Sharply reduced",
+        "Still large and well hidden"
+       ],
+       [
+        "Leadership",
+        "Top leaders still alive",
+        "Replaced quickly"
+       ],
+       [
+        "Strategy",
+        "Survive and rebuild",
+        "Fewer attacks, foreign links"
+       ]
+      ]
+     }
+    },
+    {
+     "cards": [
+      [
+       "Puntland",
+       "Lock in military gains with lasting security, civilian government and public services."
+      ],
+      [
+       "Federal government",
+       "Treat ISIS as a national threat; cooperate with Puntland on intelligence, finance and security."
+      ],
+      [
+       "Against Al-Shabaab",
+       "Combine ground operations, counter-financing, coastal security and tracking foreign links."
+      ],
+      [
+       "AUSSOM, 31 Dec 2026",
+       "Areas troops leave need a clear security and governance plan."
+      ]
+     ]
+    },
+    {
+     "quote": "Real success means never letting a group come back.",
+     "who": "The analysis' conclusion (summary)"
+    },
+    {
+     "author": {
+      "initials": "MF",
+      "name": "Mustafe Cismaan Faarax",
+      "bio": "Security researcher, political analyst and Horn of Africa specialist; Deputy Director and Head of Operations at the Balqiis Insights research institute. He holds a degree in international law."
+     }
+    }
+   ],
+   "caption": "ISIS is fighting to survive; Al-Shabaab is regrouping. With AUSSOM's mandate ending on 31 Dec 2026, the author urges lasting security and governance so the groups cannot return.\n\nFull article in the first reply 👇\n\n#MaragMagazine"
+  }
+ ]
+}

@@ -156,9 +156,9 @@
   {
    "type": "compare",
    "kicker": "Qoraagu wuxuu leeyahay",
-   "title": "Kaniisad iyo saynis, ma aha diin iyo saynis",
+   "title": "Cilmigu wuxuu ka adkaaday khuraafaadka, diintuna way adkaysatay",
    "left": {
-    "label": "Halka cilmigu ka adkaaday",
+    "label": "Cilmiga",
     "icon": "lightbulb",
     "color": "green",
     "points": [
@@ -168,7 +168,7 @@
     ]
    },
    "right": {
-    "label": "Halka diintu ku adkaysatay",
+    "label": "Diinta",
     "icon": "book",
     "color": "blue",
     "points": [

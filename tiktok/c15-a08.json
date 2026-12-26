@@ -1,0 +1,196 @@
+{
+ "issue": "Cadadka 15-aad · Jun 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "money",
+   "kicker": "Dhaqaale · Dr. Abdinaasir",
+   "title": "Qaadka iyo dhaqaalaha",
+   "sub": "Qaybta 3aad: saamaynta dhaqaale",
+   "note": "Qofka, qoyska iyo qaranka",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "timeline",
+   "kicker": "Taxanaha",
+   "title": "Saddexda qaybood",
+   "items": [
+    [
+     "13",
+     "Cadadka 13: taariikhda qaadka"
+    ],
+    [
+     "14",
+     "Cadadka 14: dhibaatada caafimaad"
+    ],
+    [
+     "15",
+     "Cadadka 15: saamaynta dhaqaale"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "compare",
+   "kicker": "Laba aragtiyood",
+   "title": "Cilmiga iyo nidaamka dhaqaalaha",
+   "left": {
+    "label": "Galbeedka",
+    "icon": "building",
+    "color": "blue",
+    "points": [
+     "Adam Smith: hodantinimo",
+     "The Wealth of Nations",
+     "Diinta oo laga saaro"
+    ]
+   },
+   "right": {
+    "label": "Islaamka",
+    "icon": "book",
+    "color": "green",
+    "points": [
+     "Caddaalad & mas'uuliyad",
+     "In ka badan 14 qarni",
+     "Kasbasho & bixin xalaal"
+    ]
+   },
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "cards",
+   "kicker": "Mabaadi'da",
+   "title": "Qur'aanka iyo dhaqaalaha",
+   "items": [
+    [
+     "book",
+     "Shaqo iyo ganacsi xalaal ah"
+    ],
+    [
+     "scales",
+     "Israaf iyo bakhayl la'aan"
+    ],
+    [
+     "person",
+     "Ash-Shinqiidi: kasbasho iyo bixin"
+    ],
+    [
+     "document",
+     "Al-Khaalidi: nidaam sharciyeed"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "icons",
+   "kicker": "Waqtiga",
+   "title": "Saacado shaqo oo luma",
+   "items": [
+    [
+     "clock",
+     "Fadhi qaad"
+    ],
+    [
+     "chart",
+     "Wax-soo-saar hoos u dhaca"
+    ],
+    [
+     "school",
+     "Waxbarasho & xirfad la'aan"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "cards",
+   "kicker": "Lacagta baxda",
+   "title": "Maalin kasta, sannad kasta",
+   "items": [
+    [
+     "money",
+     "Qaad ka badan $1 milyan maalintii"
+    ],
+    [
+     "globe",
+     "Boqollaal milyan sannadkii"
+    ],
+    [
+     "warning",
+     "Xog sax ah way adag tahay"
+    ]
+   ],
+   "big": "$1M+",
+   "big_label": "qaadka maalinle ah ee Soomaaliya",
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "icons",
+   "kicker": "Suuqyada",
+   "title": "Ma aha hal magaalo",
+   "items": [
+    [
+     "building",
+     "Muqdisho: suuqa ugu weyn"
+    ],
+    [
+     "building",
+     "Hargeysa"
+    ],
+    [
+     "globe",
+     "Boosaaso, Garoowe, Gaalkacyo"
+    ],
+    [
+     "globe",
+     "Baydhabo, Kismaayo, Jigjiga"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "compare",
+   "kicker": "Qoyska & qaranka",
+   "title": "Halka lacagtu aadi lahayd",
+   "left": {
+    "label": "Qoyska",
+    "icon": "warning",
+    "color": "red",
+    "points": [
+     "Mushaharka oo qaad ku dhammaada",
+     "Carruur dayacan, nafaqo-darro",
+     "Deyn iyo khilaaf qoys"
+    ]
+   },
+   "right": {
+    "label": "Maalgelin",
+    "icon": "chart",
+    "color": "green",
+    "points": [
+     "Beeraha & kalluumaysiga",
+     "Warshado yaryar",
+     "Waxbarasho & caafimaad"
+    ]
+   },
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "warning",
+   "kicker": "Gunaanad",
+   "title": "Qaadku waa caqabad dhaqaale",
+   "sub": "Wuxuu hor taagan yahay horumarka qoyska iyo qaranka",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 2
+}

@@ -1,0 +1,202 @@
+{
+ "issue": "Issue 15 · Jun 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "people",
+   "kicker": "Society · C. Farma",
+   "title": "State collapse and Somali youth",
+   "sub": "The impact of 1991 and hope for the future",
+   "note": "A resilient, creative generation",
+   "start": 0,
+   "end": 15
+  },
+  {
+   "type": "compare",
+   "kicker": "Then and now",
+   "title": "Opportunities lost",
+   "left": {
+    "label": "Under the state",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Free study scholarships",
+     "World-standard university",
+     "A respected passport"
+    ]
+   },
+   "right": {
+    "label": "After collapse",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "Travel restrictions",
+     "Degrees not recognised",
+     "Outdated education"
+    ]
+   },
+   "start": 15,
+   "end": 30
+  },
+  {
+   "type": "icons",
+   "kicker": "Past scholarships",
+   "title": "Where they used to study",
+   "items": [
+    [
+     "globe",
+     "Italy"
+    ],
+    [
+     "globe",
+     "United States"
+    ],
+    [
+     "globe",
+     "Soviet Union"
+    ],
+    [
+     "globe",
+     "Arab countries"
+    ]
+   ],
+   "start": 30,
+   "end": 45
+  },
+  {
+   "type": "cards",
+   "kicker": "Personal effort",
+   "title": "Young people who did not give up",
+   "items": [
+    [
+     "building",
+     "Private companies"
+    ],
+    [
+     "school",
+     "Education centres"
+    ],
+    [
+     "people",
+     "Civil society groups"
+    ],
+    [
+     "computer",
+     "Skills learned online"
+    ]
+   ],
+   "start": 45,
+   "end": 60
+  },
+  {
+   "type": "icons",
+   "kicker": "The missing state",
+   "title": "What a state would provide",
+   "items": [
+    [
+     "money",
+     "Banks linked to the world"
+    ],
+    [
+     "document",
+     "Recognised degrees"
+    ],
+    [
+     "scales",
+     "Bilateral agreements"
+    ]
+   ],
+   "start": 60,
+   "end": 75
+  },
+  {
+   "type": "cards",
+   "kicker": "Mental toll",
+   "title": "Anxiety and despair",
+   "items": [
+    [
+     "warning",
+     "Constant anxiety"
+    ],
+    [
+     "cross",
+     "Severe depression"
+    ],
+    [
+     "globe",
+     "Risky migration by sea and desert"
+    ],
+    [
+     "book",
+     "Fanon and Bauman: Wasted Lives"
+    ]
+   ],
+   "start": 75,
+   "end": 90
+  },
+  {
+   "type": "compare",
+   "kicker": "Global examples",
+   "title": "Countries that recovered",
+   "left": {
+    "label": "Rwanda",
+    "icon": "flag",
+    "color": "blue",
+    "points": [
+     "1994 genocide",
+     "Vision 2020 & 2050",
+     "Kigali Innovation City"
+    ]
+   },
+   "right": {
+    "label": "South Korea",
+    "icon": "chart",
+    "color": "green",
+    "points": [
+     "1950-1953 war",
+     "Saemaul Undong",
+     "Samsung & Hyundai"
+    ]
+   },
+   "start": 90,
+   "end": 105
+  },
+  {
+   "type": "steps",
+   "kicker": "Solutions",
+   "title": "Four national steps",
+   "items": [
+    [
+     "people",
+     "A national youth jobs policy"
+    ],
+    [
+     "person",
+     "Mental health centres"
+    ],
+    [
+     "money",
+     "Link to global finance"
+    ],
+    [
+     "computer",
+     "Digital economy & remote work"
+    ]
+   ],
+   "start": 105,
+   "end": 120
+  },
+  {
+   "type": "hero",
+   "icon": "lightbulb",
+   "kicker": "Conclusion",
+   "title": "Youth can lead the rebuilding",
+   "sub": "Given visionary leadership",
+   "note": "Read the full article: maragmagazine.so",
+   "outro": true,
+   "start": 120,
+   "end": 135
+  }
+ ],
+ "music_variant": 1
+}

@@ -1,0 +1,198 @@
+{
+ "issue": "Cadadka 15-aad · Jun 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "book",
+   "kicker": "Suugaan · M. Hoorri",
+   "title": "Maarshaalka Garashada",
+   "sub": "Maamuus: Prof. Cabdalla Cumar Mansuur",
+   "note": "Maanso soo baxday 2024",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "cards",
+   "kicker": "Billadsharaf qaran",
+   "title": "Laba khabiir oo la sharfay",
+   "items": [
+    [
+     "person",
+     "Prof. Cabdalla Cumar Mansuur"
+    ],
+    [
+     "person",
+     "Prof. Annarita Puglielli"
+    ],
+    [
+     "flag",
+     "Madaxweyne Xasan Sh. Maxamuud ayaa guddoonsiiyey"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "icons",
+   "kicker": "Macnaha billadda",
+   "title": "Maxay ka dhigan tahay?",
+   "items": [
+    [
+     "document",
+     "Xurmaynta qalinka"
+    ],
+    [
+     "lightbulb",
+     "Tixgelinta aqoonta"
+    ],
+    [
+     "eye",
+     "Ilaalinta cilmibaarista"
+    ],
+    [
+     "flag",
+     "Garashada daljirka"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "cards",
+   "kicker": "Shirka",
+   "title": "Shirkii Cilmibaarista Soomaalida",
+   "items": [
+    [
+     "school",
+     "Wasaaradda Waxbarashada"
+    ],
+    [
+     "globe",
+     "SSIA: Daraasaadka Soomaalida"
+    ],
+    [
+     "building",
+     "Jaamacadda Ummadda Soomaaliyeed"
+    ]
+   ],
+   "big": "2024",
+   "big_label": "Muqdisho, bishii December",
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "compare",
+   "kicker": "Macallinka",
+   "title": "Bulshada iyo baraheeda",
+   "left": {
+    "label": "Bulsho kobacda",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Tixgelisa baraheeda",
+     "Gaarta horumar",
+     "Maamuusta aqoonta"
+    ]
+   },
+   "right": {
+    "label": "Bulsho dhacda",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "Bahdilsa baraheeda",
+     "Aan maamuusin",
+     "Burbur ku dhacda"
+    ]
+   },
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "cards",
+   "kicker": "Waxqabadkiisa",
+   "title": "Afka iyo taariikhdiisa",
+   "items": [
+    [
+     "book",
+     "Bahda Afafka Kushiitigga"
+    ],
+    [
+     "book",
+     "Astaamaha Guud ee Maansada"
+    ],
+    [
+     "document",
+     "Diiwaanka Ereybixinta: 3 qayb"
+    ],
+    [
+     "globe",
+     "Taariikhda Afka & Bulshada"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "cards",
+   "kicker": "Qaamuus iyo naxwe",
+   "title": "Shaqo wadajir ah",
+   "items": [
+    [
+     "book",
+     "Barashada Naxwaha (Puglielli)"
+    ],
+    [
+     "book",
+     "Qaamuuska af Soomaaliga (Puglielli)"
+    ],
+    [
+     "school",
+     "Qaamuuska Dugsiyada (Puglielli)"
+    ],
+    [
+     "document",
+     "Seeska Naxwaha (Idiris M. Cali)"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "icons",
+   "kicker": "Maansada",
+   "title": "Buuni weeye Mansuur",
+   "items": [
+    [
+     "book",
+     "Qaamuuska madiga ah"
+    ],
+    [
+     "lightbulb",
+     "Moorada naxwaha"
+    ],
+    [
+     "megaphone",
+     "Hirarka gabayga"
+    ],
+    [
+     "eye",
+     "Musbaax hanuun"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "school",
+   "kicker": "Gunaanad",
+   "title": "Qiimee macallinka iyo aqoonyahanka",
+   "sub": "Macallinku waa halbowlaha aqoonta",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 0
+}

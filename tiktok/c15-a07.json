@@ -1,0 +1,202 @@
+{
+ "issue": "Cadadka 15-aad · Jun 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "people",
+   "kicker": "Bulsho · C. Farma",
+   "title": "Qaran-jabkii iyo dhallinyarada",
+   "sub": "Saamaynta 1991 iyo rajada mustaqbalka",
+   "note": "Jiil adkaysi iyo hal-abuur leh",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "compare",
+   "kicker": "Shalay iyo maanta",
+   "title": "Fursadihii lumay",
+   "left": {
+    "label": "Dowladdii dhexe",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Deeqo waxbarasho bilaash ah",
+     "Jaamacad tayo caalami leh",
+     "Baasaboor sumcad leh"
+    ]
+   },
+   "right": {
+    "label": "Burburka kadib",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "Xayiraad socdaal",
+     "Shahaado aan la aqoonsan",
+     "Waxbarasho aan casri ahayn"
+    ]
+   },
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "icons",
+   "kicker": "Deeqihii hore",
+   "title": "Halkay wax ku baran jireen",
+   "items": [
+    [
+     "globe",
+     "Talyaaniga"
+    ],
+    [
+     "globe",
+     "Mareykanka"
+    ],
+    [
+     "globe",
+     "Midowgii Sofiyeeti"
+    ],
+    [
+     "globe",
+     "Dalal Carbeed"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "cards",
+   "kicker": "Dadaal shakhsi",
+   "title": "Dhallinyaro aan quusan",
+   "items": [
+    [
+     "building",
+     "Shirkado gaar loo leeyahay"
+    ],
+    [
+     "school",
+     "Xarumo waxbarasho"
+    ],
+    [
+     "people",
+     "Ururro bulsho"
+    ],
+    [
+     "computer",
+     "Xirfado laga bartay internetka"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "icons",
+   "kicker": "Doorka maqan",
+   "title": "Waxa dowladdu u qaban lahayd",
+   "items": [
+    [
+     "money",
+     "Bangiyo caalamka ku xiran"
+    ],
+    [
+     "document",
+     "Aqoonsiga shahaadooyinka"
+    ],
+    [
+     "scales",
+     "Heshiisyo laba geesood ah"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "cards",
+   "kicker": "Saamaynta nafsiga",
+   "title": "Walaac iyo niyad-jab",
+   "items": [
+    [
+     "warning",
+     "Walaac joogto ah (anxiety)"
+    ],
+    [
+     "cross",
+     "Niyad-jab ba'an (depression)"
+    ],
+    [
+     "globe",
+     "Tahriib badaha iyo saxaraha"
+    ],
+    [
+     "book",
+     "Fanon iyo Bauman: Wasted Lives"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "compare",
+   "kicker": "Tusaalayaal caalami",
+   "title": "Dalal ka kabtay burbur",
+   "left": {
+    "label": "Rwanda",
+    "icon": "flag",
+    "color": "blue",
+    "points": [
+     "Xasuuqii 1994",
+     "Vision 2020 & 2050",
+     "Kigali Innovation City"
+    ]
+   },
+   "right": {
+    "label": "Koonfurta Kuuriya",
+    "icon": "chart",
+    "color": "green",
+    "points": [
+     "Dagaalkii 1950-1953",
+     "Saemaul Undong",
+     "Samsung & Hyundai"
+    ]
+   },
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "steps",
+   "kicker": "Xalalka",
+   "title": "Afar tallaabo qaran",
+   "items": [
+    [
+     "people",
+     "Siyaasad qaran oo shaqaalayn"
+    ],
+    [
+     "person",
+     "Xarumo caafimaadka maskaxda"
+    ],
+    [
+     "money",
+     "Ku xirnaan maaliyadda caalamka"
+    ],
+    [
+     "computer",
+     "Dhaqaale dhijitaal & remote work"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "lightbulb",
+   "kicker": "Gunaanad",
+   "title": "Dhallinyaradu waa hormuudka dib-u-dhiska",
+   "sub": "Haddii la helo hoggaan aragti fog leh",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 1
+}

@@ -31,9 +31,11 @@
   "https://maragmagazine.so/dal-qalaad-iyo-da-yarta-soomaaliyeed-dugulka-soomaali-baad-mooddaa-misna-waa-duul-kale-qay",
   "https://maragmagazine.so/falanqayn-daacish-iyo-al-shabaab-sidee-ayay-xeeladahoodu-isu-beddelayaan",
   "https://maragmagazine.so/maxaa-qofka-ku-riixa-guurka-qof-ajnabi-ah",
-  "https://maragmagazine.so/soomaaliya-trump-firimbiga-mamnuucidda-garsoore-cartan-iyo-jiilka-cusub-ee-soomaalida"
+  "https://maragmagazine.so/soomaaliya-trump-firimbiga-mamnuucidda-garsoore-cartan-iyo-jiilka-cusub-ee-soomaalida",
+  "https://maragmagazine.so/cibaado-badan-akhlaaq-yar-maxaa-innaga-qaldan",
+  "https://maragmagazine.so/qurxinta-magaaloyinka-mise-qurxinta-nolosha-banii-aadamka"
  ],
- "last_posted_date": "2026-12-26",
+ "last_posted_date": "2026-12-27",
  "tiktok": {
   "issue_url": "https://maragmagazine.so/cadadyo/cadadka-15-aad",
   "issues_index": "https://maragmagazine.so/cadadyo",
@@ -96,7 +98,10 @@
    "https://maragmagazine.so/sababaha-dhaliyay-calmaaniyadda-qaybtii-2-aad",
    "https://maragmagazine.so/maarshaalka-garashada",
    "https://maragmagazine.so/qaran-jabkii-soomaaliya-saamayntiisa-dhallinyarada-iyo-rajada-mustaqbalka",
-   "https://maragmagazine.so/qaadka-iyo-saamayntiisa-bulshada-dhibaatada-taagan-iyo-baahida-wacyigelineed-qaybta-3-aad"
+   "https://maragmagazine.so/qaadka-iyo-saamayntiisa-bulshada-dhibaatada-taagan-iyo-baahida-wacyigelineed-qaybta-3-aad",
+   "https://maragmagazine.so/dhan-mise-dhimman-siyaasadda-waxbarashada-puntland-qaybta-1-aad",
+   "https://maragmagazine.so/dastuur-mise-hoggaamiye-marka-hayaduhu-daciifaan-oo-taladu-ku-ururto-hal-qof",
+   "https://maragmagazine.so/dal-qalaad-iyo-dayarta-soomaaliyeed-dugulka-soomaali-baad-mooddaa-misna-waa-duul-kale-qaybtii-1-aad"
   ],
   "next_file_index": 1,
   "rule": "Main track starts at issue 19 and goes DOWN (19, 18, 17 ... 1). PRIORITY: when a new issue is published (usually around the 28th), switch videos to that new issue until all its articles are done (about 4 days at 3/day), then return to the main track where it stopped. Never repeat an article already in articles_done; skip such articles (issue 1 articles 1-4 are already done).",
@@ -110,9 +115,9 @@
    "tiktok/c15-a02.mp4"
   ],
   "last_videos": [
-   "tiktok/c15-a06.mp4",
-   "tiktok/c15-a07.mp4",
-   "tiktok/c15-a08.mp4"
+   "tiktok/c15-a09.mp4",
+   "tiktok/c15-a10.mp4",
+   "tiktok/c15-a11.mp4"
   ]
  },
  "latest_issue_number": 20,

@@ -1,0 +1,198 @@
+{
+ "issue": "Cadadka 15-aad · Jun 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "scales",
+   "kicker": "Siyaasad · Z. Rabiica",
+   "title": "Dastuur mise hoggaamiye?",
+   "sub": "Marka hay'aduhu daciifaan oo taladu hal qof ku ururto",
+   "note": "Su'aal ilbaxnimooyin badan soo martay",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "cards",
+   "kicker": "Mufakiriinta",
+   "title": "Awoodda iyo xadkeeda",
+   "items": [
+    [
+     "book",
+     "Montesquieu: awood xad la'aan waa la takri falaa"
+    ],
+    [
+     "book",
+     "Al-Kawaakibi: kelitalisku akhlaaqda ayuu kharribaa"
+    ],
+    [
+     "book",
+     "Ibn Taymiyyah: Ilaahay wuxuu taageeraa dowlad caddaalad ah"
+    ],
+    [
+     "book",
+     "Madison: haddii dadku malaa'ig ahaan lahaayeen..."
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "compare",
+   "kicker": "Taariikhda adduunka",
+   "title": "Markay hay'aduhu daciifeen",
+   "left": {
+    "label": "Rooma",
+    "icon": "building",
+    "color": "blue",
+    "points": [
+     "Khilaaf iyo dagaal sokeeye",
+     "Awoodda Julius Caesar",
+     "Jamhuuriyaddii way dhimatay"
+    ]
+   },
+   "right": {
+    "label": "Jarmalka Weimar",
+    "icon": "warning",
+    "color": "red",
+    "points": [
+     "Qalalaase dhaqaale",
+     "Hitler: awood sharci ah",
+     "Hay'adihii la burburiyey"
+    ]
+   },
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "cards",
+   "kicker": "Hannah Arendt",
+   "title": "Amni mise xorriyad?",
+   "items": [
+    [
+     "lock",
+     "Dadku marka hore waxay jecel yihiin amniga"
+    ],
+    [
+     "warning",
+     "Kelitalisku wuxuu dhashaa marka xorriyadda loo huro amniga"
+    ],
+    [
+     "people",
+     "Bulshooyinka dagaal ka soo kabanaya ayaa u nugul"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "timeline",
+   "kicker": "Casharka Soomaaliya",
+   "title": "Laga bilaabo 1969",
+   "items": [
+    [
+     "1969",
+     "Dilkii Sharmaarke, taliskii militariga"
+    ],
+    [
+     "20+",
+     "Sano oo awood hal meel ku ururtay"
+    ],
+    [
+     "1991",
+     "Dawladdii iyo hay'adihii way dumeen"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "compare",
+   "kicker": "Taliskii militariga",
+   "title": "Bilow iyo ururin",
+   "left": {
+    "label": "Bilowgii",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Taageero ballaaran",
+     "La dagaallan musuqmaasuq",
+     "Mashaariic dowladeed"
+    ]
+   },
+   "right": {
+    "label": "Ururinta awoodda",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "Xisbiyo la mamnuucay",
+     "Saxaafad la xiray",
+     "Mucaarad cadow loo arkay"
+    ]
+   },
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "icons",
+   "kicker": "Calaamadaha maanta",
+   "title": "Feejignaan siyaasadeed",
+   "items": [
+    [
+     "lock",
+     "Awood hal xarun ku ururta"
+    ],
+    [
+     "building",
+     "Hay'ado la wiiqo"
+    ],
+    [
+     "document",
+     "Dastuur dan gaar loo fasiro"
+    ],
+    [
+     "people",
+     "Mucaarad khatar loo arko"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "steps",
+   "kicker": "Jawaabta taariikhda",
+   "title": "Maxaa dalka badbaadiya?",
+   "items": [
+    [
+     "building",
+     "Hay'ado adag"
+    ],
+    [
+     "scales",
+     "Sharci la wada ixtiraamo"
+    ],
+    [
+     "lock",
+     "Awood la xaddiday"
+    ],
+    [
+     "document",
+     "Dastuur ka sarreeya qof kasta"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "document",
+   "kicker": "Gunaanad",
+   "title": "Dawlad ku nool qaanuun, ma aha qof",
+   "sub": "Qofku wuu tagaa; hay'aduhu way sii jiraan",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 1
+}

@@ -1,0 +1,214 @@
+{
+ "issue": "Cadadka 15-aad · Jun 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "school",
+   "kicker": "Waxbarasho · B. Suulay",
+   "title": "Siyaasadda waxbarashada Puntland",
+   "sub": "Dhan mise dhimman? Qaybta 1aad",
+   "note": "Dib-u-eegistii Febraayo 2024",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "steps",
+   "kicker": "Tusaalaha injineerka",
+   "title": "Naqshadda ayaa ugu horraysa",
+   "items": [
+    [
+     "lightbulb",
+     "Naqshad: sida gurigu noqonayo"
+    ],
+    [
+     "document",
+     "Agabka loo baahan yahay"
+    ],
+    [
+     "people",
+     "Xirfadda fuundiyaasha"
+    ],
+    [
+     "building",
+     "Guri waara"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "icons",
+   "kicker": "Qeexid",
+   "title": "Siyaasaddu waxay qeexdaa",
+   "items": [
+    [
+     "book",
+     "Waxa la dhigayo"
+    ],
+    [
+     "people",
+     "Cidda la barayo"
+    ],
+    [
+     "chalkboard",
+     "Sida loo barayo"
+    ],
+    [
+     "check",
+     "Natiijada la doonayo"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "cards",
+   "kicker": "Muhiimadda",
+   "title": "Maxay siyaasaddu u taraa?",
+   "items": [
+    [
+     "flag",
+     "Waxay mideysaa jihada"
+    ],
+    [
+     "check",
+     "Tayada iyo heerarka"
+    ],
+    [
+     "people",
+     "Qiyamka iyo aqoonsiga"
+    ],
+    [
+     "chart",
+     "Shaqaale baahida dalka ah"
+    ],
+    [
+     "scales",
+     "Sinnaan la'aan yar"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "steps",
+   "kicker": "Helitaan adag",
+   "title": "Raadinta siyaasadda",
+   "items": [
+    [
+     "computer",
+     "Website-ka wasaaradda: ma shaqeeyo"
+    ],
+    [
+     "school",
+     "Maamulayaasha dugsiyada"
+    ],
+    [
+     "building",
+     "Jaamacado iyo xafiisyo"
+    ],
+    [
+     "person",
+     "Ugu dambayn: sarkaal wasaaradda"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "icons",
+   "kicker": "Siyaasadda 2024",
+   "title": "Waxa ay daboolayso",
+   "items": [
+    [
+     "school",
+     "Carruurnimo ilaa jaamacad"
+    ],
+    [
+     "lightbulb",
+     "Farsamo iyo xirfado"
+    ],
+    [
+     "people",
+     "Baahiyo gaar ah"
+    ],
+    [
+     "chalkboard",
+     "Tababarka macallimiinta"
+    ],
+    [
+     "document",
+     "Imtixaanaad iyo tayo"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "cards",
+   "kicker": "Shan dhaliilood",
+   "title": "Waxa ka dhimman",
+   "items": [
+    [
+     "robot",
+     "Tiknoolajiyad iyo AI: mudnaan yar"
+    ],
+    [
+     "money",
+     "Ilo dhaqaale aan la qeexin"
+    ],
+    [
+     "chart",
+     "Xiriir daciif ah suuqa shaqada"
+    ],
+    [
+     "person",
+     "Caafimaadka maskaxda"
+    ],
+    [
+     "lightbulb",
+     "Cilmi-baaris iyo hal-abuur"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "steps",
+   "kicker": "Talooyinka",
+   "title": "Waxa loo baahan yahay",
+   "items": [
+    [
+     "computer",
+     "STEM, coding, xirfad dhijitaal"
+    ],
+    [
+     "money",
+     "Miisaaniyad la isku hallayn karo"
+    ],
+    [
+     "chart",
+     "Xirfadaha 10-20 sano ee soo socda"
+    ],
+    [
+     "person",
+     "La-taliyeyaal dugsiyada"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "school",
+   "kicker": "Gunaanad",
+   "title": "Diyaari jiilka mustaqbalka",
+   "sub": "Siyaasad muhiim ah oo u baahan xoojin",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 0
+}

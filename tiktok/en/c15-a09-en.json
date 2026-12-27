@@ -1,0 +1,214 @@
+{
+ "issue": "Issue 15 · Jun 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "school",
+   "kicker": "Education · B. Suulay",
+   "title": "Puntland's education policy",
+   "sub": "Complete or incomplete? Part 1",
+   "note": "Revised in February 2024",
+   "start": 0,
+   "end": 15
+  },
+  {
+   "type": "steps",
+   "kicker": "The engineer's lesson",
+   "title": "The design comes first",
+   "items": [
+    [
+     "lightbulb",
+     "Design: how the house will look"
+    ],
+    [
+     "document",
+     "The materials needed"
+    ],
+    [
+     "people",
+     "The builders' skill"
+    ],
+    [
+     "building",
+     "A house that lasts"
+    ]
+   ],
+   "start": 15,
+   "end": 30
+  },
+  {
+   "type": "icons",
+   "kicker": "Definition",
+   "title": "A policy defines",
+   "items": [
+    [
+     "book",
+     "What is taught"
+    ],
+    [
+     "people",
+     "Who is taught"
+    ],
+    [
+     "chalkboard",
+     "How it is taught"
+    ],
+    [
+     "check",
+     "The intended results"
+    ]
+   ],
+   "start": 30,
+   "end": 45
+  },
+  {
+   "type": "cards",
+   "kicker": "Why it matters",
+   "title": "What a policy does",
+   "items": [
+    [
+     "flag",
+     "Unifies the direction"
+    ],
+    [
+     "check",
+     "Sets quality and standards"
+    ],
+    [
+     "people",
+     "Protects values and identity"
+    ],
+    [
+     "chart",
+     "Trains the workers we need"
+    ],
+    [
+     "scales",
+     "Reduces inequality"
+    ]
+   ],
+   "start": 45,
+   "end": 60
+  },
+  {
+   "type": "steps",
+   "kicker": "Hard to find",
+   "title": "Searching for the policy",
+   "items": [
+    [
+     "computer",
+     "Ministry website: offline"
+    ],
+    [
+     "school",
+     "School principals"
+    ],
+    [
+     "building",
+     "Universities and offices"
+    ],
+    [
+     "person",
+     "Finally: a ministry official"
+    ]
+   ],
+   "start": 60,
+   "end": 75
+  },
+  {
+   "type": "icons",
+   "kicker": "The 2024 policy",
+   "title": "What it covers",
+   "items": [
+    [
+     "school",
+     "Early years to university"
+    ],
+    [
+     "lightbulb",
+     "Technical skills"
+    ],
+    [
+     "people",
+     "Special needs"
+    ],
+    [
+     "chalkboard",
+     "Teacher training"
+    ],
+    [
+     "document",
+     "Exams and quality"
+    ]
+   ],
+   "start": 75,
+   "end": 90
+  },
+  {
+   "type": "cards",
+   "kicker": "Five gaps",
+   "title": "What is missing",
+   "items": [
+    [
+     "robot",
+     "Low priority for tech and AI"
+    ],
+    [
+     "money",
+     "No clear funding sources"
+    ],
+    [
+     "chart",
+     "Weak link to the job market"
+    ],
+    [
+     "person",
+     "Student mental health"
+    ],
+    [
+     "lightbulb",
+     "Research and innovation"
+    ]
+   ],
+   "start": 90,
+   "end": 105
+  },
+  {
+   "type": "steps",
+   "kicker": "Recommendations",
+   "title": "What is needed",
+   "items": [
+    [
+     "computer",
+     "STEM, coding, digital skills"
+    ],
+    [
+     "money",
+     "A reliable budget"
+    ],
+    [
+     "chart",
+     "Skills for the next 10-20 years"
+    ],
+    [
+     "person",
+     "School counsellors"
+    ]
+   ],
+   "start": 105,
+   "end": 120
+  },
+  {
+   "type": "hero",
+   "icon": "school",
+   "kicker": "Conclusion",
+   "title": "Prepare the next generation",
+   "sub": "An important policy that needs strengthening",
+   "note": "Read the full article: maragmagazine.so",
+   "outro": true,
+   "start": 120,
+   "end": 135
+  }
+ ],
+ "music_variant": 0
+}

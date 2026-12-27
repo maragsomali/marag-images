@@ -1,0 +1,206 @@
+{
+ "issue": "Cadadka 15-aad · Jun 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "globe",
+   "kicker": "Dhaqan · C. Muumin",
+   "title": "Dal qalaad iyo da'yarta Soomaaliyeed",
+   "sub": "Qaybta 1aad: hiddaha, qaxa iyo qurbaha",
+   "note": "Gogoldhigga taxanaha",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "cards",
+   "kicker": "Asalka",
+   "title": "Islaam guun ah",
+   "items": [
+    [
+     "book",
+     "Islaamku wuxuu yimid ka hor Madiina"
+    ],
+    [
+     "globe",
+     "Hijradii Xabashida iyo Najaashi"
+    ],
+    [
+     "people",
+     "Reer miyi iyo beelo qabiil"
+    ],
+    [
+     "building",
+     "Magaalaysi dheeh sare ah"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "icons",
+   "kicker": "Doorka dawladda",
+   "title": "Dawladdu waa waayeelka dadka",
+   "items": [
+    [
+     "lock",
+     "Xuduudo iyo dekedo"
+    ],
+    [
+     "document",
+     "Baasaboor iyo dal-ku-gal"
+    ],
+    [
+     "eye",
+     "La socodka dhaqdhaqaaqa"
+    ],
+    [
+     "people",
+     "Ilaalinta nugulka"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "cards",
+   "kicker": "Qaran-jabka",
+   "title": "Burburka dawladda kadib",
+   "items": [
+    [
+     "warning",
+     "Dayac, hoog iyo halaag"
+    ],
+    [
+     "globe",
+     "Xuduudaha Kenya iyo Itoobiya"
+    ],
+    [
+     "building",
+     "Xeryaha Utange iyo Majengo, Mombasa"
+    ],
+    [
+     "people",
+     "Boqollaal kun oo qof"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "steps",
+   "kicker": "Qaxa",
+   "title": "Xeryahii ilaa qurbaha",
+   "items": [
+    [
+     "building",
+     "Xeryo qaxooti"
+    ],
+    [
+     "document",
+     "'Isboonsar' baan helay!"
+    ],
+    [
+     "globe",
+     "Yurub iyo Maraykan"
+    ],
+    [
+     "cross",
+     "Dad aan soo laaban"
+    ],
+    [
+     "clock",
+     "Dhadhaab iyo Xagar-dheer: weli jira"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "timeline",
+   "kicker": "Gumeysiga Ingiriiska",
+   "title": "Saamayn yar oo dhaqan",
+   "items": [
+    [
+     "1884",
+     "Ingiriisku Bariga Afrika ayuu yimid"
+    ],
+    [
+     "1938",
+     "Dugsi laga furay Berbera"
+    ],
+    [
+     "1958",
+     "Dugsiyo cusub oo waqooyiga"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "compare",
+   "kicker": "Afka iyo dhaqanka",
+   "title": "Soomaalida iyo dalal kale",
+   "left": {
+    "label": "Soomaalida",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Diidmo bulsho iyo diin",
+     "Halgankii Daraawiishta",
+     "Hal af shisheeye ma qaadan"
+    ]
+   },
+   "right": {
+    "label": "Dalal kale",
+    "icon": "globe",
+    "color": "red",
+    "points": [
+     "Kenya, Nigeria: Ingiriisi",
+     "Jabuuti, Ghana: Faransiis",
+     "Angola, Mozambique: dhaqan lumay"
+    ]
+   },
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "cards",
+   "kicker": "Dhaawac cusub",
+   "title": "Bulsho aan u diyaarsanayn",
+   "items": [
+    [
+     "person",
+     "Dhir-yaqaan: garo dhaawaca iyo sababta"
+    ],
+    [
+     "people",
+     "Waalidiin hab barbaarin lahaa"
+    ],
+    [
+     "globe",
+     "Badmaaxiin ka yar 1,000 qof"
+    ],
+    [
+     "cross",
+     "Haween la'aan: milan dhaqan"
+    ]
+   ],
+   "big": "100+",
+   "big_label": "sano oo Soomaali Yurub iyo Maraykan timid",
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "people",
+   "kicker": "Gunaanad",
+   "title": "Da'yarta qurbaha iyo dhaxalka",
+   "sub": "Diin iyo dhaqan u baahan ilaalin",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 2
+}

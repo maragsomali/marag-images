@@ -1,0 +1,216 @@
+{
+ "issue": "Caddadka 18aad · Sept 2026",
+ "short": "Bulsho · Dr. Baadiyow",
+ "url": "https://maragmagazine.so/cibaado-badan-akhlaaq-yar-maxaa-innaga-qaldan",
+ "pages": [
+  {
+   "kicker": "Bulsho · Diinta iyo dhaqanka",
+   "title": "Cibaado badan, akhlaaq yar: maxaa innaga qaldan?",
+   "blocks": [
+    {
+     "stats": [
+      [
+       "30+",
+       "sano oo burbur, colaad iyo dawlad-darro ah"
+      ],
+      [
+       "Kumanaan",
+       "Soomaali ah oo sannad walba u ambabaxa Xajka iyo Cumrada"
+      ],
+      [
+       "Malaayiin",
+       "qof oo ku nool gargaar bani'aadamnimo"
+      ]
+     ]
+    },
+    {
+     "card": [
+      "Su'aasha culus",
+      "Sidee bulsho si qoto dheer diinteeda ugu dhegan ay in ka badan soddon sano ugu jiri kartaa burbur, kala-qaybsanaan, saboolnimo iyo maamul-xumo? Hoggaamiyeyaashu marar badan waxay soo celiyeen dhaqankii horseeday burburka dawladda."
+     ],
+     "n": "?"
+    },
+    {
+     "h2": "Waxa muuqda iyo waxa ka dhalanaya"
+    },
+    {
+     "vs": {
+      "left": {
+       "label": "Muuqaalka diinta",
+       "color": "green",
+       "points": [
+        "Masaajid buuxa, safaf dheer",
+        "Soonka Ramadaanka iyo salaadaha",
+        "Xijaab si weyn loo ilaaliyo",
+        "Xaj iyo Cumro sannad kasta"
+       ]
+      },
+      "right": {
+       "label": "Xaaladda qaranka",
+       "color": "red",
+       "points": [
+        "Heshiis la'aan iyo colaad",
+        "Musuqmaasuq iyo dan gaar ah",
+        "Saboolnimo iyo gargaar",
+        "Dawlad aan shaqaynayn"
+       ]
+      }
+     }
+    },
+    {
+     "chips": [
+      "Dhul ballaaran iyo bad hodan ah",
+      "Xoolo badan iyo khayraad dabiici ah",
+      "Dad badan iyo goob istiraatiiji ah"
+     ]
+    },
+    {
+     "note": "Haddana marar badan nafteenna si ku filan uma quudin karno."
+    },
+    {
+     "questions": [
+      "Ma cibaado yar baa dhibka?",
+      "Mise cibaadada ayaan u fahannay dhammaad, halkii ay waddo ahaan lahayd?"
+     ]
+    }
+   ],
+   "caption": "🕌 Cibaado badan, akhlaaq yar: maxaa innaga qaldan? Dr. Cabduraxman Baadiyow wuxuu maqaalkan ku weydiinayaa su'aal culus: sidee bulsho diinteeda si qoto dheer ugu dhegan ay in ka badan 30 sano ugu jiri kartaa burbur, colaad iyo dawlad-darro?\n\nMasaajiddu way buuxaan, Ramadaanka waa la soomaa, kumanaan qofna sannad walba waxay u ambabaxaan Xajka iyo Cumrada. Haddana heshiis, caddaalad iyo dawlad shaqaynaysa lama gaarin, malaayiin qofna waxay ku nool yihiin gargaar, iyadoo dalku leeyahay dhul ballaaran, bad hodan ah iyo khayraad badan.\n\nQoraagu wuxuu isweydiinayaa: ma cibaado yar baa dhibka, mise waxaan cibaadada u fahannay dhammaad halkii ay ahayd waddo lagu dhiso qof iyo bulsho wanaagsan?\n\nMaqaalka oo dhamaystiran ka eeg faallada koowaad 👇\n\n#MajaladdaMarag #Caddadka18aad"
+  },
+  {
+   "kicker": "Islaamka · Iimaan, cibaado iyo akhlaaq",
+   "title": "Cibaadadu waa tababar nafeed, ma aha dhammaad",
+   "blocks": [
+    {
+     "cards": [
+      [
+       "Salaadda",
+       "Waa inay qofka ka reebto xumaanta iyo dulmiga."
+      ],
+      [
+       "Soonka",
+       "Waa inuu dhaliyo is-xakamayn iyo taqwo."
+      ],
+      [
+       "Sakada",
+       "Waa inay dhaliso naxariis iyo garasho bulsheed."
+      ],
+      [
+       "Xajka",
+       "Waa inuu xoojiyo walaaltinimo, sinnaan iyo isu-dulqaad."
+      ]
+     ]
+    },
+    {
+     "quote": "Cibaado aan akhlaaq dhalin waa sida caano la ruxay oo aan subag laga helin.",
+     "who": "Tusaalaha qoraaga (soo koobid)"
+    },
+    {
+     "vs": {
+      "left": {
+       "label": "Sida aan u cabbirno",
+       "color": "navy",
+       "points": [
+        "Inta jeer ee aan tukanno",
+        "Inta aan soomno",
+        "Inta Xaj iyo Cumro aan tagno"
+       ]
+      },
+      "right": {
+       "label": "Sida loo cabbiri lahaa",
+       "color": "blue",
+       "points": [
+        "Ma daacad baan nahay?",
+        "Ma caddaalad baan leenahay?",
+        "Ma nala aamini karaa?"
+       ]
+      }
+     }
+    },
+    {
+     "chips": [
+      "Qur'aan 68:4: Nabiga waxaa lagu ammaanay akhlaaqdiisa weyn",
+      "Qur'aan 3:110: ummadda khayrka ah waxay amartaa wanaagga, xumaantana way reebtaa"
+     ]
+    },
+    {
+     "card": [
+      "Diinta mise innaga?",
+      "Kan masaajidka kula safan ayaa berri xaqaaga qaadan kara. Qoraaga: dhibku ma aha Islaamka, waa farqiga u dhexeeya waxa aan rumaysannahay iyo waxa aan ku dhaqanno."
+     ],
+     "n": "!"
+    }
+   ],
+   "caption": "📿 Islaamku wuxuu ku dhisan yahay iimaan, cibaado iyo akhlaaq. Dr. Baadiyow wuxuu xusuusinayaa in cibaado kastaa tahay tababar nafeed: salaaddu waa inay xumaanta ka reebto, soonku is-xakamayn, sakadu naxariis, Xajkuna walaaltinimo iyo sinnaan.\n\nCibaado aan akhlaaq dhalin waxay la mid tahay caano la ruxay oo aan subag laga helin. Nabiga waxaa Qur'aanku ku ammaanay akhlaaqdiisa weyn, haddana badanaa diinnimadeenna waxaan ku cabbirnaa inta aan tukanno ama Xajinno, halkii aan isweydiin lahayn: ma daacad baan nahay, ma caddaalad baan leenahay?\n\nQoraagu wuxuu leeyahay: dhibku ma aha Islaamka, waa farqiga u dhexeeya waxa aan rumaysannahay iyo waxa aan ku dhaqanno.\n\nMaqaalka oo dhamaystiran ka eeg faallada koowaad 👇\n\n#MajaladdaMarag #Caddadka18aad"
+  },
+  {
+   "kicker": "Hoggaanka · Gunaanad",
+   "title": "Hoggaan iimaanka u beddela ficil iyo dawlad",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Arrinta",
+       "Kuma filna",
+       "Waxa loo baahan yahay"
+      ],
+      "colors": [
+       "navy",
+       "red",
+       "green"
+      ],
+      "rows": [
+       [
+        "Dadka",
+        "Dad badan oo cibaadaysta",
+        "Hoggaamiyeyaal akhlaaq leh"
+       ],
+       [
+        "Hay'adaha",
+        "Hay'ado badan",
+        "Hoggaan si caddaalad ah u shaqaysiiya"
+       ],
+       [
+        "Heshiisiinta",
+        "Shirar dib-u-heshiisiin",
+        "Hoggaan abuura cafis, caddaalad iyo kalsooni"
+       ],
+       [
+        "Khayraadka",
+        "Khayraad dabiici ah",
+        "Hoggaan u beddela horumar danta guud"
+       ]
+      ]
+     }
+    },
+    {
+     "h2": "Silsiladda hoggaanka dhabta ah"
+    },
+    {
+     "chips": [
+      "Iimaan → akhlaaq",
+      "Akhlaaq → ficil iyo daacadnimo",
+      "Ficil → hay'ado",
+      "Hay'ado → dawlad shaqaynaysa"
+     ]
+    },
+    {
+     "note": "Kursigu waa masuuliyad, awooddu waa amaano, hantida dadkuna waa xuquuq aan la taaban karin."
+    },
+    {
+     "questions": [
+      "Islaamku ma ina beddelay?",
+      "Cibaadadeennu ma inoo horseedaysaa badbaado adduun iyo aakhiro?"
+     ]
+    },
+    {
+     "author": {
+      "initials": "CB",
+      "name": "Dr. Cabduraxman Baadiyow",
+      "bio": "Aqoonyahan Soomaaliyeed, bare jaamacadeed iyo cilmi-baare ku takhasusay siyaasadda, taariikhda Islaamka iyo dowlad-dhiska; qoraa buugaag iyo maqaallo cilmiyeed badan."
+     }
+    }
+   ],
+   "caption": "🧭 Hoggaanka ayaa ah xiriirka naga maqan. Dr. Baadiyow wuxuu leeyahay Soomaaliya kuma filna dad badan oo cibaadaysta, hay'ado badan ama shirar dib-u-heshiisiin; waxay u baahan tahay hoggaamiyeyaal akhlaaq leh oo iimaanka u beddela akhlaaq, akhlaaqda ficil, ficilka hay'ado, hay'adahana dawlad shaqaynaysa.\n\nWuxuu ku baaqayaa in mudnaanta koowaad la siiyo raadinta hoggaan heer sare ah: kursigu waa masuuliyad, awooddu waa amaano, caddaaladduna waa waajib aan laga gorgortamin.\n\nGunaanad: su'aashu ma aha \"Ma Muslimiin baan nahay?\" ee waa \"Islaamku ma ina beddelay?\" Isbeddelku waxaa laga yaabaa inuu ka bilaabmo qalbiga qofka iyo akhlaaqda hoggaamiyaha, ee uusan ka bilaabman shir ama doorasho kale.\n\nMaqaalka oo dhamaystiran ka eeg faallada koowaad 👇\n\n#MajaladdaMarag #Caddadka18aad"
+  }
+ ]
+}

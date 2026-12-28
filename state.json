@@ -33,11 +33,13 @@
   "https://maragmagazine.so/maxaa-qofka-ku-riixa-guurka-qof-ajnabi-ah",
   "https://maragmagazine.so/soomaaliya-trump-firimbiga-mamnuucidda-garsoore-cartan-iyo-jiilka-cusub-ee-soomaalida",
   "https://maragmagazine.so/cibaado-badan-akhlaaq-yar-maxaa-innaga-qaldan",
-  "https://maragmagazine.so/qurxinta-magaaloyinka-mise-qurxinta-nolosha-banii-aadamka"
+  "https://maragmagazine.so/qurxinta-magaaloyinka-mise-qurxinta-nolosha-banii-aadamka",
+  "https://maragmagazine.so/dhallinyarada-iyo-dowladnimada-soomaaliya-jiil-fursad-la-aan-ah-iyo-heshiis-bulsho-oo-daci",
+  "https://maragmagazine.so/dheelliga-ilbaxnimada-aadanaha-qaybta-2aad"
  ],
- "last_posted_date": "2026-12-27",
+ "last_posted_date": "2026-12-28",
  "tiktok": {
-  "issue_url": "https://maragmagazine.so/cadadyo/cadadka-15-aad",
+  "issue_url": "https://maragmagazine.so/cadadyo/cadadka-14-aad",
   "issues_index": "https://maragmagazine.so/cadadyo",
   "articles_done": [
    "https://maragmagazine.so/dhibaatada-shaqo-laaanta-ee-dhallinyarada-puntland-ma-maamul-xumo-mise-moogaan-siyaasadeed",
@@ -101,11 +103,14 @@
    "https://maragmagazine.so/qaadka-iyo-saamayntiisa-bulshada-dhibaatada-taagan-iyo-baahida-wacyigelineed-qaybta-3-aad",
    "https://maragmagazine.so/dhan-mise-dhimman-siyaasadda-waxbarashada-puntland-qaybta-1-aad",
    "https://maragmagazine.so/dastuur-mise-hoggaamiye-marka-hayaduhu-daciifaan-oo-taladu-ku-ururto-hal-qof",
-   "https://maragmagazine.so/dal-qalaad-iyo-dayarta-soomaaliyeed-dugulka-soomaali-baad-mooddaa-misna-waa-duul-kale-qaybtii-1-aad"
+   "https://maragmagazine.so/dal-qalaad-iyo-dayarta-soomaaliyeed-dugulka-soomaali-baad-mooddaa-misna-waa-duul-kale-qaybtii-1-aad",
+   "https://maragmagazine.so/soomaaliya-iyo-jamhuuriyadda-saddexaad-burbur-mise-bislaansho-siyaasadeed-dowladnimada-iyo-dabeecadda-khilaafka",
+   "https://maragmagazine.so/xaaji-faarax-oomaar-ileeye-1879-1949-waddani-adag-iyo-qareenkii-ugu-horreeyay-ee-soomaaliyeed",
+   "https://maragmagazine.so/siyaasadda-daboolidda-qarashaadka-adeegga-caafimaadka-puntland-gorfeyn"
   ],
   "next_file_index": 1,
   "rule": "Main track starts at issue 19 and goes DOWN (19, 18, 17 ... 1). PRIORITY: when a new issue is published (usually around the 28th), switch videos to that new issue until all its articles are done (about 4 days at 3/day), then return to the main track where it stopped. Never repeat an article already in articles_done; skip such articles (issue 1 articles 1-4 are already done).",
-  "main_issue_number": 15,
+  "main_issue_number": 14,
   "priority_issue_url": null,
   "direction": "down",
   "prepared_for": "2026-12-24",
@@ -115,9 +120,9 @@
    "tiktok/c15-a02.mp4"
   ],
   "last_videos": [
-   "tiktok/c15-a09.mp4",
-   "tiktok/c15-a10.mp4",
-   "tiktok/c15-a11.mp4"
+   "tiktok/c15-a12.mp4",
+   "tiktok/c14-a02.mp4",
+   "tiktok/c14-a03.mp4"
   ]
  },
  "latest_issue_number": 20,

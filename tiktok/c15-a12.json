@@ -1,0 +1,200 @@
+{
+ "issue": "Cadadka 15-aad · Jun 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "flag",
+   "kicker": "Siyaasad · C. Dheere",
+   "title": "Jamhuuriyadda Saddexaad: burbur mise bislaansho?",
+   "sub": "Dowladnimada iyo dabeecadda khilaafka",
+   "note": "Khilaaf kastaa ma burbur baa?",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "icons",
+   "kicker": "Muranka maanta",
+   "title": "Waxa dooddu ka dhalato",
+   "items": [
+    [
+     "ballot",
+     "Doorashooyinka"
+    ],
+    [
+     "scales",
+     "Kala wareejinta awoodda"
+    ],
+    [
+     "document",
+     "Heshiisyo aan dhammaystirnayn"
+    ],
+    [
+     "warning",
+     "Kalsooni darro"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "steps",
+   "kicker": "Dowlad-dhisku waa geeddi-socod",
+   "title": "Ma aha hal mar",
+   "items": [
+    [
+     "people",
+     "Muranno siyaasadeed"
+    ],
+    [
+     "warning",
+     "Dib-u-dhacyo"
+    ],
+    [
+     "scales",
+     "Loollan awoodeed"
+    ],
+    [
+     "check",
+     "Dib-u-heshiisiin"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "cards",
+   "kicker": "Charles Tilly",
+   "title": "Dagaalka iyo dowladda",
+   "items": [
+    [
+     "book",
+     "\"War made the state, and the state made war\""
+    ],
+    [
+     "money",
+     "Canshuur joogto ah"
+    ],
+    [
+     "flag",
+     "Ciidan rasmi ah"
+    ],
+    [
+     "building",
+     "Hay'ado maamul"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "compare",
+   "kicker": "Fahan sax ah",
+   "title": "Tilly muxuu ula jeeday?",
+   "left": {
+    "label": "Ma aha",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "Talo ah in dagaal la maro",
+     "Rabshad lagu dhiso dowlad",
+     "Sawir qurxin dowladaha"
+    ]
+   },
+   "right": {
+    "label": "Waa",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Sharaxaad taariikhi ah",
+     "Maanta: heshiis siyaasadeed",
+     "Hay'ado loo dhan yahay"
+    ]
+   },
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "cards",
+   "kicker": "Casharrada taariikhda",
+   "title": "Jamhuuriyadahoodu ma dhiman",
+   "items": [
+    [
+     "warning",
+     "Kenya: rabshadihii doorashada 2007"
+    ],
+    [
+     "building",
+     "Lubnaan: muddo madaxweyne la'aan"
+    ],
+    [
+     "globe",
+     "Talyaani: dowlado had iyo jeer dhaca"
+    ],
+    [
+     "check",
+     "Hay'adihii iyo heshiiskii guud way sii jireen"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "steps",
+   "kicker": "Dulqaadka hay'adaha",
+   "title": "Institutional patience",
+   "items": [
+    [
+     "cross",
+     "Guuldarro ma aha burbur nidaam"
+    ],
+    [
+     "scales",
+     "Isbeddel gudaha nidaamka"
+    ],
+    [
+     "flag",
+     "Dowladnimada ayaa ka weyn danaha kooxda"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "icons",
+   "kicker": "Huntington iyo Fukuyama",
+   "title": "Hay'aduhu si tartiib ah ayay u bislaadaan",
+   "items": [
+    [
+     "clock",
+     "Waqti ku filan"
+    ],
+    [
+     "people",
+     "Dulqaad siyaasadeed"
+    ],
+    [
+     "document",
+     "Heshiisyo soo noqnoqda"
+    ],
+    [
+     "building",
+     "Hay'ado waara"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "building",
+   "kicker": "Gunaanad",
+   "title": "Guushu waa maareynta khilaafka",
+   "sub": "Ma aha maqnaanshihiisa",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 0
+}

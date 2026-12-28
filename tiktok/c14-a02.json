@@ -1,0 +1,192 @@
+{
+ "issue": "Cadadka 14-aad · May 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "gavel",
+   "kicker": "Taariikh · Dr. Baadiyow",
+   "title": "Xaaji Faarax Oomaar Ileeye",
+   "sub": "Waddani adag iyo qareenkii ugu horreeyay ee Soomaaliyeed",
+   "note": "1879 - 1949",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "timeline",
+   "kicker": "Waxbarashadii",
+   "title": "Hagal ilaa Cadan",
+   "items": [
+    [
+     "1879",
+     "Ku dhashay Hagal, gobolka Saaxil"
+    ],
+    [
+     "1886",
+     "Berbera: 11-kii arday ee ugu horreeyay"
+    ],
+    [
+     "1891",
+     "Cadan: Dugsiga Kaniisadda Mary"
+    ],
+    [
+     "1904",
+     "Dalka ku soo laabtay, 25 jir"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "compare",
+   "kicker": "Camel Corps",
+   "title": "Sinnaan ayuu dalbaday",
+   "left": {
+    "label": "Su'aasha",
+    "icon": "money",
+    "color": "blue",
+    "points": [
+     "Mushaharka askari madow",
+     "Hoyga askari madow",
+     "Maxaa la siinayaa?"
+    ]
+   },
+   "right": {
+    "label": "Jawaabtiisa",
+    "icon": "scales",
+    "color": "green",
+    "points": [
+     "La mid kan caddaanka",
+     "Shaqo laga hakiyey",
+     "1911: waa laga eryay"
+    ]
+   },
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "cards",
+   "kicker": "Aligarh, Hindiya",
+   "title": "Cilmiga sharciga",
+   "items": [
+    [
+     "school",
+     "Jaamacadda Muslimiinta ee Aligarh"
+    ],
+    [
+     "people",
+     "Gandhi, Nehru iyo Jinnah"
+    ],
+    [
+     "lightbulb",
+     "Iska caabbin aan rabshad lahayn"
+    ],
+    [
+     "book",
+     "Al-Afghani, Arslan, Zaghloul"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "icons",
+   "kicker": "Qareenkii ugu horreeyay",
+   "title": "Ku laabashadii Hargeysa",
+   "items": [
+    [
+     "gavel",
+     "Soomaaligii ugu horreeyay ee sharci barta"
+    ],
+    [
+     "building",
+     "Xafiiskii qareennimo ee ugu horreeyay"
+    ],
+    [
+     "scales",
+     "Difaaca xuquuqda dadka"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "steps",
+   "kicker": "Cadan iyo London",
+   "title": "Bulshada rayidka",
+   "items": [
+    [
+     "building",
+     "1925: u guuray Cadan"
+    ],
+    [
+     "people",
+     "Ururka Islaamiga ah ee Soomaalida"
+    ],
+    [
+     "megaphone",
+     "London: khudbado iyo maqaallo"
+    ],
+    [
+     "flag",
+     "1938: afhayeen, dalka ku laabtay"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "steps",
+   "kicker": "Masaafurin",
+   "title": "Qiimihii halganka",
+   "items": [
+    [
+     "lock",
+     "Jasiiradda Socotra ilaa 1945"
+    ],
+    [
+     "warning",
+     "Caafimaad liita"
+    ],
+    [
+     "globe",
+     "Harar: lix bilood"
+    ],
+    [
+     "building",
+     "Hargeysa: halgan ilaa geeri"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "cards",
+   "kicker": "Erayadiisii ugu dambeeyay",
+   "title": "Farriin midnimo",
+   "items": [
+    [
+     "flag",
+     "\"Dalkaygu aad buu u yar yahay si aan dadkiisa loo kala qaybin karin\""
+    ],
+    [
+     "people",
+     "Cashar u ah jiilka maanta"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "flag",
+   "kicker": "Gunaanad",
+   "title": "Dhaxal adkaysi, geesinimo iyo caddaalad",
+   "sub": "Halyey mudan in la xasuusto",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 1
+}

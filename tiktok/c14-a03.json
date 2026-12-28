@@ -1,0 +1,196 @@
+{
+ "issue": "Cadadka 14-aad · May 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "money",
+   "kicker": "Caafimaad · C. C. Soofe",
+   "title": "Lacagaynta adeegga caafimaadka Puntland",
+   "sub": "Gorfeyn siyaasadda cusub",
+   "note": "Golaha wasiirada ayaa ansixiyey",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "cards",
+   "kicker": "Sababta",
+   "title": "Maxaa keenay siyaasadda?",
+   "items": [
+    [
+     "chart",
+     "Taageerada deeq-bixiyeyaasha oo hoos u dhacday"
+    ],
+    [
+     "building",
+     "Wada shaqaynta dowladda dhexe oo yaraatay"
+    ],
+    [
+     "money",
+     "Baahi dhaqaale oo gudaha ka timaada"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "compare",
+   "kicker": "Waxa ay dhigayso",
+   "title": "Bilaash iyo lacag",
+   "left": {
+    "label": "Bilaash",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Tallaalka",
+     "Daryeelka dhalmada",
+     "Qorsheynta qoyska"
+    ]
+   },
+   "right": {
+    "label": "Khidmad (user fees)",
+    "icon": "money",
+    "color": "red",
+    "points": [
+     "Heerka labaad",
+     "Heerka saddexaad",
+     "Suurtagal: heer kasta"
+    ]
+   },
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "compare",
+   "kicker": "Iska-hor-imaad",
+   "title": "Laba aragti oo is khilaafsan",
+   "left": {
+    "label": "UHC",
+    "icon": "people",
+    "color": "blue",
+    "points": [
+     "Caafimaad dadka wada gaara",
+     "Culays dhaqaale la'aan"
+    ]
+   },
+   "right": {
+    "label": "Khidmadda bukaanka",
+    "icon": "money",
+    "color": "red",
+    "points": [
+     "Lacag toos ah oo korodha",
+     "Saboolku way imaan waayaan"
+    ]
+   },
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "cards",
+   "kicker": "Goldaloolooyin",
+   "title": "Waxa ka maqan",
+   "items": [
+    [
+     "person",
+     "Lama qeexin cidda sabool ah"
+    ],
+    [
+     "building",
+     "Xarumaha yaryar ma heli karaan dakhli"
+    ],
+    [
+     "document",
+     "Khidmadaha iyo habraacyadu ma cadda"
+    ],
+    [
+     "chart",
+     "Xog iyo cilmi-baaris yar"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "icons",
+   "kicker": "Khatar kale",
+   "title": "Hirgelin iyo maamul",
+   "items": [
+    [
+     "eye",
+     "Dabagal la'aan"
+    ],
+    [
+     "megaphone",
+     "Cabasho bukaan ma jirto"
+    ],
+    [
+     "building",
+     "Ku wareejin shirkado gaar ah (PPP)"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "steps",
+   "kicker": "Talooyinka 1",
+   "title": "Ilo kale oo dhaqaale",
+   "items": [
+    [
+     "chart",
+     "Kordhi miisaaniyadda caafimaadka"
+    ],
+    [
+     "warning",
+     "Canshuur: qaad, sigaar, tubaako"
+    ],
+    [
+     "people",
+     "Caymis bulsho"
+    ],
+    [
+     "money",
+     "0.01-0.05% lacagaha danabaysan"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "steps",
+   "kicker": "Talooyinka 2",
+   "title": "Hagaajinta nidaamka",
+   "items": [
+    [
+     "building",
+     "Xarumo yar oo tayo leh"
+    ],
+    [
+     "globe",
+     "Ambulance iyo gargaar degdeg"
+    ],
+    [
+     "document",
+     "Caymis shaqaale oo qasab ah"
+    ],
+    [
+     "eye",
+     "Xafiis dabagal iyo cabasho"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "scales",
+   "kicker": "Gunaanad",
+   "title": "Caafimaad loo siman yahay",
+   "sub": "Khidmaddu ma aha xal buuxa",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 2
+}

@@ -1,0 +1,204 @@
+{
+ "issue": "Issue 18 · Sept 2026",
+ "short": "Society · M. M. Nurre",
+ "url": "https://maragmagazine.so/dheelliga-ilbaxnimada-aadanaha-qaybta-2aad",
+ "pages": [
+  {
+   "kicker": "Philosophy · Part 2",
+   "title": "The Asymmetry of Civilisation: power before wisdom",
+   "blocks": [
+    {
+     "stats": [
+      [
+       "3",
+       "pillars: knowledge, power and ethics"
+      ],
+      [
+       "1",
+       "disease: the gap between power and wisdom"
+      ],
+      [
+       "Part 2",
+       "of the Asymmetry of Civilisation series"
+      ]
+     ]
+    },
+    {
+     "h2": "A pattern that keeps repeating"
+    },
+    {
+     "timeline": [
+      [
+       "Fire",
+       "We lit it",
+       "Before we fully understood how to control it."
+      ],
+      [
+       "Iron",
+       "We forged it",
+       "Before we agreed on the limits of its use."
+      ],
+      [
+       "Atom",
+       "We split it",
+       "Yet the world still lives in fear of nuclear weapons.",
+       true
+      ],
+      [
+       "AI",
+       "Artificial minds",
+       "Their power grows daily while ethics and law lag behind.",
+       true
+      ]
+     ]
+    },
+    {
+     "quote": "Every civilisation stands on knowledge, power and ethics; its survival depends on how the three balance, not on any one of them alone.",
+     "who": "The principle of the Asymmetry of Civilisation (paraphrased)"
+    },
+    {
+     "card": [
+      "The problem is not technology",
+      "These are not isolated events. The deepest problem is the speed at which technology grows compared with the speed at which wisdom and ethics grow."
+     ],
+     "n": "!"
+    }
+   ],
+   "caption": "We lit fire before we could control it, split the atom before we could escape nuclear fear, and now build AI while ethics lags. Mansuur Mukhtaar Nurre's 'Asymmetry of Civilisation': power keeps outrunning wisdom.\n\nFull article in the first reply 👇\n\n#MaragMagazine"
+  },
+  {
+   "kicker": "Three pillars · Speed",
+   "title": "Knowledge, power and ethics do not grow at the same pace",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Pillar",
+       "What it is",
+       "The question it answers"
+      ],
+      "colors": [
+       "navy",
+       "blue",
+       "green"
+      ],
+      "rows": [
+       [
+        "Knowledge",
+        "Science, experience, research",
+        "What do we know?"
+       ],
+       [
+        "Power",
+        "Technology, economy, industry, weapons",
+        "What can we do?"
+       ],
+       [
+        "Ethics",
+        "The principles that guide the other two",
+        "What ought we to do?"
+       ]
+      ]
+     }
+    },
+    {
+     "vs": {
+      "left": {
+       "label": "Grows fast",
+       "color": "blue",
+       "points": [
+        "Knowledge keeps expanding",
+        "Each discovery breeds new tools",
+        "Power grows out of knowledge"
+       ]
+      },
+      "right": {
+       "label": "Grows slowly",
+       "color": "red",
+       "points": [
+        "Ethics",
+        "Needs time and debate",
+        "Experience, sometimes pain"
+       ]
+      }
+     }
+    },
+    {
+     "h2": "Symptoms of the imbalance"
+    },
+    {
+     "chips": [
+      "More weapons",
+      "Rising pollution",
+      "Environmental destruction",
+      "One decision can harm millions",
+      "Greater power to destroy"
+     ]
+    },
+    {
+     "note": "The imbalance is rarely visible in advance; its consequences always are."
+    },
+    {
+     "card": [
+      "Where civilisation gets stuck",
+      "Civilisation often reaches a point where it holds power it is not yet mature enough to manage. The power to create grows, and so does the power to destroy."
+     ],
+     "n": "!"
+    }
+   ],
+   "caption": "Knowledge asks what we know, power what we can do, ethics what we ought to do. Knowledge and power race ahead; ethics needs time, debate and sometimes pain. The result: more weapons, pollution and power to destroy.\n\nFull article in the first reply 👇\n\n#MaragMagazine"
+  },
+  {
+   "kicker": "Disease vs symptoms · Conclusion",
+   "title": "Don't just fight the symptoms; treat the disease",
+   "blocks": [
+    {
+     "vs": {
+      "left": {
+       "label": "Symptoms (what we see)",
+       "color": "red",
+       "points": [
+        "Nuclear weapons",
+        "Climate change",
+        "Artificial intelligence"
+       ]
+      },
+      "right": {
+       "label": "The disease (the cause)",
+       "color": "green",
+       "points": [
+        "The gap between power and wisdom",
+        "Each threat is a new face of the same illness"
+       ]
+      }
+     }
+    },
+    {
+     "card": [
+      "The mistake in our debate",
+      "We keep naming the next threat, but rarely ask why such threats keep arising from within civilisation itself. The answer cannot be fighting each danger separately."
+     ],
+     "n": "!"
+    },
+    {
+     "quote": "If your horses fall ill and you treat the donkey, the cure will never arrive.",
+     "who": "Somali verse cited by the author (paraphrased)"
+    },
+    {
+     "questions": [
+      "Do our greatest dangers come from imbalance within civilisation?",
+      "If so, is this a general law of why power becomes an existential threat?"
+     ]
+    },
+    {
+     "author": {
+      "initials": "MN",
+      "name": "Mansuur Mukhtaar Nurre (Garyaqaan Masalasheege)",
+      "bio": "Writer and commentator on society, politics and the philosophy of human civilisation; he publishes a series of analytical essays."
+     }
+    }
+   ],
+   "caption": "Nuclear arms, climate change, AI: symptoms, not the disease, argues Nurre. The disease is the gap between power and wisdom; fighting each threat alone fails. Somali verse: don't treat the donkey for the horse's illness.\n\nFull article in the first reply 👇\n\n#MaragMagazine"
+  }
+ ]
+}

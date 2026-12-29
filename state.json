@@ -1,6 +1,6 @@
 {
- "issue": "Caddadka 18 aad",
- "issue_url": "https://maragmagazine.so/cadadyo/cadadka-18-caddadka-18-aad",
+ "issue": "Cadadka 17-aad",
+ "issue_url": "https://maragmagazine.so/cadadyo/cadadka-17-aad",
  "articles_done": [
   "https://maragmagazine.so/quwadda-soo-koraysa-tan-talada-haysa-qaybta-2aad",
   "https://maragmagazine.so/kalsoonida-bangiyada-soomaaliya-xatooyada-gudaha-iyo-daldaloollooyinka-maamulka-maaliyadee",
@@ -35,9 +35,11 @@
   "https://maragmagazine.so/cibaado-badan-akhlaaq-yar-maxaa-innaga-qaldan",
   "https://maragmagazine.so/qurxinta-magaaloyinka-mise-qurxinta-nolosha-banii-aadamka",
   "https://maragmagazine.so/dhallinyarada-iyo-dowladnimada-soomaaliya-jiil-fursad-la-aan-ah-iyo-heshiis-bulsho-oo-daci",
-  "https://maragmagazine.so/dheelliga-ilbaxnimada-aadanaha-qaybta-2aad"
+  "https://maragmagazine.so/dheelliga-ilbaxnimada-aadanaha-qaybta-2aad",
+  "https://maragmagazine.so/fashilka-calmaaniyadda-ee-dalalka-muslimiinta-qaybtii-5aad",
+  "https://maragmagazine.so/yaa-hortaagan-dawladnimo-ka-hana-qaadda-dhul-udug-puntland-qaybta-1-aad"
  ],
- "last_posted_date": "2026-12-28",
+ "last_posted_date": "2026-12-29",
  "tiktok": {
   "issue_url": "https://maragmagazine.so/cadadyo/cadadka-14-aad",
   "issues_index": "https://maragmagazine.so/cadadyo",
@@ -106,7 +108,10 @@
    "https://maragmagazine.so/dal-qalaad-iyo-dayarta-soomaaliyeed-dugulka-soomaali-baad-mooddaa-misna-waa-duul-kale-qaybtii-1-aad",
    "https://maragmagazine.so/soomaaliya-iyo-jamhuuriyadda-saddexaad-burbur-mise-bislaansho-siyaasadeed-dowladnimada-iyo-dabeecadda-khilaafka",
    "https://maragmagazine.so/xaaji-faarax-oomaar-ileeye-1879-1949-waddani-adag-iyo-qareenkii-ugu-horreeyay-ee-soomaaliyeed",
-   "https://maragmagazine.so/siyaasadda-daboolidda-qarashaadka-adeegga-caafimaadka-puntland-gorfeyn"
+   "https://maragmagazine.so/siyaasadda-daboolidda-qarashaadka-adeegga-caafimaadka-puntland-gorfeyn",
+   "https://maragmagazine.so/qaadka-iyo-saamayntiisa-bulshada-dhibaatada-taagan-iyo-baahida-wacyigelineed-qaybta-2-aad",
+   "https://maragmagazine.so/yaan-suleekho-kaa-dhiman",
+   "https://maragmagazine.so/jiil-dhaxli-doona-burbur-mise-yagleeli-doona-jamhuuriyad-godoonka-siyaasadeed-ee-dhallinyarada-iyo-loolanka-fog-ee-qaran-dhiska-soomaaliya"
   ],
   "next_file_index": 1,
   "rule": "Main track starts at issue 19 and goes DOWN (19, 18, 17 ... 1). PRIORITY: when a new issue is published (usually around the 28th), switch videos to that new issue until all its articles are done (about 4 days at 3/day), then return to the main track where it stopped. Never repeat an article already in articles_done; skip such articles (issue 1 articles 1-4 are already done).",
@@ -120,20 +125,21 @@
    "tiktok/c15-a02.mp4"
   ],
   "last_videos": [
-   "tiktok/c15-a12.mp4",
-   "tiktok/c14-a02.mp4",
-   "tiktok/c14-a03.mp4"
+   "tiktok/c14-a04.mp4",
+   "tiktok/c14-a05.mp4",
+   "tiktok/c14-a06.mp4"
   ]
  },
  "latest_issue_number": 20,
  "issues_index": "https://maragmagazine.so/cadadyo",
  "infographics": {
   "rule": "Start at issue 20. When the current issue is finished: if a newer issue (> latest_issue_number) exists, take it; otherwise go DOWN to the next lower issue not yet finished (19, 18, ...).",
-  "current_issue_number": 18,
-  "issue_url": "https://maragmagazine.so/cadadyo/cadadka-18-caddadka-18-aad",
+  "current_issue_number": 17,
+  "issue_url": "https://maragmagazine.so/cadadyo/cadadka-17-aad",
   "issues_finished": [
    20,
-   19
+   19,
+   18
   ]
  }
 }

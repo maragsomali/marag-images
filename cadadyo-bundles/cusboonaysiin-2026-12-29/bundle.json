@@ -1,0 +1,29 @@
+{
+ "authors_new": [],
+ "articles": [],
+ "files": {
+  "cabdirisaaq-cabdullaahi-xagaa.jpg": {
+   "bytes": 54152,
+   "sha256": "d5f32c50ece81752f5911ca392aa7b47c2e3c7097e5a0f68696479d542e6901d"
+  },
+  "khilaafaadka-siyaasadeed.jpg": {
+   "bytes": 592700,
+   "sha256": "5534df23eca8f4a95303dca7ff07ddddc84ce6c00aa370c13f92eb670026098a"
+  }
+ },
+ "updates": {
+  "authors": [
+   {
+    "slug": "cabdirisaaq-cabdullaahi-xagaa",
+    "photo": "cabdirisaaq-cabdullaahi-xagaa.jpg",
+    "bio": "Cabdirisaaq Cabdullaahi Xagaa (Abdirizak Abdullahi Hagaa) waa aqoonyahan iyo siyaasi reer Puntland ah oo ku dhashay Boosaaso, waxbarashadiisa sarena ku soo qaatay dalalka Hindiya iyo Ingiriiska (UK), isagoo hadda diyaarinaya shahaadada Ph.D.-da (Ph.D. Candidate). Wuxuu in ka badan 20 sano la soo shaqeeyay hay'adaha Qaramada Midoobay sida UNICEF, wuxuuna sidoo kale soo noqday Wasiirka Wasaaradda Kalluumaysiga iyo Khayraadka Badda ee Puntland (2024–2026), halkaas oo uu ka hirgeliyay xeerar lagu ilaalinayo khayraadka badda."
+   }
+  ],
+  "articles": [
+   {
+    "slug": "khilaafaadka-siyaasadeed-ee-soomaaliya-xalalka-suurtogalka-ah-iyo-khatarta-ku-gedaaman-daw",
+    "image": "khilaafaadka-siyaasadeed.jpg"
+   }
+  ]
+ }
+}

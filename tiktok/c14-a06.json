@@ -1,0 +1,200 @@
+{
+ "issue": "Cadadka 14-aad · May 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "people",
+   "kicker": "Siyaasad · Dr. M. A. Maxamuud",
+   "title": "Jiil dhaxli doona burbur mise yagleeli doona jamhuuriyad?",
+   "sub": "Go'doonka siyaasadeed ee dhallinyarada",
+   "note": "Aamusnaantoodu waa farriin",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "icons",
+   "kicker": "Nabarrada muuqda",
+   "title": "Waxa laga hadlo",
+   "items": [
+    [
+     "warning",
+     "Amniga koonfurta"
+    ],
+    [
+     "building",
+     "Federaal aan dhammaystirnayn"
+    ],
+    [
+     "scales",
+     "Xiisadda Muqdisho iyo maamullada"
+    ],
+    [
+     "ballot",
+     "Shaki doorasho"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "cards",
+   "kicker": "Political Alienation",
+   "title": "Halka uu ka dhashay",
+   "items": [
+    [
+     "chart",
+     "Farqiga rajada iyo xaqiiqada"
+    ],
+    [
+     "building",
+     "Fashil hay'adeed"
+    ],
+    [
+     "money",
+     "Musuqmaasuq caadi noqday"
+    ],
+    [
+     "people",
+     "Qabiil iyo kooxaysi"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "steps",
+   "kicker": "Meerto is-quudisa",
+   "title": "30+ sano",
+   "items": [
+    [
+     "warning",
+     "Maamulku wuu xumaadaa"
+    ],
+    [
+     "person",
+     "Dadka wanaagsan way ka fariistaan"
+    ],
+    [
+     "cross",
+     "Kuwa liita ayaa buuxiya"
+    ],
+    [
+     "chart",
+     "Maamulku wuu ka sii daraa"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "compare",
+   "kicker": "Calaamad mise cudur?",
+   "title": "Xal meel aan jirin",
+   "left": {
+    "label": "Calaamadaha",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "Kooto dhallinyaro",
+     "La-tashi iyo shaqaalaysiin",
+     "Hadal baraha bulshada"
+    ]
+   },
+   "right": {
+    "label": "Cudurka dhabta ah",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Dareen waxtar-la'aan",
+     "Miis go'aan oo aan dhab ahayn",
+     "Jiil nidaamka beddela"
+    ]
+   },
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "cards",
+   "kicker": "Saddexda dood",
+   "title": "Maxay dhallinyaradu ogaadaan?",
+   "items": [
+    [
+     "scales",
+     "Kala sooc siyaasadda iyo siyaasiyiinta"
+    ],
+    [
+     "lightbulb",
+     "Tamarta u jihee waxa aad qaban karto"
+    ],
+    [
+     "flag",
+     "Firaaqu waa fursad hoggaan"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "icons",
+   "kicker": "Jiilka aasaasayaasha",
+   "title": "Way nool yihiin maanta",
+   "items": [
+    [
+     "school",
+     "Fasallada Muqdisho, Hargeysa, Garoowe"
+    ],
+    [
+     "globe",
+     "Qurbaha: Minneapolis, London, Nairobi"
+    ],
+    [
+     "money",
+     "Ganacsiyo yaryar"
+    ],
+    [
+     "chalkboard",
+     "Macallimiin dadaal badan"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "cards",
+   "kicker": "Loolanka fog",
+   "title": "Rwanda, Georgia, Estonia, Botswana",
+   "items": [
+    [
+     "school",
+     "Maalgashi waxbarasho"
+    ],
+    [
+     "check",
+     "Kartida (merit) oo hay'ad laga dhigay"
+    ],
+    [
+     "building",
+     "Hay'ado ka cimri dheer hoggaamiyaha"
+    ],
+    [
+     "clock",
+     "Khasaare dhow, faa'iido fog"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "building",
+   "kicker": "Gunaanad",
+   "title": "Dawladnimada lama dhaxlo, waa la dhisaa",
+   "sub": "Ha xagal-daacinnina jiilka soo koraya",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 2
+}

@@ -1,0 +1,182 @@
+{
+ "issue": "Issue 14 · May 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "warning",
+   "kicker": "Society · Dr. Abdinaasir",
+   "title": "Khat: body, family and economy",
+   "sub": "The ongoing harm and the need for awareness (Part 2)",
+   "note": "Cathinone: the brain stimulant",
+   "start": 0,
+   "end": 15
+  },
+  {
+   "type": "icons",
+   "kicker": "Digestion and mouth",
+   "title": "Tannins: 7-14% of the leaf",
+   "items": [
+    [
+     "warning",
+     "Constipation and haemorrhoids"
+    ],
+    [
+     "cross",
+     "Oral cancer"
+    ],
+    [
+     "clock",
+     "Loss of appetite, false fullness"
+    ]
+   ],
+   "start": 15,
+   "end": 30
+  },
+  {
+   "type": "dots",
+   "kicker": "Sana'a University, Yemen",
+   "title": "Gums and teeth",
+   "total": 100,
+   "highlight": 35,
+   "big": "35%",
+   "big_label": "of khat chewers have swollen gums, against 8% of non-chewers",
+   "items": [
+    "Gum swelling and broken teeth"
+   ],
+   "item_icon": "person",
+   "start": 30,
+   "end": 45
+  },
+  {
+   "type": "cards",
+   "kicker": "Heart and family",
+   "title": "More harm",
+   "items": [
+    [
+     "warning",
+     "High blood pressure, faster heart rate"
+    ],
+    [
+     "people",
+     "Lower fertility and sex drive"
+    ],
+    [
+     "person",
+     "Mothers producing less milk"
+    ],
+    [
+     "cross",
+     "Weak, anaemic babies"
+    ]
+   ],
+   "start": 45,
+   "end": 60
+  },
+  {
+   "type": "steps",
+   "kicker": "In a single session",
+   "title": "Three stages",
+   "items": [
+    [
+     "lightbulb",
+     "Euphoria: false joy (after 3.5 hours)"
+    ],
+    [
+     "warning",
+     "Tension: hunting for money"
+    ],
+    [
+     "clock",
+     "Gloom: regret and brooding"
+    ]
+   ],
+   "start": 60,
+   "end": 75
+  },
+  {
+   "type": "cards",
+   "kicker": "Time lost",
+   "title": "Chewing noon to midnight",
+   "big": "50,400",
+   "big_label": "hours lost over 20 years",
+   "items": [
+    [
+     "clock",
+     "7.2 hours a day"
+    ],
+    [
+     "clock",
+     "210 hours a month"
+    ],
+    [
+     "clock",
+     "2,520 hours a year"
+    ]
+   ],
+   "start": 75,
+   "end": 90
+  },
+  {
+   "type": "cards",
+   "kicker": "The weight of khat",
+   "title": "320 g a day (4 bundles)",
+   "big": "2.3 tonnes",
+   "big_label": "of khat chewed in 20 years",
+   "items": [
+    [
+     "chart",
+     "9,600 g a month"
+    ],
+    [
+     "chart",
+     "115,200 g a year"
+    ],
+    [
+     "money",
+     "Money and assets lost"
+    ]
+   ],
+   "start": 90,
+   "end": 105
+  },
+  {
+   "type": "compare",
+   "kicker": "Myths and facts",
+   "title": "What people claim",
+   "left": {
+    "label": "Claim",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "\"Food of saints\"",
+     "The Quran never banned it",
+     "It does no harm"
+    ]
+   },
+   "right": {
+    "label": "Fact",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Whatever harms is forbidden",
+     "Lice and disease",
+     "Pesticides and cancer risk"
+    ]
+   },
+   "start": 105,
+   "end": 120
+  },
+  {
+   "type": "hero",
+   "icon": "check",
+   "kicker": "Conclusion",
+   "title": "Health is a crown money can't buy",
+   "sub": "Awareness, faith and clear thinking",
+   "note": "Read the full article: maragmagazine.so",
+   "outro": true,
+   "start": 120,
+   "end": 135
+  }
+ ],
+ "music_variant": 0
+}

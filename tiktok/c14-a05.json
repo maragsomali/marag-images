@@ -1,0 +1,200 @@
+{
+ "issue": "Cadadka 14-aad · May 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "book",
+   "kicker": "Suugaan · M. C. Hoorri",
+   "title": "Yaan Suleekho kaa dhiman!",
+   "sub": "Maanso guubaabo u ah dhallinyarada Sanaag",
+   "note": "2022",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "icons",
+   "kicker": "Sanaag",
+   "title": "Gobol irmaan oo dihin",
+   "items": [
+    [
+     "money",
+     "Macdan"
+    ],
+    [
+     "globe",
+     "Xoolo iyo daaq"
+    ],
+    [
+     "book",
+     "Sooyaal iyo taariikh"
+    ],
+    [
+     "flag",
+     "Gobannimo"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "cards",
+   "kicker": "Su'aalaha maansada",
+   "title": "Yaa wax ka og?",
+   "items": [
+    [
+     "eye",
+     "Taariikhdaas maanta yaa og?"
+    ],
+    [
+     "people",
+     "Yaa xoolo ku dhaqda Moon iyo Mash-caleed?"
+    ],
+    [
+     "globe",
+     "Laasqoray xaggee ku dambaysay?"
+    ],
+    [
+     "lightbulb",
+     "Ma garanaysaa waxa aad haysato?"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "icons",
+   "kicker": "Meelaha la xusay",
+   "title": "Dhulka maansada",
+   "items": [
+    [
+     "flag",
+     "Ragaad"
+    ],
+    [
+     "flag",
+     "Xidid"
+    ],
+    [
+     "flag",
+     "Saaqood"
+    ],
+    [
+     "flag",
+     "Galgala"
+    ],
+    [
+     "flag",
+     "Guud-Cayow"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "steps",
+   "kicker": "Hiddaha la xasuusinayo",
+   "title": "Waxa la dayacay",
+   "items": [
+    [
+     "book",
+     "Culimada iyo kutubta"
+    ],
+    [
+     "school",
+     "Fiqiga iyo siirada"
+    ],
+    [
+     "eye",
+     "Xiddigiska (burjiga)"
+    ],
+    [
+     "people",
+     "Sooryada iyo martisoorka"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "cards",
+   "kicker": "Halyeeyada la xusay",
+   "title": "Sooyaalka gobolka",
+   "items": [
+    [
+     "flag",
+     "Ciise Dhiif, sarkaalkii"
+    ],
+    [
+     "person",
+     "Ina-Shire, suldaankii"
+    ],
+    [
+     "book",
+     "Aw-Siciid"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "compare",
+   "kicker": "Digniinta",
+   "title": "Hurdo mise baraarug?",
+   "left": {
+    "label": "Hurdo iyo dayac",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "Sacab iyo suuq fadhi",
+     "Dhaqan iyo diin la'aan",
+     "Qaafil aan summad lahayn"
+    ]
+   },
+   "right": {
+    "label": "Baraarug",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Garo dhaqankaaga",
+     "Ilaali khayraadkaaga",
+     "Baro taariikhdaada"
+    ]
+   },
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "cards",
+   "kicker": "Su'aalo culus",
+   "title": "Yaa kaa qaaday?",
+   "items": [
+    [
+     "document",
+     "Yaa dhaqankaaga kuu qoray?"
+    ],
+    [
+     "money",
+     "Yaa saboolka kaa dhigay?"
+    ],
+    [
+     "warning",
+     "Sahaydaada yaa qubay?"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "flag",
+   "kicker": "Gunaanad",
+   "title": "Baraarug, hiddahaaga garo",
+   "sub": "Yaan Suleekho kaa dhiman!",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 1
+}

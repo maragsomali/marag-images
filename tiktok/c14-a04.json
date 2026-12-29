@@ -1,0 +1,182 @@
+{
+ "issue": "Cadadka 14-aad · May 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "warning",
+   "kicker": "Bulsho · Dr. Abdinaasir",
+   "title": "Qaadka: jirka, qoyska iyo dhaqaalaha",
+   "sub": "Dhibaatada taagan iyo baahida wacyigelinta (Qaybta 2aad)",
+   "note": "Cathinone: maaddada maskaxda kicisa",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "icons",
+   "kicker": "Dheefshiidka iyo afka",
+   "title": "Tannins: 7-14% caleenta",
+   "items": [
+    [
+     "warning",
+     "Calool istaag iyo baabasiir"
+    ],
+    [
+     "cross",
+     "Kansarka afka"
+    ],
+    [
+     "clock",
+     "Cunto-diid iyo dharag been ah"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "dots",
+   "kicker": "Jaamacadda Sanca, Yaman",
+   "title": "Cirridka iyo ilkaha",
+   "total": 100,
+   "highlight": 35,
+   "big": "35%",
+   "big_label": "dadka qaadka cuna cirridkoodu wuu bararaa, marka la barbardhigo 8% kuwa aan cunin",
+   "items": [
+    "Cirrid barar iyo ilko jajab"
+   ],
+   "item_icon": "person",
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "cards",
+   "kicker": "Wadnaha iyo qoyska",
+   "title": "Waxyeello kale",
+   "items": [
+    [
+     "warning",
+     "Dhiig-kar iyo garaac wadne oo kordha"
+    ],
+    [
+     "people",
+     "Bacrin iyo awood jinsi oo hoos u dhacda"
+    ],
+    [
+     "person",
+     "Hooyooyin caanuhu ku yaraadaan"
+    ],
+    [
+     "cross",
+     "Carruur daciif ah oo dhiig yar"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "steps",
+   "kicker": "Hal fadhi gudihiis",
+   "title": "Saddexda marxaladood",
+   "items": [
+    [
+     "lightbulb",
+     "Marqaan: farax dhalanteed (3.5 saac kadib)"
+    ],
+    [
+     "warning",
+     "Qaadiro: jignaan iyo raadin lacag"
+    ],
+    [
+     "clock",
+     "Dubaab: murugo iyo qoomamo"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "cards",
+   "kicker": "Waqtiga lumay",
+   "title": "Fadhi 12:00 ilaa 12:00",
+   "big": "50,400",
+   "big_label": "saacadood oo lumay 20 sano gudahood",
+   "items": [
+    [
+     "clock",
+     "7.2 saac maalintii"
+    ],
+    [
+     "clock",
+     "210 saac bishii"
+    ],
+    [
+     "clock",
+     "2,520 saac sannadkii"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "cards",
+   "kicker": "Miisaanka qaadka",
+   "title": "320 g maalintii (4 mijin)",
+   "big": "2.3 tan",
+   "big_label": "qaad uu qofku calaashado 20 sano",
+   "items": [
+    [
+     "chart",
+     "9,600 g bishii"
+    ],
+    [
+     "chart",
+     "115,200 g sannadkii"
+    ],
+    [
+     "money",
+     "Lacag iyo hanti lumay"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "compare",
+   "kicker": "Shubhooyin iyo xaqiiqo",
+   "title": "Maxaa la yiraahdaa?",
+   "left": {
+    "label": "Sheegasho",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "\"Quud awliyo\" weeye",
+     "Qur'aanku ma xarrimin",
+     "Wax dhib ah ma leh"
+    ]
+   },
+   "right": {
+    "label": "Xaqiiqo",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Wax kasta oo dhiba waa xaaraan",
+     "Injir iyo cudurro",
+     "Sun cayayaan iyo halis kansar"
+    ]
+   },
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "check",
+   "kicker": "Gunaanad",
+   "title": "Caafimaadku waa taaj aan la iibsan",
+   "sub": "Wacyigelin iyo ku noqosho diinta iyo garashada",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 0
+}

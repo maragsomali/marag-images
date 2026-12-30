@@ -1,0 +1,19 @@
+{
+ "authors_new": [],
+ "articles": [],
+ "files": {
+  "afarta-tiir-cod.mp3": {
+   "bytes": 8800174,
+   "sha256": "6eed57f7cc04c6e7e965d000ab049433858bef3d8e174cb7436ed9973fde5d46"
+  }
+ },
+ "updates": {
+  "articles": [
+   {
+    "slug": "afarta-tiir-ee-soomaaliya-dib-u-dhisi-kara",
+    "audio": "afarta-tiir-cod.mp3",
+    "audio_seconds": 550
+   }
+  ]
+ }
+}

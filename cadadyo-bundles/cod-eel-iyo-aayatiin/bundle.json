@@ -1,0 +1,19 @@
+{
+ "authors_new": [],
+ "articles": [],
+ "files": {
+  "eel-iyo-aayatiin-cod.mp3": {
+   "bytes": 9774647,
+   "sha256": "723d9c018f96b5eb96e4b413cc1ac891fff0680f9a42c77d4f63ad746c34596f"
+  }
+ },
+ "updates": {
+  "articles": [
+   {
+    "slug": "eel-iyo-aayatiin-hal-imtixaan-mise-12-sano-oo-waxbarasho",
+    "audio": "eel-iyo-aayatiin-cod.mp3",
+    "audio_seconds": 815
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "authors_new": [],
+ "articles": [],
+ "files": {
+  "political-titanics-cod.mp3": {
+   "bytes": 6516133,
+   "sha256": "9221e235868ebbd4ccc7252d25db4a46b1aee880550c956c04062c514cf7ecdb"
+  }
+ },
+ "updates": {
+  "articles": [
+   {
+    "slug": "political-titanics-dhalanteedka-awoodda-iyo-jilicsanaanta-hayadaha",
+    "audio": "political-titanics-cod.mp3",
+    "audio_seconds": 543
+   }
+  ]
+ }
+}

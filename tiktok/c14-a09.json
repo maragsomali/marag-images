@@ -1,0 +1,180 @@
+{
+ "issue": "Cadadka 14-aad · May 2026",
+ "music_variant": 2,
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "chart",
+   "kicker": "Dhaqaale · C. X. Warsame",
+   "title": "Xisaabiyayaasha iyo kalsoonida dhaqaalaha",
+   "sub": "Doorka SICPA ee hufnaanta maaliyadda",
+   "note": "Ma aha tirooyin keliya",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "dots",
+   "kicker": "Transparency International 2024",
+   "title": "Musuqa Soomaaliya",
+   "total": 100,
+   "highlight": 9,
+   "big": "9/100",
+   "big_label": "Kaalinta 179aad ee 180 dal · Saaxilka Afrika: 33",
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "cards",
+   "kicker": "Mo Ibrahim (IIAG)",
+   "title": "Maamul-wanaagga Afrika",
+   "big": "53/54",
+   "big_label": "Soomaaliya oo ku jirta meesha ugu hooseysa",
+   "items": [
+    [
+     "chart",
+     "81 tilmaamood"
+    ],
+    [
+     "document",
+     "47 ilo-xogeed oo madax-bannaan"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "icons",
+   "kicker": "Hay'adaha maqan",
+   "title": "Isla-xisaabtanka",
+   "items": [
+    [
+     "building",
+     "Baarlamaan madax-bannaan"
+    ],
+    [
+     "eye",
+     "Hantidhowr madax-bannaan"
+    ],
+    [
+     "megaphone",
+     "Saxaafad xor ah"
+    ],
+    [
+     "ballot",
+     "Guddi doorasho madax-bannaan"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "timeline",
+   "kicker": "Aasaaska SICPA",
+   "title": "Safar dheer",
+   "items": [
+    [
+     "2012",
+     "Fikradda iyo xiriirka IFAC"
+    ],
+    [
+     "2015",
+     "Diyaarinta xeerka"
+    ],
+    [
+     "2017",
+     "Guddi maamul ku meel gaar ah"
+    ],
+    [
+     "2022",
+     "Shirkii 1aad: 200+ ka qaybgale"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "timeline",
+   "kicker": "Xeerka Xisaabiyayaasha",
+   "title": "Ilaa sharci noqday",
+   "items": [
+    [
+     "2023",
+     "Golaha Wasiirada oo ansixiyay"
+    ],
+    [
+     "2024",
+     "Labada aqal + xubinnimada PAFA"
+    ],
+    [
+     "2025",
+     "Dib-u-ansixin Diseembar"
+    ],
+    [
+     "2026",
+     "Saxiix 10 Jan · Faafin 11 Abr"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "cards",
+   "kicker": "Gargaarka",
+   "title": "Miisaaniyadda dowladda",
+   "big": "2/3",
+   "big_label": "waxaa lagu kabaa deeq iyo gargaar caalami ah",
+   "items": [
+    [
+     "check",
+     "Xisaabiyayaal ayaa hubiya inuu meeshiisa gaaro"
+    ],
+    [
+     "warning",
+     "Ka hortag khiyaano iyo musuq"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "steps",
+   "kicker": "Muhiimadda SICPA",
+   "title": "Waxa ay keenayso",
+   "items": [
+    [
+     "lock",
+     "Kalsooni maaliyadeed"
+    ],
+    [
+     "money",
+     "Maalgashi iyo gargaar"
+    ],
+    [
+     "gavel",
+     "La-dagaal musuq iyo lacag-dhaqid"
+    ],
+    [
+     "people",
+     "Shaqo dhallinyarada"
+    ],
+    [
+     "school",
+     "Shati, tababar iyo CPD"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "check",
+   "kicker": "Gunaanad",
+   "title": "Xisaabiyayaashu waa aasaaska dowladnimo qaangaar ah",
+   "sub": "SICPA waxay u baahan tahay garab-istaag bulsho",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

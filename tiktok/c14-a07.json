@@ -1,0 +1,188 @@
+{
+ "issue": "Cadadka 14-aad · May 2026",
+ "music_variant": 0,
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "scales",
+   "kicker": "Siyaasad · Rabiica",
+   "title": "Fowdo iyo kelitalisnimo: laba walaalo ah?",
+   "sub": "Soomaaliya mar labaad ma geli kartaa kelitalis?",
+   "note": "Mid walba kan kale ayuu dhalaa",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "compare",
+   "kicker": "Labada masiibo",
+   "title": "Xabsi iyo qabri",
+   "left": {
+    "label": "Kelitalisnimo",
+    "icon": "lock",
+    "color": "red",
+    "points": [
+     "Cabsi iyo amar",
+     "Awood hal gacan",
+     "Xorriyad la cabburiyay"
+    ]
+   },
+   "right": {
+    "label": "Fowdo",
+    "icon": "warning",
+    "color": "red",
+    "points": [
+     "Dawlad burburtay",
+     "Dagaal sokeeye",
+     "Qabiil iyo kala qoqob"
+    ]
+   },
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "steps",
+   "kicker": "Meerto is-quudisa",
+   "title": "Sida ay isu dhalaan",
+   "items": [
+    [
+     "lock",
+     "Talis adag ayaa cabburiya"
+    ],
+    [
+     "megaphone",
+     "Caro iyo kacdoon"
+    ],
+    [
+     "warning",
+     "Fowdo iyo kala dambayn la'aan"
+    ],
+    [
+     "person",
+     "Dadku waxay raadiyaan 'gacan adag'"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "steps",
+   "kicker": "Waayaha Soomaaliya",
+   "title": "Ka carar mid, ku dhac kan kale",
+   "items": [
+    [
+     "lock",
+     "Nidaam militari oo cabsi ku dhisan"
+    ],
+    [
+     "megaphone",
+     "Kacdoon xorriyad raadis ah"
+    ],
+    [
+     "warning",
+     "Burbur iyo dagaal sokeeye"
+    ],
+    [
+     "document",
+     "Maanta: muddo kororsi iyo dastuur"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "cards",
+   "kicker": "Isgoyska maanta",
+   "title": "Khatarta weyn",
+   "items": [
+    [
+     "document",
+     "Dastuur wax laga beddelay si muddo loo kordhiyo"
+    ],
+    [
+     "scales",
+     "Sharciyadda oo dhaawacanta"
+    ],
+    [
+     "people",
+     "Kalsoonida bulshada oo dunta"
+    ],
+    [
+     "cross",
+     "Laba daran mid dooro"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "icons",
+   "kicker": "Ibn Cabbaas · fasiraadda",
+   "title": "Laba cadaab",
+   "items": [
+    [
+     "building",
+     "Korka: madax daalimiin ah"
+    ],
+    [
+     "warning",
+     "Hoosta: fowdo iyo kala garasho la'aan"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "cards",
+   "kicker": "Rousseau iyo Madison",
+   "title": "Sirta dawladnimada waarta",
+   "items": [
+    [
+     "cross",
+     "Xorriyad aan nidaam lahayn → fowdo"
+    ],
+    [
+     "cross",
+     "Nidaam aan xorriyad lahayn → kelitalis"
+    ],
+    [
+     "check",
+     "Dawladdu ha xakamayso dadka, kaddibna nafteeda"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "steps",
+   "kicker": "Casharka Faransiiska",
+   "title": "Xorriyad u rogantay kelitalis",
+   "items": [
+    [
+     "megaphone",
+     "Kacdoon ka dhan ah boqortooyo"
+    ],
+    [
+     "warning",
+     "Fowdo iyo dhiig badan"
+    ],
+    [
+     "person",
+     "Taladii waxaa la siiyay Napoleon"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "book",
+   "kicker": "Gunaanad",
+   "title": "Ka baro taariikhda intaanay isku celin",
+   "sub": "Dastuur, heshiis bulsho iyo xorriyad nidaamsan",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

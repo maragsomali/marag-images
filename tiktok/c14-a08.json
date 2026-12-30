@@ -1,0 +1,206 @@
+{
+ "issue": "Cadadka 14-aad · May 2026",
+ "music_variant": 1,
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "flag",
+   "kicker": "Siyaasad · C. F. Mire",
+   "title": "Gooni-isu-taag mise midnimo?",
+   "sub": "Somaliland iyo Soomaaliya aqoonsiga Israa'iil kaddib",
+   "note": "Saddex hubanti-la'aan ayaa go'aamin doona",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "cards",
+   "kicker": "Xididdada gooni-u-goosadka",
+   "title": "Halka ay ka dhalatay",
+   "items": [
+    [
+     "building",
+     "Fashil maamul ee dawladnimada"
+    ],
+    [
+     "warning",
+     "Gabood-falladii xukunkii kacaanka"
+    ],
+    [
+     "cross",
+     "Burburkii dawladda dhexe 1991"
+    ],
+    [
+     "ballot",
+     "Somaliland: doorashooyin, aqoonsi la'aan"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "timeline",
+   "kicker": "Silsiladda dhacdooyinka",
+   "title": "Halkee tusbaxu ka furmay?",
+   "items": [
+    [
+     "2016",
+     "DP World iyo Berbera: Itoobiya 19%"
+    ],
+    [
+     "2025",
+     "MOU Itoobiya: 20 km marin-badeed"
+    ],
+    [
+     "2025",
+     "26 Dis: Israa'iil oo aqoonsatay"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "compare",
+   "kicker": "Loollanka gobolka",
+   "title": "Laba isbahaysi",
+   "left": {
+    "label": "Taageera Somaliland",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "Imaaraadka Carabta",
+     "Itoobiya",
+     "Israa'iil"
+    ]
+   },
+   "right": {
+    "label": "Garab midnimada",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Sucuudi, Masar, Qatar, Turki",
+     "QM iyo Midowga Afrika",
+     "Jaamacadda Carabta, EU"
+    ]
+   },
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "icons",
+   "kicker": "Maxaa ku qarsoon?",
+   "title": "Danta Israa'iil",
+   "items": [
+    [
+     "globe",
+     "Xeebta Gacanka Cadmeed"
+    ],
+    [
+     "eye",
+     "Kormeerka Bab al-Mandab"
+    ],
+    [
+     "money",
+     "Ganacsi iyo tamar"
+    ],
+    [
+     "warning",
+     "Loollan milateri"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "compare",
+   "kicker": "Tiirka 1aad",
+   "title": "Jihada aqoonsiga",
+   "left": {
+    "label": "Sii kordha",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "Dalal kale ku biira",
+     "Ilaa 2040",
+     "Cadaadis Midowga Afrika"
+    ]
+   },
+   "right": {
+    "label": "Xaddidan",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Israa'iil keli ah",
+     "Diblomaasiyad guulaysata",
+     "Qoraaga: tan ayaa xoog badan"
+    ]
+   },
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "compare",
+   "kicker": "Tiirka 2aad",
+   "title": "Xasilloonida gudaha",
+   "left": {
+    "label": "Xasillooni",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Heshiis doorasho",
+     "Wadahadal Puntland, Jubbaland",
+     "Argagixiso wiiqan"
+    ]
+   },
+   "right": {
+    "label": "Kala-daadsanaan",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "Dastuur aan heshiis ahayn",
+     "Khatar dagaal sokeeye",
+     "Qoraaga: tan ayaa xoog badan"
+    ]
+   },
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "compare",
+   "kicker": "Tiirka 3aad",
+   "title": "Fursadaha wadahadalka",
+   "left": {
+    "label": "Wadahadal rasmi",
+    "icon": "people",
+    "color": "blue",
+    "points": [
+     "Dhex-dhexaadin rasmi ah",
+     "Go'aan kama dambays ah",
+     "Waa suurtagal"
+    ]
+   },
+   "right": {
+    "label": "Is-haysi iyo hardan",
+    "icon": "warning",
+    "color": "red",
+    "points": [
+     "Isku dhac Waqooyi Bari",
+     "Shisheeye xiisadda hura",
+     "Qoraaga: tan ayaa xoog badan"
+    ]
+   },
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "people",
+   "kicker": "Gunaanad",
+   "title": "Weli waxaa jira fursad xal waara",
+   "sub": "Xasillooni, wadahadal dhab ah, faragelin yar",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "authors_new": [],
+ "articles": [],
+ "files": {
+  "shuhadadii-cod.mp3": {
+   "bytes": 5159437,
+   "sha256": "4dac1d1802bf5124d2cce55d286e1846c4787b980c4b5e348a1fdba984833e54"
+  },
+  "diin-iyo-dawlad-q8-cod.mp3": {
+   "bytes": 6473814,
+   "sha256": "448d5af9c0fc0e97adba54cfdf7070ed36f3272f07fb23a0cbd9a04132ed5d5a"
+  },
+  "tartanka-awoodda-cod.mp3": {
+   "bytes": 4872926,
+   "sha256": "4459e1c32958234c3176918b9ac6bd0d670bbb2f1d58d1a082f5a00cab358b96"
+  },
+  "qaran-qaybsan-cod.mp3": {
+   "bytes": 6308616,
+   "sha256": "27718403f36db18783ea42bcc8735b8b5573353e2cd674d84f857d55facfd546"
+  },
+  "musuqmaasuqa-cod.mp3": {
+   "bytes": 6805778,
+   "sha256": "507843b04fbf81b517f04b166597e4f78350de41f410c2a099ac67aabdeb435d"
+  },
+  "khilaafaadka-cod.mp3": {
+   "bytes": 4315264,
+   "sha256": "2f1fae2bfbfacbae7aea74d769dec8abd9e5c3bd9d9735ecb421937d0c660f86"
+  },
+  "guddoonsashada-q3-cod.mp3": {
+   "bytes": 7218931,
+   "sha256": "de7bbb9bcba7c0dfeb3496dc27eb92bc2a8409fc06b0f92050f39bf14936f4c0"
+  }
+ },
+ "updates": {
+  "articles": [
+   {
+    "slug": "shuhadadii-23-kii-janaayo-1975-xusuus-aan-duugmayn",
+    "audio": "shuhadadii-cod.mp3",
+    "audio_seconds": 430
+   },
+   {
+    "slug": "taxanaha-diin-iyo-dawlad-calmaaniyadda-iyo-rabitaanka-shacabka-qaybtii-8-aad",
+    "audio": "diin-iyo-dawlad-q8-cod.mp3",
+    "audio_seconds": 539
+   },
+   {
+    "slug": "tartanka-awoodda-iyo-faham-laaanta-dowladnimada",
+    "audio": "tartanka-awoodda-cod.mp3",
+    "audio_seconds": 406
+   },
+   {
+    "slug": "qaran-qaybsan-iyo-dastuur-qabyo-ah",
+    "audio": "qaran-qaybsan-cod.mp3",
+    "audio_seconds": 526
+   },
+   {
+    "slug": "musuqmaasuqa-cadowga-dowladnimada-iyo-horumarka",
+    "audio": "musuqmaasuqa-cod.mp3",
+    "audio_seconds": 567
+   },
+   {
+    "slug": "khilaafaadka-siyaasadeed-ee-soomaaliya-xalalka-suurtogalka-ah-iyo-khatarta-ku-gedaaman-daw",
+    "audio": "khilaafaadka-cod.mp3",
+    "audio_seconds": 360
+   },
+   {
+    "slug": "guddoonsashada-lamahuraanka-qaybta-3aad",
+    "audio": "guddoonsashada-q3-cod.mp3",
+    "audio_seconds": 602
+   }
+  ]
+ }
+}

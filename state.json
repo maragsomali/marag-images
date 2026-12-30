@@ -39,7 +39,7 @@
   "https://maragmagazine.so/fashilka-calmaaniyadda-ee-dalalka-muslimiinta-qaybtii-5aad",
   "https://maragmagazine.so/yaa-hortaagan-dawladnimo-ka-hana-qaadda-dhul-udug-puntland-qaybta-1-aad"
  ],
- "last_posted_date": "2026-12-29",
+ "last_posted_date": "2026-12-30",
  "tiktok": {
   "issue_url": "https://maragmagazine.so/cadadyo/cadadka-14-aad",
   "issues_index": "https://maragmagazine.so/cadadyo",
@@ -111,7 +111,10 @@
    "https://maragmagazine.so/siyaasadda-daboolidda-qarashaadka-adeegga-caafimaadka-puntland-gorfeyn",
    "https://maragmagazine.so/qaadka-iyo-saamayntiisa-bulshada-dhibaatada-taagan-iyo-baahida-wacyigelineed-qaybta-2-aad",
    "https://maragmagazine.so/yaan-suleekho-kaa-dhiman",
-   "https://maragmagazine.so/jiil-dhaxli-doona-burbur-mise-yagleeli-doona-jamhuuriyad-godoonka-siyaasadeed-ee-dhallinyarada-iyo-loolanka-fog-ee-qaran-dhiska-soomaaliya"
+   "https://maragmagazine.so/jiil-dhaxli-doona-burbur-mise-yagleeli-doona-jamhuuriyad-godoonka-siyaasadeed-ee-dhallinyarada-iyo-loolanka-fog-ee-qaran-dhiska-soomaaliya",
+   "https://maragmagazine.so/isbahaysiga-fowdada-iyo-kelitalisnimada-soomaaliya-mar-labaad-ma-geli-kartaa-kelitalisnimo-iyadoo-fowdo-ka-cararaysa",
+   "https://maragmagazine.so/gooni-isu-taag-mise-midnimo-mustaqbalka-somaliland-iyo-soomaaliya-aqoonsiga-israel-kadib",
+   "https://maragmagazine.so/doorka-xisaabiyayaaasha-soomaaliyeed-ee-koboca-dhaqaalaha-dalka-iyo-kalsoonida-beesha-caalamka"
   ],
   "next_file_index": 1,
   "rule": "Main track starts at issue 19 and goes DOWN (19, 18, 17 ... 1). PRIORITY: when a new issue is published (usually around the 28th), switch videos to that new issue until all its articles are done (about 4 days at 3/day), then return to the main track where it stopped. Never repeat an article already in articles_done; skip such articles (issue 1 articles 1-4 are already done).",
@@ -125,9 +128,9 @@
    "tiktok/c15-a02.mp4"
   ],
   "last_videos": [
-   "tiktok/c14-a04.mp4",
-   "tiktok/c14-a05.mp4",
-   "tiktok/c14-a06.mp4"
+   "tiktok/c14-a07.mp4",
+   "tiktok/c14-a08.mp4",
+   "tiktok/c14-a09.mp4"
   ]
  },
  "latest_issue_number": 20,

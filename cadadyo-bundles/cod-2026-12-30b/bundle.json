@@ -1,0 +1,19 @@
+{
+ "authors_new": [],
+ "articles": [],
+ "files": {
+  "caddaalad-laaan-cod.mp3": {
+   "bytes": 9264109,
+   "sha256": "5e5f616e7fa7f849e1483ee3b42213f58e75e2c43e56026d2ef95899cd749951"
+  }
+ },
+ "updates": {
+  "articles": [
+   {
+    "slug": "caddaalad-laaan-qaran-ma-dhismo-sinnaanta-iyo-sarreynta-sharciga-ee-dowlad-dhiska-soomaali",
+    "audio": "caddaalad-laaan-cod.mp3",
+    "audio_seconds": 579
+   }
+  ]
+ }
+}

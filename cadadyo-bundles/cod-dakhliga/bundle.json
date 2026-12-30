@@ -1,0 +1,19 @@
+{
+ "authors_new": [],
+ "articles": [],
+ "files": {
+  "dakhliga-cod.mp3": {
+   "bytes": 14974791,
+   "sha256": "d35b0d0b8f789407f40403f5f9756d44b7e26f4d54ec4bece3196698e3157144"
+  }
+ },
+ "updates": {
+  "articles": [
+   {
+    "slug": "dakhliga-qoyska-puntland-ma-ku-filan-yahay-nolol-sharaf-leh-sababaha-iyo-isbeddelka-loo-ba",
+    "audio": "dakhliga-cod.mp3",
+    "audio_seconds": 1248
+   }
+  ]
+ }
+}

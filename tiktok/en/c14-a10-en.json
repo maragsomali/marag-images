@@ -1,0 +1,206 @@
+{
+ "issue": "Issue 14 · May 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "ballot",
+   "kicker": "Politics · M. M. Abdi",
+   "title": "Embers under the ashes",
+   "sub": "Somali elections: clan consensus turned into one-man rule",
+   "note": "Democracy as a thin coat",
+   "start": 0,
+   "end": 15
+  },
+  {
+   "type": "icons",
+   "kicker": "Pillars of statehood",
+   "title": "When you have",
+   "items": [
+    [
+     "globe",
+     "Land and people"
+    ],
+    [
+     "building",
+     "Institutions and a government"
+    ],
+    [
+     "flag",
+     "An army"
+    ],
+    [
+     "document",
+     "A guiding constitution"
+    ]
+   ],
+   "start": 15,
+   "end": 30
+  },
+  {
+   "type": "compare",
+   "kicker": "Law vs reality",
+   "title": "Text and practice",
+   "left": {
+    "label": "The constitution",
+    "icon": "document",
+    "color": "green",
+    "points": [
+     "A federal republic",
+     "A democratic system",
+     "Limited power"
+    ]
+   },
+   "right": {
+    "label": "Reality",
+    "icon": "warning",
+    "color": "red",
+    "points": [
+     "One person in charge",
+     "Idle institutions",
+     "Real authoritarianism"
+    ]
+   },
+   "start": 30,
+   "end": 45
+  },
+  {
+   "type": "cards",
+   "kicker": "Fareed Zakaria",
+   "title": "The Future of Freedom",
+   "items": [
+    [
+     "ballot",
+     "Illiberal democracy"
+    ],
+    [
+     "check",
+     "Consensus on voting day only"
+    ],
+    [
+     "person",
+     "Next day: rule as he pleases"
+    ],
+    [
+     "money",
+     "The seat as a \"lion's share\""
+    ]
+   ],
+   "start": 45,
+   "end": 60
+  },
+  {
+   "type": "cards",
+   "kicker": "Alexis de Tocqueville",
+   "title": "Soft despotism",
+   "items": [
+    [
+     "people",
+     "Tyranny of the majority"
+    ],
+    [
+     "megaphone",
+     "Democracy's name used for private ends"
+    ],
+    [
+     "lock",
+     "Society crippled"
+    ]
+   ],
+   "start": 60,
+   "end": 75
+  },
+  {
+   "type": "steps",
+   "kicker": "Five signs",
+   "title": "Somali authoritarianism",
+   "items": [
+    [
+     "ballot",
+     "Democracy as a veneer"
+    ],
+    [
+     "document",
+     "Rewriting the constitution"
+    ],
+    [
+     "cross",
+     "Silencing the opposition"
+    ],
+    [
+     "megaphone",
+     "Buying the press"
+    ],
+    [
+     "warning",
+     "Demonising opponents"
+    ]
+   ],
+   "start": 75,
+   "end": 90
+  },
+  {
+   "type": "icons",
+   "kicker": "The author's examples",
+   "title": "Constitution and press",
+   "items": [
+    [
+     "document",
+     "Deni in Puntland"
+    ],
+    [
+     "document",
+     "Hassan Sheikh: 2012 charter changes"
+    ],
+    [
+     "megaphone",
+     "Dasparaani Media shut"
+    ],
+    [
+     "money",
+     "Journalists bought"
+    ]
+   ],
+   "start": 90,
+   "end": 105
+  },
+  {
+   "type": "compare",
+   "kicker": "The revolution vs today",
+   "title": "One difference",
+   "left": {
+    "label": "Revolution era",
+    "icon": "flag",
+    "color": "red",
+    "points": [
+     "Coup and the gun",
+     "One-man rule",
+     "Crippled institutions"
+    ]
+   },
+   "right": {
+    "label": "Today",
+    "icon": "ballot",
+    "color": "blue",
+    "points": [
+     "Consensus election",
+     "One-man rule",
+     "Crippled institutions"
+    ]
+   },
+   "start": 105,
+   "end": 120
+  },
+  {
+   "type": "hero",
+   "icon": "people",
+   "kicker": "Conclusion",
+   "title": "The cure is an awake public",
+   "sub": "While clan is the only yardstick, the seat will be grabbed",
+   "note": "Read the full article: maragmagazine.so",
+   "outro": true,
+   "start": 120,
+   "end": 135
+  }
+ ],
+ "music_variant": 0
+}

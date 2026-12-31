@@ -1,0 +1,188 @@
+{
+ "issue": "Cadadka 14-aad · May 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "book",
+   "kicker": "Siyaasad · Dr Mohamed Ali",
+   "title": "Diin iyo Dawlad",
+   "sub": "Qaybta 1aad: calmaaniyadda, bilowgeedii iyo kobceeda",
+   "note": "Bilowga taxane cusub",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "cards",
+   "kicker": "Sababta taxanaha",
+   "title": "Doodo soo ifbaxay",
+   "items": [
+    [
+     "people",
+     "Aqoonyahanno Soomaaliyeed oo ku baaqaya"
+    ],
+    [
+     "school",
+     "Dhallinyaro wax bartay oo ku qancay"
+    ],
+    [
+     "megaphone",
+     "\"Wadaadku masaajidkiisa ha joogo\""
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "timeline",
+   "kicker": "Asalka doodda",
+   "title": "Boqol sano ka hor",
+   "items": [
+    [
+     "1869",
+     "Gandhi (1869-1948): hadalkiisa ayaa la xigtaa"
+    ],
+    [
+     "1925",
+     "Cali Cabdirisaaq: Islaamka iyo Usuusha Xukunka"
+    ],
+    [
+     "2021",
+     "Buugga: Siyaasad aan Sixir lahayn"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "compare",
+   "kicker": "Erayga iyo macnaha",
+   "title": "Calmaaniyad",
+   "left": {
+    "label": "Ma aha",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "Cilmi (science)",
+     "Horumar aqooneed",
+     "Xadaarad keliya"
+    ]
+   },
+   "right": {
+    "label": "Waa",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Secularism: adduun",
+     "La-diineednimo",
+     "Diin iyo dawlad kala sooc"
+    ]
+   },
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "steps",
+   "kicker": "Saddexda raad",
+   "title": "Xadaaradda Galbeedka",
+   "items": [
+    [
+     "lightbulb",
+     "Falsafadda Giriigga"
+    ],
+    [
+     "scales",
+     "Xukunka Roomaanka"
+    ],
+    [
+     "book",
+     "Diinta Masiixiyadda"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "steps",
+   "kicker": "Sida ay u faaftay",
+   "title": "Yurub ilaa Bariga",
+   "items": [
+    [
+     "globe",
+     "Qarnigii 17aad: Yurub"
+    ],
+    [
+     "flag",
+     "Qarnigii 19aad: Masar, Turkiga, Iiraan"
+    ],
+    [
+     "building",
+     "Qarnigii 20aad: dalalka Carabta"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "steps",
+   "kicker": "Kaniisadda iyo boqorka",
+   "title": "Sida ay u dhalatay",
+   "items": [
+    [
+     "scales",
+     "Laba awood oo is-ixtiraama"
+    ],
+    [
+     "building",
+     "Kaniisadda oo labada isku darsatay"
+    ],
+    [
+     "warning",
+     "Xaqa Eebbe ee boqorka"
+    ],
+    [
+     "flag",
+     "Kacaanka calmaaniyadda"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "icons",
+   "kicker": "Falaasifada la xusay",
+   "title": "Ilaah waa abuuraha, laakiin...",
+   "items": [
+    [
+     "person",
+     "Hobbes"
+    ],
+    [
+     "person",
+     "Locke"
+    ],
+    [
+     "person",
+     "Leibniz"
+    ],
+    [
+     "person",
+     "Rousseau"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "book",
+   "kicker": "Gunaanad",
+   "title": "Fikrad Galbeedka laga soo minguuriyey",
+   "sub": "Diinta iyo nolosha oo la kala fogeeyo, caqliga iyo danta oo marjic laga dhigo",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 1
+}

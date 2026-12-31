@@ -1,0 +1,203 @@
+{
+ "issue": "Issue 17 · Aug 2026",
+ "short": "Politics · Abdullahi F. Mire",
+ "url": "https://maragmagazine.so/dawladnimo-iyo-awood-barbar-socota-fahamka-kooxaha-hubaysan",
+ "pages": [
+  {
+   "kicker": "Politics · State-building",
+   "title": "Statehood and parallel power: understanding armed groups",
+   "blocks": [
+    {
+     "stats": [
+      [
+       "6",
+       "kinds of power operating side by side in Somalia, shaping security and politics"
+      ],
+      [
+       "3",
+       "traits of hybrid armed groups (Hybrid Actors)"
+      ],
+      [
+       "1",
+       "answer: a state of law to which all power is subject"
+      ]
+     ]
+    },
+    {
+     "h2": "Powers running in parallel"
+    },
+    {
+     "chips": [
+      "Federal Government",
+      "Federal member states",
+      "Armed groups",
+      "Clan militias",
+      "Business people",
+      "Political networks (local, economic, clan)"
+     ]
+    },
+    {
+     "card": [
+      "The real problem",
+      "It is not only weak state institutions. What matters is how power is spread out and divided, and how groups compete or interact with the state."
+     ],
+     "n": "1"
+    },
+    {
+     "vs": {
+      "left": {
+       "label": "Sometimes working with the state",
+       "color": "green",
+       "points": [
+        "Filling gaps the state leaves",
+        "Local security and stability",
+        "Cooperating with state bodies"
+       ]
+      },
+      "right": {
+       "label": "Sometimes competing",
+       "color": "red",
+       "points": [
+        "Guarding their autonomy",
+        "Not bound by the rule of law",
+        "Power rivalry, no accountability"
+       ]
+      }
+     }
+    },
+    {
+     "note": "These groups neither fully oppose statehood nor fully submit to it."
+    }
+   ],
+   "caption": "Somalia's governments share the stage with armed groups, clan militias, business and political networks. Abdullahi Farah Mire looks at armed groups that sometimes work with the state, sometimes rival it.\n\nFull article in the first reply 👇\n\n#MaragMagazine"
+  },
+  {
+   "kicker": "The Hybrid Actors idea",
+   "title": "Hybrid actors: what are they and where do they come from?",
+   "blocks": [
+    {
+     "card": [
+      "The book Hybrid Actors",
+      "The book argues that armed groups can't be defined simply as \"non-state\": many perform state functions and draw on state power when allied, without being fully bound by its rules."
+     ],
+     "n": "2"
+    },
+    {
+     "h2": "Three defining traits"
+    },
+    {
+     "cards": [
+      [
+       "Loyal supporters",
+       "A social base that is loyal to the group."
+      ],
+      [
+       "Strong ties",
+       "Close links with the state or the administrations they are allied with."
+      ],
+      [
+       "Political interests",
+       "A political view or agenda that they defend."
+      ],
+      [
+       "Three wings",
+       "Armed, political and social wings, all linked together."
+      ]
+     ]
+    },
+    {
+     "timeline": [
+      [
+       "1",
+       "The state falls short",
+       "Services, security and justice are not delivered."
+      ],
+      [
+       "2",
+       "The group fills the gap",
+       "It builds social support, economic power and political representation."
+      ],
+      [
+       "3",
+       "Arms are politicised",
+       "The gun becomes a political agenda: a power parallel to the state.",
+       true
+      ]
+     ]
+    },
+    {
+     "quote": "The real war is not only military; it is about who holds the legal authority to rule.",
+     "who": "The author's view (paraphrased)"
+    }
+   ],
+   "caption": "Drawing on the book Hybrid Actors, the author shows how armed groups grow where the state fails, building loyal supporters, state ties and a political agenda. The real fight: who may legally rule.\n\nFull article in the first reply 👇\n\n#MaragMagazine"
+  },
+  {
+   "kicker": "The danger and the cure",
+   "title": "Politicised weapons: the risk and a lasting solution",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Source of arms",
+       "How it arises",
+       "The risk"
+      ],
+      "colors": [
+       "navy",
+       "blue",
+       "red"
+      ],
+      "rows": [
+       [
+        "Counter-terror war",
+        "Forces inherited from the war on terrorism",
+        "Troops carrying a political agenda"
+       ],
+       [
+        "Departing leaders",
+        "Leftover weapons used to arm their clans",
+        "Clan force turned political"
+       ],
+       [
+        "Domestic conflicts",
+        "Arms produced by the country's many conflicts",
+        "Insecurity and civil war"
+       ]
+      ]
+     }
+    },
+    {
+     "card": [
+      "The lesson of Sudan",
+      "The Rapid Support Forces (RSF) built social and economic backing, then a political agenda that rivalled the central government. The result was civil war, displacement, loss of life and economic ruin."
+     ],
+     "n": "3"
+    },
+    {
+     "h2": "The cure: a predictable state"
+    },
+    {
+     "chips": [
+      "Honour social agreements",
+      "Predictable political conduct",
+      "Elections held on time",
+      "Power used within the law",
+      "Justice for everyone"
+     ]
+    },
+    {
+     "note": "Neither war alone nor a deal that merely cools things down brings a lasting solution."
+    },
+    {
+     "author": {
+      "initials": "AM",
+      "name": "Abdullahi Farah Mire (Cabdulaahi Faarax Mire)",
+      "bio": "Long-time education specialist, former member of TPEC, and now a member of the 11th Parliament of the Federal Republic of Somalia."
+     }
+    }
+   ],
+   "caption": "Arms from the war on terror, departing leaders and local conflicts can turn political, as Sudan's RSF did. The fix: a state of law that honours social pacts, holds elections on time and delivers justice.\n\nFull article in the first reply 👇\n\n#MaragMagazine"
+  }
+ ]
+}

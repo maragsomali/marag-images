@@ -1,0 +1,184 @@
+{
+ "issue": "Issue 14 · May 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "school",
+   "kicker": "Society · Muhsin Mowlid",
+   "title": "Puntland's education today",
+   "sub": "Challenges and chances for change",
+   "note": "After ~30 years of collapse",
+   "start": 0,
+   "end": 15
+  },
+  {
+   "type": "icons",
+   "kicker": "Three pillars",
+   "title": "How education is measured",
+   "items": [
+    [
+     "school",
+     "Access"
+    ],
+    [
+     "check",
+     "Quality"
+    ],
+    [
+     "building",
+     "Governance"
+    ]
+   ],
+   "start": 15,
+   "end": 30
+  },
+  {
+   "type": "dots",
+   "kicker": "Access",
+   "title": "Primary/middle school",
+   "total": 100,
+   "highlight": 40,
+   "big": "40%",
+   "big_label": "of school-age children attend; only 10% reach secondary",
+   "items": [
+    "3m+ children out of school (UNICEF)"
+   ],
+   "item_icon": "person",
+   "start": 30,
+   "end": 45
+  },
+  {
+   "type": "cards",
+   "kicker": "Basic literacy",
+   "title": "The numbers",
+   "items": [
+    [
+     "book",
+     "45% of youth can read and write"
+    ],
+    [
+     "people",
+     "65% of adults never had formal schooling"
+    ],
+    [
+     "warning",
+     "90% learning poverty"
+    ]
+   ],
+   "start": 45,
+   "end": 60
+  },
+  {
+   "type": "cards",
+   "kicker": "Human Capital Index",
+   "title": "Productivity at 18",
+   "big": "13%",
+   "big_label": "of Somali children reach full productivity",
+   "items": [
+    [
+     "chart",
+     "USA: 75%"
+    ],
+    [
+     "chart",
+     "Europe: 70%"
+    ],
+    [
+     "chart",
+     "Central Africa: 50%"
+    ]
+   ],
+   "start": 60,
+   "end": 75
+  },
+  {
+   "type": "icons",
+   "kicker": "The challenges",
+   "title": "The big four",
+   "items": [
+    [
+     "chalkboard",
+     "Only 40% of teachers trained"
+    ],
+    [
+     "warning",
+     "Low quality"
+    ],
+    [
+     "document",
+     "Weak curriculum"
+    ],
+    [
+     "computer",
+     "Poor STEM results"
+    ]
+   ],
+   "start": 75,
+   "end": 90
+  },
+  {
+   "type": "compare",
+   "kicker": "The shift needed",
+   "title": "Certificates or competence?",
+   "left": {
+    "label": "Now",
+    "icon": "document",
+    "color": "red",
+    "points": [
+     "Certificate-based",
+     "Memorising",
+     "Theory only"
+    ]
+   },
+   "right": {
+    "label": "Future",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Skills and competence",
+     "What students can do",
+     "Performance-based tests"
+    ]
+   },
+   "start": 90,
+   "end": 105
+  },
+  {
+   "type": "steps",
+   "kicker": "Recommendations",
+   "title": "Lasting solutions",
+   "items": [
+    [
+     "check",
+     "Competence-based education"
+    ],
+    [
+     "money",
+     "Budget from 7% to 20%"
+    ],
+    [
+     "eye",
+     "Monitoring and quality"
+    ],
+    [
+     "globe",
+     "Diaspora: skills and funds"
+    ]
+   ],
+   "start": 105,
+   "end": 120
+  },
+  {
+   "type": "hero",
+   "icon": "school",
+   "kicker": "Conclusion",
+   "title": "Opportunities beat obstacles",
+   "sub": "Many young people, an active diaspora and growing interest",
+   "note": "Read the full article: maragmagazine.so",
+   "outro": true,
+   "start": 120,
+   "end": 135
+  }
+ ],
+ "music_variant": 2
+}

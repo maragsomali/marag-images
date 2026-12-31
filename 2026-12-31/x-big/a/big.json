@@ -1,0 +1,213 @@
+{
+ "issue": "Issue 17 · Aug 2026",
+ "short": "History · Abdullahi Dhere",
+ "url": "https://maragmagazine.so/xigashada-taariikhda-taariikhdu-ma-aha-warin-keliya",
+ "pages": [
+  {
+   "kicker": "History · Essay",
+   "title": "History is more than storytelling: how should we cite it?",
+   "blocks": [
+    {
+     "stats": [
+      [
+       "2",
+       "faces of history: the visible and the hidden (Ibn Khaldun)"
+      ],
+      [
+       "1856",
+       "Burton's book First Footsteps in East Africa"
+      ],
+      [
+       "1880",
+       "science confirmed the mosquito–malaria link"
+      ]
+     ]
+    },
+    {
+     "card": [
+      "The problem the author sees",
+      "Many Somalis recount events from their history, but the telling stays descriptive. It rarely answers history's basic questions, and the circumstances and atmosphere around the events (historical context) are missing."
+     ],
+     "n": "1"
+    },
+    {
+     "h2": "Narration vs analysis"
+    },
+    {
+     "vs": {
+      "left": {
+       "label": "Narration only",
+       "color": "red",
+       "points": [
+        "Only 'what happened?'",
+        "Context and conditions missing",
+        "Some parts silenced, others inflated",
+        "Driven by interests and political aims"
+       ]
+      },
+      "right": {
+       "label": "Real history",
+       "color": "green",
+       "points": [
+        "What happened, and why?",
+        "Analysis and attribution",
+        "Facts plus human interpretation",
+        "Weighed, balanced evidence"
+       ]
+      }
+     }
+    },
+    {
+     "chips": [
+      "Blocking and shaping history",
+      "Deliberate silence",
+      "Excessive exaggeration"
+     ]
+    },
+    {
+     "note": "History is not a pile of events; it combines what happened with how the human mind interprets it."
+    }
+   ],
+   "caption": "Many Somalis retell history descriptively, never asking why events happened or in what context, says Abdullahi Dhere. Some parts are silenced, others inflated. History is facts plus interpretation.\n\nFull article in the first reply 👇\n\n#MaragMagazine"
+  },
+  {
+   "kicker": "Interpretation and sources",
+   "title": "Ibn Khaldun, Burton and reading sources critically",
+   "blocks": [
+    {
+     "vs": {
+      "left": {
+       "label": "The visible face",
+       "color": "blue",
+       "points": [
+        "Records of past events",
+        "Traces of former states",
+        "Nations that came and went",
+        "Famous names of the era"
+       ]
+      },
+      "right": {
+       "label": "The hidden face",
+       "color": "navy",
+       "points": [
+        "The real causes",
+        "How things happened and changed",
+        "Interplay of social layers",
+        "Foreign meddling and internal division"
+       ]
+      }
+     }
+    },
+    {
+     "h2": "Four warnings from historians"
+    },
+    {
+     "cards": [
+      [
+       "Presentism",
+       "Don't read the past through today's conditions; it breeds bias that warps understanding."
+      ],
+      [
+       "Inflating and silencing",
+       "Some events magnified, others ignored, for political or group interests."
+      ],
+      [
+       "Comparison without method",
+       "Comparing different eras, places and cultures without comparative-history methodology."
+      ],
+      [
+       "Colonial sources",
+       "Travellers and colonial officers judged by their own culture's standards and their states' interests."
+      ]
+     ]
+    },
+    {
+     "timeline": [
+      [
+       "1856",
+       "Burton: \"superstition\"",
+       "Somalis believed mosquito bites caused dangerous fever; Burton dismissed it as coincidence."
+      ],
+      [
+       "1880",
+       "Medical science",
+       "Research confirmed that malaria comes from the bite of the Anopheles mosquito.",
+       true
+      ]
+     ]
+    }
+   ],
+   "caption": "Ibn Khaldun saw two faces of history: the visible record and the hidden causes. Burton (1856) called Somali knowledge of mosquito-borne fever superstition; science proved it in 1880. Read sources critically.\n\nFull article in the first reply 👇\n\n#MaragMagazine"
+  },
+  {
+   "kicker": "Memory and responsibility",
+   "title": "Painful history: how do societies handle it?",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Society",
+       "Event",
+       "How it was handled"
+      ],
+      "colors": [
+       "navy",
+       "red",
+       "green"
+      ],
+      "rows": [
+       [
+        "Spain",
+        "Civil war (1936–1939) and Franco's rule (1939–1975)",
+        "The Pact of Forgetting: old disputes were not reopened"
+       ],
+       [
+        "Northern Ireland",
+        "A long communal conflict",
+        "Not called a civil war but 'The Troubles'"
+       ],
+       [
+        "Other societies",
+        "Painful wounds and scars",
+        "Kept in archives, left out of the curriculum"
+       ]
+      ]
+     }
+    },
+    {
+     "h2": "The responsibility of whoever cites history"
+    },
+    {
+     "chips": [
+      "Stay independent of yesterday's wars",
+      "Avoid rewriting history",
+      "Heal society",
+      "Reconciliation",
+      "A shared future",
+      "Lessons for planning"
+     ]
+    },
+    {
+     "card": [
+      "Colonial sources: critique, don't discard",
+      "The point is not to reject them entirely, but to read them critically and compare them with other sources and with postcolonial historiography."
+     ],
+     "n": "2"
+    },
+    {
+     "questions": [
+      "When we cite Somali history today, does it heal society or reopen old wounds?"
+     ]
+    },
+    {
+     "author": {
+      "initials": "AA",
+      "name": "Abdullahi Abdi (Abdullahi Dhere)",
+      "bio": "Health economist and political analyst who writes regularly on state-building, foreign policy and the roots of Somalia's conflicts, linking economics, scientific evidence and public policy."
+     }
+    }
+   ],
+   "caption": "Spain chose a 'Pact of Forgetting' after Franco; Northern Ireland speaks of 'The Troubles'. Whoever cites history, says Abdullahi Dhere, must stay free of yesterday's wars and aim at healing.\n\nFull article in the first reply 👇\n\n#MaragMagazine"
+  }
+ ]
+}

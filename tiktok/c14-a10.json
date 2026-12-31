@@ -1,0 +1,206 @@
+{
+ "issue": "Cadadka 14-aad · May 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "ballot",
+   "kicker": "Siyaasad · M. M. Cabdi",
+   "title": "Dhuxul dambas huwan",
+   "sub": "Doorashooyinka Soomaalida: shuluggii reerka oo isu rogay kelitalis",
+   "note": "Dimuqraadiyad maqaarsaar ah",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "icons",
+   "kicker": "Tiirarka dowladnimada",
+   "title": "Marka la helo",
+   "items": [
+    [
+     "globe",
+     "Dhul iyo dad"
+    ],
+    [
+     "building",
+     "Hay'ado iyo xukuumad"
+    ],
+    [
+     "flag",
+     "Ciidan"
+    ],
+    [
+     "document",
+     "Dastuur hagaya"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "compare",
+   "kicker": "Sharciga iyo waaqica",
+   "title": "Qoraal iyo dhaqan",
+   "left": {
+    "label": "Dastuurka",
+    "icon": "document",
+    "color": "green",
+    "points": [
+     "Jamhuuriyad federaal ah",
+     "Nidaam dimuqraaddi ah",
+     "Awood la xaddiday"
+    ]
+   },
+   "right": {
+    "label": "Waaqica",
+    "icon": "warning",
+    "color": "red",
+    "points": [
+     "Hal qof oo talada haya",
+     "Hay'ado fadhiid ah",
+     "Kelitalisnimo dhab ah"
+    ]
+   },
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "cards",
+   "kicker": "Fariid Sakariya",
+   "title": "Mustaqbalka Xorriyadda",
+   "items": [
+    [
+     "ballot",
+     "Illiberal Democracy"
+    ],
+    [
+     "check",
+     "Heshiis maalinta codeynta oo keliya"
+    ],
+    [
+     "person",
+     "Maalinta xigta: sidii uu doono"
+    ],
+    [
+     "money",
+     "Kursiga oo noqda \"qayb-libaax\""
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "cards",
+   "kicker": "Alexis de Tocqueville",
+   "title": "Kelitalisnimada debecsan",
+   "items": [
+    [
+     "people",
+     "Sad-bursiga aqlabiyadda"
+    ],
+    [
+     "megaphone",
+     "Magaca dimuqraadiyadda oo dan gaar ah loo adeegsado"
+    ],
+    [
+     "lock",
+     "Bulshada oo la curyaamiyo"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "steps",
+   "kicker": "Shanta astaan",
+   "title": "Kelitalisnimada Soomaalida",
+   "items": [
+    [
+     "ballot",
+     "Dimuqraadiyad maqaarsaar ah"
+    ],
+    [
+     "document",
+     "Beddelka dastuurka"
+    ],
+    [
+     "cross",
+     "Aamusinta mucaaradka"
+    ],
+    [
+     "megaphone",
+     "Iibshada saxaafadda"
+    ],
+    [
+     "warning",
+     "Bahalogelinta mucaaradka"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "icons",
+   "kicker": "Tusaalooyinka qoraaga",
+   "title": "Dastuurka iyo saxaafadda",
+   "items": [
+    [
+     "document",
+     "Deni: Puntland"
+    ],
+    [
+     "document",
+     "Xasan Sheekh: beddelka dastuurka 2012"
+    ],
+    [
+     "megaphone",
+     "Dasparaani Media la xiray"
+    ],
+    [
+     "money",
+     "Wariyeyaal la iibsaday"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "compare",
+   "kicker": "Kacaankii iyo maanta",
+   "title": "Farqi keliya",
+   "left": {
+    "label": "Kacaankii",
+    "icon": "flag",
+    "color": "red",
+    "points": [
+     "Afgambi iyo qori",
+     "Talo hal qof",
+     "Hay'ado curyaan ah"
+    ]
+   },
+   "right": {
+    "label": "Maanta",
+    "icon": "ballot",
+    "color": "blue",
+    "points": [
+     "Doorasho wadar-oggol",
+     "Talo hal qof",
+     "Hay'ado curyaan ah"
+    ]
+   },
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "people",
+   "kicker": "Gunaanad",
+   "title": "Daawadu waa baraarugga shacabka",
+   "sub": "Inta qabyaaladdu halbeeg tahay, kursiga waa la kala boobayaa",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 0
+}

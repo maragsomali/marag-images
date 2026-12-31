@@ -1,0 +1,184 @@
+{
+ "issue": "Cadadka 14-aad · May 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "school",
+   "kicker": "Bulsho · Muxsin Mowliid",
+   "title": "Waxbarashada Puntland ee maanta",
+   "sub": "Caqabadaha jira iyo fursadaha isbeddelka",
+   "note": "~30 sano oo burbur kadib",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "icons",
+   "kicker": "Saddexda tiir",
+   "title": "Lagu cabbiro waxbarashada",
+   "items": [
+    [
+     "school",
+     "Helitaanka (access)"
+    ],
+    [
+     "check",
+     "Tayada (quality)"
+    ],
+    [
+     "building",
+     "Maamulka (governance)"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "dots",
+   "kicker": "Helitaanka",
+   "title": "Dugsiga hoose/dhexe",
+   "total": 100,
+   "highlight": 40,
+   "big": "40%",
+   "big_label": "carruurta da'da gaartay ayaa dhigta; dugsiga sare waa 10% keliya",
+   "items": [
+    "3+ milyan carruur ah oo dugsiyada ka maqan (UNICEF)"
+   ],
+   "item_icon": "person",
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "cards",
+   "kicker": "Aqoonta aasaasiga ah",
+   "title": "Tirooyinka",
+   "items": [
+    [
+     "book",
+     "45% dhallinyarada ayaa wax akhriya"
+    ],
+    [
+     "people",
+     "65% dadka waaweyn: waxbarasho rasmi ah ma helin"
+    ],
+    [
+     "warning",
+     "90% faqriga aqooneed"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "cards",
+   "kicker": "Human Capital Index",
+   "title": "Wax-soo-saarka 18 sano",
+   "big": "13%",
+   "big_label": "carruurta Soomaaliyeed ayaa gaara wax-soo-saar buuxa",
+   "items": [
+    [
+     "chart",
+     "Maraykan: 75%"
+    ],
+    [
+     "chart",
+     "Yurub: 70%"
+    ],
+    [
+     "chart",
+     "Afrikada dhexe: 50%"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "icons",
+   "kicker": "Caqabadaha",
+   "title": "Afarta ugu waaweyn",
+   "items": [
+    [
+     "chalkboard",
+     "40% macallimiin tababaran"
+    ],
+    [
+     "warning",
+     "Tayo hooseysa"
+    ],
+    [
+     "document",
+     "Manhaj daciif ah"
+    ],
+    [
+     "computer",
+     "STEM oo liita"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "compare",
+   "kicker": "Isbeddelka loo baahan yahay",
+   "title": "Shahaado mise karti?",
+   "left": {
+    "label": "Hadda",
+    "icon": "document",
+    "color": "red",
+    "points": [
+     "Shahaado ku salaysan",
+     "Xifdin",
+     "Aqoon aragtiyeed"
+    ]
+   },
+   "right": {
+    "label": "Mustaqbalka",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Karti iyo xirfad",
+     "Waxa ardaygu qaban karo",
+     "Qiimeyn waxqabad"
+    ]
+   },
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "steps",
+   "kicker": "Soo-jeedinta",
+   "title": "Xalal waara",
+   "items": [
+    [
+     "check",
+     "Competence-based education"
+    ],
+    [
+     "money",
+     "Miisaaniyad 7% ilaa 20%"
+    ],
+    [
+     "eye",
+     "Kormeer iyo tayayn"
+    ],
+    [
+     "globe",
+     "Qurba-joogta: aqoon iyo maal"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "school",
+   "kicker": "Gunaanad",
+   "title": "Fursado ka weyn caqabadaha",
+   "sub": "Dhallinyaro badan, qurba-joog firfircoon iyo xiise sii kordhaya",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 2
+}

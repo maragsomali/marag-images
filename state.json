@@ -37,9 +37,11 @@
   "https://maragmagazine.so/dhallinyarada-iyo-dowladnimada-soomaaliya-jiil-fursad-la-aan-ah-iyo-heshiis-bulsho-oo-daci",
   "https://maragmagazine.so/dheelliga-ilbaxnimada-aadanaha-qaybta-2aad",
   "https://maragmagazine.so/fashilka-calmaaniyadda-ee-dalalka-muslimiinta-qaybtii-5aad",
-  "https://maragmagazine.so/yaa-hortaagan-dawladnimo-ka-hana-qaadda-dhul-udug-puntland-qaybta-1-aad"
+  "https://maragmagazine.so/yaa-hortaagan-dawladnimo-ka-hana-qaadda-dhul-udug-puntland-qaybta-1-aad",
+  "https://maragmagazine.so/xigashada-taariikhda-taariikhdu-ma-aha-warin-keliya",
+  "https://maragmagazine.so/dawladnimo-iyo-awood-barbar-socota-fahamka-kooxaha-hubaysan"
  ],
- "last_posted_date": "2026-12-30",
+ "last_posted_date": "2026-12-31",
  "tiktok": {
   "issue_url": "https://maragmagazine.so/cadadyo/cadadka-14-aad",
   "issues_index": "https://maragmagazine.so/cadadyo",
@@ -114,7 +116,10 @@
    "https://maragmagazine.so/jiil-dhaxli-doona-burbur-mise-yagleeli-doona-jamhuuriyad-godoonka-siyaasadeed-ee-dhallinyarada-iyo-loolanka-fog-ee-qaran-dhiska-soomaaliya",
    "https://maragmagazine.so/isbahaysiga-fowdada-iyo-kelitalisnimada-soomaaliya-mar-labaad-ma-geli-kartaa-kelitalisnimo-iyadoo-fowdo-ka-cararaysa",
    "https://maragmagazine.so/gooni-isu-taag-mise-midnimo-mustaqbalka-somaliland-iyo-soomaaliya-aqoonsiga-israel-kadib",
-   "https://maragmagazine.so/doorka-xisaabiyayaaasha-soomaaliyeed-ee-koboca-dhaqaalaha-dalka-iyo-kalsoonida-beesha-caalamka"
+   "https://maragmagazine.so/doorka-xisaabiyayaaasha-soomaaliyeed-ee-koboca-dhaqaalaha-dalka-iyo-kalsoonida-beesha-caalamka",
+   "https://maragmagazine.so/dhuxul-dambas-huwan-doorashooyinka-soomaalida-shuluggii-reerka-oo-isu-rogay-kelitalis",
+   "https://maragmagazine.so/taxanaha-diin-iyo-dawlad",
+   "https://maragmagazine.so/waxbarashada-puntland-ee-maanta-caqabadaha-jira-iyo-fursadaha-isbeddelka"
   ],
   "next_file_index": 1,
   "rule": "Main track starts at issue 19 and goes DOWN (19, 18, 17 ... 1). PRIORITY: when a new issue is published (usually around the 28th), switch videos to that new issue until all its articles are done (about 4 days at 3/day), then return to the main track where it stopped. Never repeat an article already in articles_done; skip such articles (issue 1 articles 1-4 are already done).",
@@ -128,9 +133,9 @@
    "tiktok/c15-a02.mp4"
   ],
   "last_videos": [
-   "tiktok/c14-a07.mp4",
-   "tiktok/c14-a08.mp4",
-   "tiktok/c14-a09.mp4"
+   "tiktok/c14-a10.mp4",
+   "tiktok/c14-a11.mp4",
+   "tiktok/c14-a12.mp4"
   ]
  },
  "latest_issue_number": 20,

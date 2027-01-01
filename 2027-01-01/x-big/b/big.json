@@ -1,0 +1,198 @@
+{
+ "issue": "Issue 17 · Aug 2026",
+ "short": "Law · Said Daud Mohamed",
+ "url": "https://maragmagazine.so/maxkamadda-dastuuriga-ah-muhiimadeeda-iyo-maqnaanshaheeda",
+ "pages": [
+  {
+   "kicker": "Law · Judiciary",
+   "title": "Somalia's Constitutional Court: why is it still missing?",
+   "blocks": [
+    {
+     "stats": [
+      [
+       "3",
+       "tiers of courts (Article 108 of the Constitution)"
+      ],
+      [
+       "5",
+       "judges on the Constitutional Court (Article 109B)"
+      ],
+      [
+       "2012",
+       "constitution adopted; the court still isn't fully working"
+      ]
+     ]
+    },
+    {
+     "h2": "The three tiers of the national judiciary"
+    },
+    {
+     "cards": [
+      [
+       "Constitutional Court",
+       "The top tier; checks that laws comply with the constitution."
+      ],
+      [
+       "Federal level",
+       "Courts of the Federal Government."
+      ],
+      [
+       "Member states",
+       "Courts of the Federal Member States."
+      ],
+      [
+       "The judges",
+       "A Chief Justice, a Deputy and three others."
+      ]
+     ]
+    },
+    {
+     "h2": "How the judges are appointed"
+    },
+    {
+     "timeline": [
+      [
+       "1",
+       "Judicial Service Commission (JSC)",
+       "Nominates the candidate judges."
+      ],
+      [
+       "2",
+       "Lower House of Parliament",
+       "Approves the nominees."
+      ],
+      [
+       "3",
+       "President of the Republic",
+       "Formally appoints the judges.",
+       true
+      ]
+     ]
+    }
+   ],
+   "caption": "Somalia's 2012 constitution created a Constitutional Court, yet none fully works today. Said Daud Mohamed explains: 3 court tiers, 5 judges, nominated by the JSC, approved by Parliament, appointed by the President.\n\nFull article in the first reply 👇\n\n#MaragMagazine"
+  },
+  {
+   "kicker": "Role and obstacles",
+   "title": "What it should do, and what stands in the way",
+   "blocks": [
+    {
+     "vs": {
+      "left": {
+       "label": "Its constitutional role",
+       "color": "green",
+       "points": [
+        "Interpret the constitution",
+        "Settle federal vs member-state disputes",
+        "Review laws passed by Parliament",
+        "Rule on impeaching the President"
+       ]
+      },
+      "right": {
+       "label": "Its absence",
+       "color": "red",
+       "points": [
+        "Constitutional disputes left unresolved",
+        "A vacuum filled by political decisions",
+        "Weak balance between the 3 branches",
+        "Constitution bent to political interests"
+       ]
+      }
+     }
+    },
+    {
+     "h2": "Why it keeps being delayed"
+    },
+    {
+     "timeline": [
+      [
+       "1991",
+       "Central state collapses",
+       "Repeated attempts to rebuild the judiciary follow."
+      ],
+      [
+       "2000",
+       "TNG formed at Arta",
+       "A push for formal courts; no working constitutional court."
+      ],
+      [
+       "14+ yrs",
+       "Constitutional review",
+       "Delayed the institutions the constitution created."
+      ],
+      [
+       "03/2026",
+       "Parliament passes final amendments",
+       "A public referendum is still pending.",
+       true
+      ],
+      [
+       "2026",
+       "Upper House Speaker",
+       "Calls to speed up the JSC and the Constitutional Court."
+      ]
+     ]
+    },
+    {
+     "chips": [
+      "JSC not fully functioning",
+      "Federal vs member-state tensions",
+      "Judiciary law written for a central, not federal, state"
+     ]
+    }
+   ],
+   "caption": "The Constitutional Court should interpret the constitution, settle federal-state disputes and review laws. Its absence leaves a vacuum filled by politics. Causes: an idle JSC, a 14+ year review and recurring tensions.\n\nFull article in the first reply 👇\n\n#MaragMagazine"
+  },
+  {
+   "kicker": "The way forward",
+   "title": "Five conditions to build the court",
+   "blocks": [
+    {
+     "cards": [
+      [
+       "Activate the JSC",
+       "The Judicial Service Commission is the only body that can nominate judges."
+      ],
+      [
+       "Finish the constitution",
+       "Complete the review and a referendum that all sides accept."
+      ],
+      [
+       "Political consensus",
+       "A neutral court that no side sees as leaning the other way."
+      ],
+      [
+       "Qualified judges",
+       "Versed in law, Sharia and custom; free of political pressure."
+      ]
+     ]
+    },
+    {
+     "card": [
+      "Public awareness and trust",
+      "Link the Constitutional Court with Islamic Sharia and customary law (xeer) so it reflects Somali society's values and needs."
+     ],
+     "n": "5"
+    },
+    {
+     "quote": "Building the Constitutional Court cannot wait for full political stability; it is one of the foundations of that stability.",
+     "who": "The article's conclusion"
+    },
+    {
+     "questions": [
+      "Who benefits while the Constitutional Court stays absent?",
+      "Can the court be built while the public referendum is still pending?"
+     ]
+    },
+    {
+     "author": {
+      "initials": "SM",
+      "name": "Said Daud Mohamed (Siciid Daauud Maxamed)",
+      "bio": "Analyst who writes on law and Somalia's judicial system."
+     }
+    }
+   ],
+   "caption": "Five conditions: an active JSC, a finished constitution approved by referendum, real political consensus, qualified independent judges and public trust. The court can't wait for stability; it helps create it.\n\nFull article in the first reply 👇\n\n#MaragMagazine"
+  }
+ ]
+}

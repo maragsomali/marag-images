@@ -1,0 +1,177 @@
+{
+ "issue": "Cadadka 14-aad · May 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "book",
+   "kicker": "Dhaqan · C. A. Muumin",
+   "title": "Garanwaynaye, guntu waa tee?",
+   "sub": "Erayada 'gun' iyo 'gob' ee afka iyo dhaqanka Soomaalida",
+   "note": "Laba eray oo isku aag ka shaqeeya",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "cards",
+   "kicker": "Adeegsiga afka",
+   "title": "Gun aan maag ahayn",
+   "items": [
+    [
+     "globe",
+     "Ceelka guntiisa"
+    ],
+    [
+     "globe",
+     "Geedka guntiisa"
+    ],
+    [
+     "people",
+     "Haani gun bay ka tolantaa"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "steps",
+   "kicker": "Qaamuuska Keenadiid",
+   "title": "Afarta macne ee 'gun'",
+   "items": [
+    [
+     "person",
+     "Aan nasab ahayn"
+    ],
+    [
+     "people",
+     "Dadweynaha talada haya"
+    ],
+    [
+     "building",
+     "Aan reer-magaalnimo lahayn"
+    ],
+    [
+     "flag",
+     "Dad la gumeysto"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "icons",
+   "kicker": "Macnaha mideeya",
+   "title": "Dhammaan waa 'hoos'",
+   "items": [
+    [
+     "chart",
+     "Hoosayn dhalasho"
+    ],
+    [
+     "people",
+     "Taliska hoose"
+    ],
+    [
+     "warning",
+     "Dhaqan hooseeya"
+    ],
+    [
+     "lock",
+     "Gumeysi: hoos la mariyey"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "compare",
+   "kicker": "Suugaanta",
+   "title": "Gob iyo gun gabayada",
+   "left": {
+    "label": "Sayid Maxamed",
+    "icon": "megaphone",
+    "color": "blue",
+    "points": [
+     "Gobannimo dhammaanteed",
+     "Cadowga: gun",
+     "Gumeysi-diid"
+    ]
+   },
+   "right": {
+    "label": "Cilmi-carab Cabdi",
+    "icon": "book",
+    "color": "green",
+    "points": [
+     "Gob liciifta ah",
+     "Salaan: gun xoog leh",
+     "Xooggu waa laba maalmood"
+    ]
+   },
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "cards",
+   "kicker": "Dhibka",
+   "title": "Dhib ka badan dheef",
+   "items": [
+    [
+     "warning",
+     "Sheegasho sarrayn dhalasho"
+    ],
+    [
+     "money",
+     "Sarrayn dhaqaale iyo dhuleed"
+    ],
+    [
+     "cross",
+     "Ismaan-dhaaf iyo colaad"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "hero",
+   "icon": "warning",
+   "kicker": "Taariikhda",
+   "title": "Kii ugu horreeyey: Ibliis",
+   "sub": "Wuxuu ku faanay inuu dab ka abuurmay, Aadanna dhoobo",
+   "note": "Gun is-mooday gob",
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "steps",
+   "kicker": "Qur'aanka",
+   "title": "Nebiyada iyo kibirka",
+   "items": [
+    [
+     "people",
+     "Nuux: raacdayaashiisa gun lagu caayay"
+    ],
+    [
+     "lightbulb",
+     "Nebiyada: gob waa ninkii Alle yaqaan"
+    ],
+    [
+     "book",
+     "Nebi Maxamed: abtirku falxumada ma hor mariyo"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "scales",
+   "kicker": "Gunaanad",
+   "title": "Gobtu waa iimaan iyo camal",
+   "sub": "Kala sarraynta dhabta ahi waxay ka dhalataa falsamida, ma aha abtirka",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 0
+}

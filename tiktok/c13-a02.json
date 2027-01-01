@@ -1,0 +1,200 @@
+{
+ "issue": "Cadadka 13-aad · Apr 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "computer",
+   "kicker": "Bulsho · C. M. Saciid",
+   "title": "Waxbarasho iyo tiknoolajiyad",
+   "sub": "Qaab-dhismeed lagu horumarin karo waxbarasho wax-ku-ool ah",
+   "note": "Ka baxsan shaashadaha oo keliya",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "icons",
+   "kicker": "Qeexid",
+   "title": "Maxay tahay isku-dhafku?",
+   "items": [
+    [
+     "globe",
+     "NFES: qalab maalinle ah"
+    ],
+    [
+     "school",
+     "Dugsi iyo jaamacad"
+    ],
+    [
+     "lightbulb",
+     "ISTE: qayb dabiici ah"
+    ],
+    [
+     "check",
+     "Xallinta dhibaatooyinka"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "steps",
+   "kicker": "Aragtida TPACK",
+   "title": "Saddex aqoon",
+   "items": [
+    [
+     "book",
+     "Maaddada (Content)"
+    ],
+    [
+     "chalkboard",
+     "Habka baridda (Pedagogy)"
+    ],
+    [
+     "computer",
+     "Tiknoolajiyadda (Technology)"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "compare",
+   "kicker": "Soomaaliya maanta",
+   "title": "Aasaasi iyo horumarsan",
+   "left": {
+    "label": "Sare",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Projector-ka",
+     "Software-ka xafiiska",
+     "Qalab aasaasi ah"
+    ]
+   },
+   "right": {
+    "label": "Hooseeya",
+    "icon": "warning",
+    "color": "red",
+    "points": [
+     "Barid casri ah",
+     "Tiknoolajiyad horumarsan",
+     "Isticmaal xeeladaysan"
+    ]
+   },
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "cards",
+   "kicker": "Caqabadaha",
+   "title": "Saddexda ugu waaweyn",
+   "items": [
+    [
+     "person",
+     "Farqiga xirfadda"
+    ],
+    [
+     "warning",
+     "Kaabayaal aan deggenayn"
+    ],
+    [
+     "document",
+     "Qorshe istaraatiiji la'aan"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "icons",
+   "kicker": "Faa'iidooyinka",
+   "title": "Maxaa laga helayaa?",
+   "items": [
+    [
+     "people",
+     "Barasho firfircoon"
+    ],
+    [
+     "lightbulb",
+     "Fikir falanqayn"
+    ],
+    [
+     "globe",
+     "Miyi iyo magaalo"
+    ],
+    [
+     "scales",
+     "Waxbarasho loo siman yahay"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "steps",
+   "kicker": "Qaabka RIPPLES",
+   "title": "Isbeddel nidaamsan",
+   "items": [
+    [
+     "money",
+     "Maalgelin joogto ah"
+    ],
+    [
+     "building",
+     "Kaabayaal"
+    ],
+    [
+     "chalkboard",
+     "Tababar"
+    ],
+    [
+     "document",
+     "Siyaasado cad"
+    ],
+    [
+     "eye",
+     "Qiimeyn"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "cards",
+   "kicker": "Talo-bixin",
+   "title": "Waxa loo baahan yahay",
+   "items": [
+    [
+     "chalkboard",
+     "Macallimiinta: TPACK"
+    ],
+    [
+     "globe",
+     "Internet iyo koronto miyiga"
+    ],
+    [
+     "document",
+     "Imtixaan xirfad dijitaal"
+    ],
+    [
+     "robot",
+     "AI si anshax leh"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "chalkboard",
+   "kicker": "Gunaanad",
+   "title": "Macallinka ayaa hoggaamiya",
+   "sub": "Tiknoolajiyaddu waa qalab; isbeddelka waxaa wada macallin la taageeray",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 1
+}

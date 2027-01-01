@@ -1,0 +1,180 @@
+{
+ "issue": "Cadadka 13-aad · Apr 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "people",
+   "kicker": "Bulsho · C. A. Muumin",
+   "title": "Dhitadu waa dhallinyarada",
+   "sub": "Faya-dhowrka faca soo aaddan ee suugaanta Soomaaliyeed",
+   "note": "Maahmaah, gabay iyo taariikh",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "cards",
+   "kicker": "Maahmaahda",
+   "title": "Xoolo iyo dad",
+   "items": [
+    [
+     "money",
+     "Ninkuu xoolo la maago"
+    ],
+    [
+     "people",
+     "Dadkeeduu siiyaa"
+    ],
+    [
+     "warning",
+     "Waayeel aan dhaxle lahayn: guri madow"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "icons",
+   "kicker": "Dulucda",
+   "title": "Dhallinyaradu waa",
+   "items": [
+    [
+     "lock",
+     "Ilaalada xoolaha"
+    ],
+    [
+     "clock",
+     "Mustaqbalka beesha"
+    ],
+    [
+     "person",
+     "Dhaxalka qoyska"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "timeline",
+   "kicker": "Silsiladda Guba",
+   "title": "Maxamed Fiin iyo Cali Dhuux",
+   "items": [
+    [
+     "1930",
+     "Guba waa bilaabmay"
+    ],
+    [
+     "Fiin",
+     "Reer Cali waa 'gaasir'"
+    ],
+    [
+     "1950",
+     "Silsiladdu way dhammaatay"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "compare",
+   "kicker": "Waayeelka hore",
+   "title": "Doorsoonka da'yarta",
+   "left": {
+    "label": "Korriimo",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Dhallinyaro hanaqaad ah",
+     "Aayo la sugo",
+     "Beesha oo xoogaysata"
+    ]
+   },
+   "right": {
+    "label": "Bayr",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "'Dadkeenna ma aha'",
+     "Caqiido beddelantay",
+     "Cid kale u jooga"
+    ]
+   },
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "steps",
+   "kicker": "Gumeysiga",
+   "title": "1900-aadkii kadib",
+   "items": [
+    [
+     "flag",
+     "Gumeystuhu wuu yimid"
+    ],
+    [
+     "school",
+     "Dhallinyaro la laylyey"
+    ],
+    [
+     "warning",
+     "Doorsoon dhaqan iyo diin"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "cards",
+   "kicker": "Sayid Maxamed",
+   "title": "Digniinta Daraawiishta",
+   "items": [
+    [
+     "megaphone",
+     "U digay dhallinyarada"
+    ],
+    [
+     "book",
+     "Diinta gaalada la baray"
+    ],
+    [
+     "check",
+     "Dariiqa Rasuulka ha ka leexanina"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "cards",
+   "kicker": "Gobannimada kadib",
+   "title": "Indheergaradka",
+   "items": [
+    [
+     "person",
+     "Guhaad Cabdi-Gahayr"
+    ],
+    [
+     "eye",
+     "Gaalkii wuu tagay, dhaqankiisii ma guurin"
+    ],
+    [
+     "person",
+     "Axmed Ismaaciil Qaasin"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "people",
+   "kicker": "Gunaanad",
+   "title": "Da'yartu waa mustaqbalka",
+   "sub": "Soomaalidu waxay u dhug lahayd dhawrista iyo korriimada faca soo aaddan",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 2
+}

@@ -1,0 +1,200 @@
+{
+ "issue": "Issue 13 · Apr 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "computer",
+   "kicker": "Society · A. M. Said",
+   "title": "Education meets technology",
+   "sub": "A framework for more effective learning in Somalia",
+   "note": "More than just screens",
+   "start": 0,
+   "end": 15
+  },
+  {
+   "type": "icons",
+   "kicker": "Definition",
+   "title": "What is integration?",
+   "items": [
+    [
+     "globe",
+     "NFES: everyday tools"
+    ],
+    [
+     "school",
+     "Schools and universities"
+    ],
+    [
+     "lightbulb",
+     "ISTE: a natural part"
+    ],
+    [
+     "check",
+     "Solving problems"
+    ]
+   ],
+   "start": 15,
+   "end": 30
+  },
+  {
+   "type": "steps",
+   "kicker": "The TPACK model",
+   "title": "Three kinds of knowledge",
+   "items": [
+    [
+     "book",
+     "Content"
+    ],
+    [
+     "chalkboard",
+     "Pedagogy"
+    ],
+    [
+     "computer",
+     "Technology"
+    ]
+   ],
+   "start": 30,
+   "end": 45
+  },
+  {
+   "type": "compare",
+   "kicker": "Somalia today",
+   "title": "Basic vs advanced",
+   "left": {
+    "label": "High",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Projectors",
+     "Office software",
+     "Basic tools"
+    ]
+   },
+   "right": {
+    "label": "Low",
+    "icon": "warning",
+    "color": "red",
+    "points": [
+     "Modern teaching",
+     "Advanced technology",
+     "Strategic use"
+    ]
+   },
+   "start": 45,
+   "end": 60
+  },
+  {
+   "type": "cards",
+   "kicker": "Obstacles",
+   "title": "The big three",
+   "items": [
+    [
+     "person",
+     "Skills gap"
+    ],
+    [
+     "warning",
+     "Unstable infrastructure"
+    ],
+    [
+     "document",
+     "No strategic plan"
+    ]
+   ],
+   "start": 60,
+   "end": 75
+  },
+  {
+   "type": "icons",
+   "kicker": "Benefits",
+   "title": "What it offers",
+   "items": [
+    [
+     "people",
+     "Active learning"
+    ],
+    [
+     "lightbulb",
+     "Critical thinking"
+    ],
+    [
+     "globe",
+     "Rural-urban gap narrows"
+    ],
+    [
+     "scales",
+     "Equitable learning"
+    ]
+   ],
+   "start": 75,
+   "end": 90
+  },
+  {
+   "type": "steps",
+   "kicker": "The RIPPLES model",
+   "title": "Systemic change",
+   "items": [
+    [
+     "money",
+     "Steady funding"
+    ],
+    [
+     "building",
+     "Infrastructure"
+    ],
+    [
+     "chalkboard",
+     "Training"
+    ],
+    [
+     "document",
+     "Clear policies"
+    ],
+    [
+     "eye",
+     "Evaluation"
+    ]
+   ],
+   "start": 90,
+   "end": 105
+  },
+  {
+   "type": "cards",
+   "kicker": "Recommendations",
+   "title": "What is needed",
+   "items": [
+    [
+     "chalkboard",
+     "Train teachers in TPACK"
+    ],
+    [
+     "globe",
+     "Rural internet and power"
+    ],
+    [
+     "document",
+     "Test digital skills"
+    ],
+    [
+     "robot",
+     "Use AI ethically"
+    ]
+   ],
+   "start": 105,
+   "end": 120
+  },
+  {
+   "type": "hero",
+   "icon": "chalkboard",
+   "kicker": "Conclusion",
+   "title": "Teachers lead the change",
+   "sub": "Technology is a tool; supported teachers turn it into learning",
+   "note": "Read the full article: maragmagazine.so",
+   "outro": true,
+   "start": 120,
+   "end": 135
+  }
+ ],
+ "music_variant": 1
+}

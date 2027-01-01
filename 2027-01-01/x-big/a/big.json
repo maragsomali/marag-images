@@ -1,0 +1,188 @@
+{
+ "issue": "Issue 17 · Aug 2026",
+ "short": "Politics · Abdirahman Korshe",
+ "url": "https://maragmagazine.so/tilmaamaha-bulsho-xor-ah",
+ "pages": [
+  {
+   "kicker": "Politics · Comparison",
+   "title": "A free society: Al-Ghazali vs Nigel Ashford",
+   "blocks": [
+    {
+     "stats": [
+      [
+       "1917–96",
+       "Sheikh Muhammad al-Ghazali: Egyptian scholar trained at Al-Azhar"
+      ],
+      [
+       "1948",
+       "10 Dec: the UN proclaims the Universal Declaration of Human Rights in Paris"
+      ],
+      [
+       "31",
+       "rights articles in Chapter 2 of Somalia's Federal Constitution"
+      ]
+     ]
+    },
+    {
+     "h2": "Two thinkers, two books"
+    },
+    {
+     "vs": {
+      "left": {
+       "label": "Muhammad al-Ghazali",
+       "color": "green",
+       "points": [
+        "Leader of 20th-century Islamic renewal thought",
+        "Book: Human Rights between Islam and the UN Declaration",
+        "Social justice, ethics, opposing tyranny"
+       ]
+      },
+      "right": {
+       "label": "Nigel Ashford",
+       "color": "blue",
+       "points": [
+        "British scholar; former Professor of Politics, Staffordshire University",
+        "Book: Principles for a Free Society",
+        "Project of the Jarl Hjalmarson Foundation"
+       ]
+      }
+     }
+    },
+    {
+     "card": [
+      "What is a free society?",
+      "Not just the sum of its members' and families' rights, but a self-reinforcing system of core principles working in balance. Remove one and the others suffer (Ashford)."
+     ],
+     "n": "1"
+    },
+    {
+     "chips": [
+      "Individual liberty",
+      "Property",
+      "Free enterprise",
+      "Rule of law",
+      "Civil society"
+     ]
+    },
+    {
+     "note": "The author says Ashford holds some views that overstep freedom, but many that fit human nature and Islamic principles."
+    }
+   ],
+   "caption": "What makes a society free? Abdirahman Korshe compares Sheikh Muhammad al-Ghazali's Islamic view of rights with Nigel Ashford's Principles for a Free Society: liberty, property, free enterprise, rule of law.\n\nFull article in the first reply 👇\n\n#MaragMagazine"
+  },
+  {
+   "kicker": "Agreement and disagreement",
+   "title": "Where they meet, and where they part",
+   "blocks": [
+    {
+     "h2": "They agree on"
+    },
+    {
+     "chips": [
+      "No one may be oppressed",
+      "Equality before the law",
+      "Protect life and property",
+      "Limit state power",
+      "Independent judiciary",
+      "Freedom of thought and opinion",
+      "Reject discrimination"
+     ]
+    },
+    {
+     "h2": "They disagree on"
+    },
+    {
+     "table": {
+      "head": [
+       "Issue",
+       "Al-Ghazali",
+       "Ashford"
+      ],
+      "colors": [
+       "navy",
+       "green",
+       "blue"
+      ],
+      "rows": [
+       [
+        "Source of rights",
+        "God honoured humankind (Al-Isra 17:70); a religious basis that does not change",
+        "Universal ethics and natural rights that belong to the individual"
+       ],
+       [
+        "Property",
+        "Lawful, but carries social duty; monopoly and exploiting the poor are wrong",
+        "Free market; rich and poor outcomes are no injustice (capitalism)"
+       ],
+       [
+        "Social justice",
+        "Society and state must support the vulnerable",
+        "Only fair rules and procedures, not a result to reach"
+       ]
+      ]
+     }
+    },
+    {
+     "quote": "There is no right without responsibility: you hold rights, and you answer for the rights of others.",
+     "who": "Al-Ghazali's idea, as the article puts it"
+    }
+   ],
+   "caption": "Both books agree no one may be oppressed, all are equal before the law and state power must be limited. They split on where rights come from (God vs natural rights), on property and on social justice.\n\nFull article in the first reply 👇\n\n#MaragMagazine"
+  },
+  {
+   "kicker": "Somalia today",
+   "title": "The free society Somalia needs",
+   "blocks": [
+    {
+     "card": [
+      "Islam came first",
+      "The Qur'an and Sunnah set out human rights 1,400 years before the 1948 UN Declaration. The West does not apply its principles evenly; Gaza is an example."
+     ],
+     "n": "!"
+    },
+    {
+     "cards": [
+      [
+       "Human dignity",
+       "Protect every person's dignity and respect their rights."
+      ],
+      [
+       "Law above all",
+       "Equal for all, above leaders and citizens alike."
+      ],
+      [
+       "Independent courts",
+       "Just rulings; anyone wronged can sue and hold others to account."
+      ],
+      [
+       "Security",
+       "No torture or abuse; privacy and property protected."
+      ],
+      [
+       "Social justice",
+       "Education, health and work; protect the vulnerable and minorities."
+      ],
+      [
+       "Freedom + duty",
+       "Free speech and politics, without harming others' rights."
+      ]
+     ]
+    },
+    {
+     "questions": [
+      "Do Somali citizens actually enjoy the 31 constitutional rights, or does injustice persist?",
+      "Can a society split by clan and division ever protect its people's rights?"
+     ]
+    },
+    {
+     "author": {
+      "initials": "AC",
+      "name": "Abdirahman Abdirizak Abdirahman (Korshe)",
+      "bio": "Long-time humanitarian and education professional; now chair of the Puntland Non-State Actors Association (PUNSAA), Puntland's civil-society umbrella."
+     }
+    }
+   ],
+   "caption": "Somalia's constitution lists 31 rights articles. But do citizens enjoy them? Korshe argues clan division lets the political class trample rights; only a united society with one voice can make them real.\n\nFull article in the first reply 👇\n\n#MaragMagazine"
+  }
+ ]
+}

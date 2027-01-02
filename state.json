@@ -41,9 +41,11 @@
   "https://maragmagazine.so/xigashada-taariikhda-taariikhdu-ma-aha-warin-keliya",
   "https://maragmagazine.so/dawladnimo-iyo-awood-barbar-socota-fahamka-kooxaha-hubaysan",
   "https://maragmagazine.so/tilmaamaha-bulsho-xor-ah",
-  "https://maragmagazine.so/maxkamadda-dastuuriga-ah-muhiimadeeda-iyo-maqnaanshaheeda"
+  "https://maragmagazine.so/maxkamadda-dastuuriga-ah-muhiimadeeda-iyo-maqnaanshaheeda",
+  "https://maragmagazine.so/hoggaanka-dhaqanka-soomaaliyeed-doorkii-soo-jireenka-ahaa-iyo-caqabadaha-maanta",
+  "https://maragmagazine.so/taxanaha-diin-iyo-dawlad-qaybtii-4-aad"
  ],
- "last_posted_date": "2027-01-01",
+ "last_posted_date": "2027-01-02",
  "tiktok": {
   "issue_url": "https://maragmagazine.so/cadadyo/cadadka-13-aad",
   "issues_index": "https://maragmagazine.so/cadadyo",
@@ -124,7 +126,10 @@
    "https://maragmagazine.so/waxbarashada-puntland-ee-maanta-caqabadaha-jira-iyo-fursadaha-isbeddelka",
    "https://maragmagazine.so/garanwaynaye-guntu-waa-tee",
    "https://maragmagazine.so/isku-dhafka-waxbarashada-iyo-tiknoolajiyadda-qaab-dhismeed-lagu-horumarin-karo-waxbarasho-wax-ku-ool-ah",
-   "https://maragmagazine.so/dhitadu-waa-dhallinyarada-faya-dhowrka-faca-soo-aaddan"
+   "https://maragmagazine.so/dhitadu-waa-dhallinyarada-faya-dhowrka-faca-soo-aaddan",
+   "https://maragmagazine.so/khayraadka-kalluumaysiga-soomaaliya-maxaa-ka-hor-taagan-ka-faaiidaysigiisa-maxaase-fursado-ah-oo-jira",
+   "https://maragmagazine.so/qaadka-iyo-saamayntiisa-bulshada-dhibaatada-taagan-iyo-baahida-wacyigelineed-qaybta-1-aad",
+   "https://maragmagazine.so/puntland-caqadaha-hortaagan-ka-gudbidda-nidaamka-qabiilka-iyo-higsiga-dawladnimo-ku-dhisan-hayado-institutionalization"
   ],
   "next_file_index": 1,
   "rule": "Main track starts at issue 19 and goes DOWN (19, 18, 17 ... 1). PRIORITY: when a new issue is published (usually around the 28th), switch videos to that new issue until all its articles are done (about 4 days at 3/day), then return to the main track where it stopped. Never repeat an article already in articles_done; skip such articles (issue 1 articles 1-4 are already done).",
@@ -138,9 +143,9 @@
    "tiktok/c15-a02.mp4"
   ],
   "last_videos": [
-   "tiktok/c14-a13.mp4",
-   "tiktok/c13-a02.mp4",
-   "tiktok/c13-a03.mp4"
+   "tiktok/c13-a04.mp4",
+   "tiktok/c13-a05.mp4",
+   "tiktok/c13-a06.mp4"
   ]
  },
  "latest_issue_number": 20,

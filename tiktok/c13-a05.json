@@ -1,0 +1,204 @@
+{
+ "issue": "Cadadka 13-aad · Apr 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "warning",
+   "kicker": "Bulsho · Qaybta 1aad",
+   "title": "Qaadka: dhibaatada taagan",
+   "sub": "Caafimaad, bulsho iyo dhaqaale: baahida wacyigelin",
+   "note": "Qeexitaanno, astaamo iyo noocyo",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "icons",
+   "kicker": "Saamaynta",
+   "title": "Maxaa uu taabtaa?",
+   "items": [
+    [
+     "person",
+     "Caafimaadka jirka"
+    ],
+    [
+     "lightbulb",
+     "Maskaxda"
+    ],
+    [
+     "money",
+     "Dhaqaalaha qoyska"
+    ],
+    [
+     "chart",
+     "Wax-soo-saarka"
+    ]
+   ],
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "timeline",
+   "kicker": "Aqoonyahannada",
+   "title": "Sidee loo qeexay?",
+   "items": [
+    [
+     "1952",
+     "Peters: waa la qaayibi karaa"
+    ],
+    [
+     "1976",
+     "Keenadiid: maanka doorsha"
+    ],
+    [
+     "1983",
+     "Zahraan: ka sun badan khamri"
+    ],
+    [
+     "1988",
+     "Yalaxow: caqliga qaaday"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "cards",
+   "kicker": "Maxaa ku jira?",
+   "title": "Maaddooyinka",
+   "items": [
+    [
+     "warning",
+     "Cathine (kaathiin)"
+    ],
+    [
+     "cross",
+     "Tannins: dheefshiidka"
+    ],
+    [
+     "clock",
+     "Hurdo la'aan (araq)"
+    ]
+   ],
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "steps",
+   "kicker": "Qaayibka",
+   "title": "Astaamaha lagu garto",
+   "items": [
+    [
+     "person",
+     "Dadka ka fogaansho"
+    ],
+    [
+     "cross",
+     "Is-daryeel la'aan"
+    ],
+    [
+     "clock",
+     "Wahsi joogta ah"
+    ],
+    [
+     "warning",
+     "Faro gariir, dhidid"
+    ],
+    [
+     "megaphone",
+     "Xanaaq degdeg ah"
+    ],
+    [
+     "money",
+     "Alaab la iibiyo"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "cards",
+   "kicker": "Noocyada",
+   "title": "Magacyada qaadka",
+   "items": [
+    [
+     "book",
+     "Catha edulis iyo Catha spinosa"
+    ],
+    [
+     "globe",
+     "Harari, Miirow, Baga, Gangeti"
+    ],
+    [
+     "warning",
+     "Giza-bomb: aad loogu wareero"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "icons",
+   "kicker": "Halka uu ka baxo",
+   "title": "Dalalka",
+   "items": [
+    [
+     "flag",
+     "Itoobiya: Harar"
+    ],
+    [
+     "flag",
+     "Kenya"
+    ],
+    [
+     "flag",
+     "Yaman"
+    ],
+    [
+     "flag",
+     "Soomaaliya: wax yar"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "compare",
+   "kicker": "Aragtida",
+   "title": "Dhaqan mise dhib?",
+   "left": {
+    "label": "Qaar",
+    "icon": "people",
+    "color": "blue",
+    "points": [
+     "Dhaqan maalinle ah",
+     "Madadaalo",
+     "Kulan bulsho"
+    ]
+   },
+   "right": {
+    "label": "Xaqiiqda",
+    "icon": "warning",
+    "color": "red",
+    "points": [
+     "Dhib caafimaad",
+     "Culays dhaqaale",
+     "Horumar la'aan"
+    ]
+   },
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "megaphone",
+   "kicker": "Gunaanad",
+   "title": "Waqtigu waa wacyigelin",
+   "sub": "Dood cilmi ah iyo dib-u-eegis dhab ah oo mustaqbalka jiilasha soo koraya",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 1
+}

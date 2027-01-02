@@ -1,0 +1,202 @@
+{
+ "issue": "Cadadka 13-aad · Apr 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "building",
+   "kicker": "Siyaasad · Zakaria Rabiica",
+   "title": "Puntland: qabiil mise hay'ado?",
+   "sub": "Caqabadaha hortaagan dawladnimo ku dhisan hay'ado",
+   "note": "Rubuc qarni kadib aasaaskii",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "compare",
+   "kicker": "25+ sano",
+   "title": "Guul iyo dhib",
+   "left": {
+    "label": "Horumar",
+    "icon": "check",
+    "color": "green",
+    "points": [
+     "Amni",
+     "Maamul",
+     "Xasillooni"
+    ]
+   },
+   "right": {
+    "label": "Dhibaato",
+    "icon": "cross",
+    "color": "red",
+    "points": [
+     "Hay'ado daciif",
+     "Musuqmaasuq",
+     "Kalsooni yar"
+    ]
+   },
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "cards",
+   "kicker": "Institutionalization",
+   "title": "Waa maxay?",
+   "items": [
+    [
+     "building",
+     "Hay'aduhu way ka awood badan yihiin"
+    ],
+    [
+     "person",
+     "Shakhsiyaadka"
+    ],
+    [
+     "people",
+     "Iyo qabaa'ilka"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "compare",
+   "kicker": "Isku dhac",
+   "title": "Laba nidaam",
+   "left": {
+    "label": "Qabiil",
+    "icon": "people",
+    "color": "blue",
+    "points": [
+     "Xaqiiqo bulsheed",
+     "Maareyn khilaaf",
+     "Is-difaac"
+    ]
+   },
+   "right": {
+    "label": "Dawlad casri ah",
+    "icon": "scales",
+    "color": "green",
+    "points": [
+     "Sinnaan",
+     "Caddaalad",
+     "Hufnaan"
+    ]
+   },
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "icons",
+   "kicker": "Kooxaysi",
+   "title": "Magaca beesha",
+   "items": [
+    [
+     "people",
+     "Kooxo yar"
+    ],
+    [
+     "money",
+     "Xakameeya kheyraadka"
+    ],
+    [
+     "lock",
+     "Gaashaan xisaabtan"
+    ],
+    [
+     "warning",
+     "Jago aan karti ahayn"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "steps",
+   "kicker": "Hay'adaha",
+   "title": "Maamul-xumada",
+   "items": [
+    [
+     "gavel",
+     "Garsoor aan madax-bannaanayn"
+    ],
+    [
+     "building",
+     "Fulin dano gaar ah"
+    ],
+    [
+     "scales",
+     "Sharci la kala doorto"
+    ],
+    [
+     "money",
+     "Qandaraas eex ah"
+    ]
+   ],
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "cards",
+   "kicker": "Siyaasadda",
+   "title": "Tartan qabiil",
+   "items": [
+    [
+     "people",
+     "Isbahaysiyo qabiil"
+    ],
+    [
+     "megaphone",
+     "'Yaa matalaya?' halkii barnaamij"
+    ],
+    [
+     "eye",
+     "Xisaabtan yar"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "steps",
+   "kicker": "Jidka xalka",
+   "title": "Dib-u-habayn",
+   "items": [
+    [
+     "megaphone",
+     "Wacyigelin bulsho"
+    ],
+    [
+     "ballot",
+     "Doorashooyin hufan"
+    ],
+    [
+     "school",
+     "Shaqaale karti ku yimid"
+    ],
+    [
+     "gavel",
+     "Garsoor madax-bannaan"
+    ],
+    [
+     "lock",
+     "La dagaal musuqmaasuq"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "people",
+   "kicker": "Gunaanad",
+   "title": "Jiil jebiya wareegga",
+   "sub": "Dhalinyarada iyo aqoonyahanku waa inay ka gudbaan xayndaabka qabiilka",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 2
+}

@@ -1,0 +1,204 @@
+{
+ "issue": "Issue 13 · Apr 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "warning",
+   "kicker": "Society · Part 1",
+   "title": "Khat: a standing crisis",
+   "sub": "Health, society and money: the need for awareness",
+   "note": "Definitions, signs and types",
+   "start": 0,
+   "end": 15
+  },
+  {
+   "type": "icons",
+   "kicker": "The impact",
+   "title": "What it harms",
+   "items": [
+    [
+     "person",
+     "Physical health"
+    ],
+    [
+     "lightbulb",
+     "The mind"
+    ],
+    [
+     "money",
+     "Family finances"
+    ],
+    [
+     "chart",
+     "Productivity"
+    ]
+   ],
+   "start": 15,
+   "end": 30
+  },
+  {
+   "type": "timeline",
+   "kicker": "The scholars",
+   "title": "How it was defined",
+   "items": [
+    [
+     "1952",
+     "Peters: addictive"
+    ],
+    [
+     "1976",
+     "Keenadiid: mind-altering"
+    ],
+    [
+     "1983",
+     "Zahraan: worse than alcohol"
+    ],
+    [
+     "1988",
+     "Yalaxow: robs the mind"
+    ]
+   ],
+   "start": 30,
+   "end": 45
+  },
+  {
+   "type": "cards",
+   "kicker": "What is in it?",
+   "title": "Its substances",
+   "items": [
+    [
+     "warning",
+     "Cathine"
+    ],
+    [
+     "cross",
+     "Tannins: hurt digestion"
+    ],
+    [
+     "clock",
+     "Sleeplessness"
+    ]
+   ],
+   "start": 45,
+   "end": 60
+  },
+  {
+   "type": "steps",
+   "kicker": "Addiction",
+   "title": "Warning signs",
+   "items": [
+    [
+     "person",
+     "Withdrawing from people"
+    ],
+    [
+     "cross",
+     "Neglecting hygiene"
+    ],
+    [
+     "clock",
+     "Constant lethargy"
+    ],
+    [
+     "warning",
+     "Shaking, sweating"
+    ],
+    [
+     "megaphone",
+     "Quick temper"
+    ],
+    [
+     "money",
+     "Selling valuables"
+    ]
+   ],
+   "start": 60,
+   "end": 75
+  },
+  {
+   "type": "cards",
+   "kicker": "Types",
+   "title": "Names of khat",
+   "items": [
+    [
+     "book",
+     "Catha edulis and Catha spinosa"
+    ],
+    [
+     "globe",
+     "Harari, Miraa, Baga, Gangeti"
+    ],
+    [
+     "warning",
+     "Giza-bomb: very intoxicating"
+    ]
+   ],
+   "start": 75,
+   "end": 90
+  },
+  {
+   "type": "icons",
+   "kicker": "Where it grows",
+   "title": "The countries",
+   "items": [
+    [
+     "flag",
+     "Ethiopia: Harar"
+    ],
+    [
+     "flag",
+     "Kenya"
+    ],
+    [
+     "flag",
+     "Yemen"
+    ],
+    [
+     "flag",
+     "Somalia: a little"
+    ]
+   ],
+   "start": 90,
+   "end": 105
+  },
+  {
+   "type": "compare",
+   "kicker": "Two views",
+   "title": "Culture or harm?",
+   "left": {
+    "label": "Some say",
+    "icon": "people",
+    "color": "blue",
+    "points": [
+     "Daily custom",
+     "Entertainment",
+     "Social gathering"
+    ]
+   },
+   "right": {
+    "label": "The reality",
+    "icon": "warning",
+    "color": "red",
+    "points": [
+     "Health damage",
+     "Financial burden",
+     "Lost progress"
+    ]
+   },
+   "start": 105,
+   "end": 120
+  },
+  {
+   "type": "hero",
+   "icon": "megaphone",
+   "kicker": "Conclusion",
+   "title": "Time for awareness",
+   "sub": "A serious, evidence-based debate for the sake of the next generations",
+   "note": "Read the full article: maragmagazine.so",
+   "outro": true,
+   "start": 120,
+   "end": 135
+  }
+ ],
+ "music_variant": 1
+}

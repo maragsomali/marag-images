@@ -1,0 +1,204 @@
+{
+ "issue": "Cadadka 13-aad · Apr 2026",
+ "scenes": [
+  {
+   "type": "hero",
+   "icon": "globe",
+   "kicker": "Dhaqaale · Ahmed Said Aw-nur",
+   "title": "Kalluunka Soomaaliya: yaa ka faa'iida?",
+   "sub": "Xeebta ugu dheer Afrika, khayraad aan weli si buuxda looga faa'iidaysan",
+   "note": "FAO: ilaa 200,000 tan sannadkii",
+   "start": 0,
+   "end": 20
+  },
+  {
+   "type": "cards",
+   "kicker": "Fursadaha",
+   "title": "Maxaa laga heli karaa?",
+   "items": [
+    [
+     "check",
+     "Sugnaanta cuntada"
+    ],
+    [
+     "chart",
+     "Haraaga kalluunka: cunto xoolaha"
+    ],
+    [
+     "money",
+     "Shaqo-abuur iyo lacag adag"
+    ]
+   ],
+   "big": "200K",
+   "big_label": "tan sannadkii (FAO)",
+   "start": 20,
+   "end": 40
+  },
+  {
+   "type": "icons",
+   "kicker": "Caqabadaha",
+   "title": "Maxaa hortaagan?",
+   "items": [
+    [
+     "warning",
+     "Amni iyo xasillooni"
+    ],
+    [
+     "building",
+     "Hay'ado daciif"
+    ],
+    [
+     "cross",
+     "Kalluumaysi sharci-darro"
+    ],
+    [
+     "lock",
+     "Kaabayaal liita"
+    ],
+    [
+     "school",
+     "Aqoon iyo xirfad yar"
+    ]
+   ],
+   "start": 40,
+   "end": 60
+  },
+  {
+   "type": "compare",
+   "kicker": "Badda Soomaaliya",
+   "title": "Sharci iyo xaqiiqo",
+   "left": {
+    "label": "Sharci ahaan",
+    "icon": "scales",
+    "color": "green",
+    "points": [
+     "Badda waa Soomaaliya",
+     "Aagga dhaqaalaha gaarka ah",
+     "Caalamku wuu aqoonsan"
+    ]
+   },
+   "right": {
+    "label": "Ficil ahaan",
+    "icon": "warning",
+    "color": "red",
+    "points": [
+     "Ciidan badeed daciif",
+     "Burcad-badeed",
+     "Ciidamo shisheeye"
+    ]
+   },
+   "start": 60,
+   "end": 80
+  },
+  {
+   "type": "cards",
+   "kicker": "Xuduudaha badda",
+   "title": "Saddex deris",
+   "items": [
+    [
+     "gavel",
+     "Kenya: Maxkamadda Adduunka"
+    ],
+    [
+     "warning",
+     "Yemen: xuduud aan caddayn"
+    ],
+    [
+     "cross",
+     "Jabuuti: lagama wada hadlin"
+    ]
+   ],
+   "start": 80,
+   "end": 100
+  },
+  {
+   "type": "cards",
+   "kicker": "Tuugada badda",
+   "title": "Kalluunka la xado",
+   "items": [
+    [
+     "globe",
+     "Doonyo Yemen: 12-50 mayl"
+    ],
+    [
+     "document",
+     "Ruqsad, balse deked lama xiro"
+    ],
+    [
+     "people",
+     "Dullaalo Soomaaliyeed"
+    ]
+   ],
+   "big": "100K+",
+   "big_label": "tan la xado sannadkii: $300-400M (2014)",
+   "start": 100,
+   "end": 120
+  },
+  {
+   "type": "steps",
+   "kicker": "Waxa maqan",
+   "title": "Kaabayaasha",
+   "items": [
+    [
+     "building",
+     "Dekedo kalluumaysi"
+    ],
+    [
+     "lock",
+     "Qaboojiyayaal"
+    ],
+    [
+     "flag",
+     "Goobo kalluun-dejin"
+    ],
+    [
+     "computer",
+     "Farsamo iyo doonyo casri ah"
+    ],
+    [
+     "money",
+     "Maalgelin"
+    ]
+   ],
+   "start": 120,
+   "end": 140
+  },
+  {
+   "type": "steps",
+   "kicker": "Xalka",
+   "title": "Maxaa loo baahan yahay?",
+   "items": [
+    [
+     "flag",
+     "Amni iyo xasillooni"
+    ],
+    [
+     "document",
+     "Siyaasad iyo xeer la isku raacsan"
+    ],
+    [
+     "building",
+     "Hay'ado awood leh"
+    ],
+    [
+     "check",
+     "Tayo caalami ah"
+    ]
+   ],
+   "start": 140,
+   "end": 160
+  },
+  {
+   "type": "hero",
+   "icon": "lightbulb",
+   "kicker": "Gunaanad",
+   "title": "Xalku ma aha shirkad shisheeye",
+   "sub": "Puntland way isku dayday; shaqsiyaad ayaa ka faa'iiday. Furaha waa hay'ado Soomaaliyeed",
+   "note": "Akhri maqaalka oo dhan: maragmagazine.so",
+   "outro": true,
+   "start": 160,
+   "end": 180
+  }
+ ],
+ "music_variant": 0
+}
